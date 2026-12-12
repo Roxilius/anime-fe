@@ -14,11 +14,14 @@ import type {
   SeriesDetail,
   StreamServer,
 } from "../types";
+import { cardKey } from "../types";
 import {
   asArray,
   asRecord,
+  bySlug,
   cleanScore,
   cleanText,
+  compact,
   episodeNumber,
   optText,
   paragraphs,
@@ -103,10 +106,6 @@ export function episodeCard(raw: unknown): EpisodeCard | null {
   };
 }
 
-function compact<T>(list: (T | null)[]): T[] {
-  return list.filter((x): x is T => x !== null);
-}
-
 export function normalizeHome(raw: unknown): HomeData {
   const d = asRecord(raw);
   const ranking: RankedCard[] = compact(
@@ -115,11 +114,12 @@ export function normalizeHome(raw: unknown): HomeData {
       const rank = Number(asRecord(item).rank);
       return card ? { ...card, rank: Number.isFinite(rank) && rank > 0 ? rank : i + 1 } : null;
     }),
+    cardKey,
   );
-  const movies = compact(asArray(asRecord(d.movie).animeList).map(seriesCard));
+  const movies = compact(asArray(asRecord(d.movie).animeList).map(seriesCard), cardKey);
   return {
     catalog: CATALOG,
-    latest: compact(asArray(asRecord(d.recent).animeList).map(episodeCard)),
+    latest: compact(asArray(asRecord(d.recent).animeList).map(episodeCard), cardKey),
     spotlight: [],
     ranking,
     sections: movies.length ? [{ title: "Movie terbaru", href: "/anime?tab=movie", items: movies }] : [],
@@ -128,7 +128,7 @@ export function normalizeHome(raw: unknown): HomeData {
 
 export function normalizeList(raw: unknown, meta: unknown, page = 1): Paginated<SeriesCard> {
   return {
-    items: compact(asArray(asRecord(raw).animeList).map(seriesCard)),
+    items: compact(asArray(asRecord(raw).animeList).map(seriesCard), cardKey),
     pagination: normalizePagination(meta, page),
   };
 }
@@ -163,6 +163,7 @@ export function normalizeDetail(raw: unknown, slug: string): SeriesDetail | null
       const number = episodeNumber(r.title) ?? episodeNumber(epSlug);
       return { slug: epSlug, number, title: number ? `Episode ${number}` : cleanText(r.title) };
     }),
+    bySlug,
   );
   sortEpisodesDesc(episodes);
 
@@ -240,6 +241,7 @@ export function normalizeEpisode(raw: unknown, slug: string): EpisodePage | null
       const number = episodeNumber(r.title) ?? episodeNumber(epSlug);
       return { slug: epSlug, number, title: number ? `Episode ${number}` : cleanText(r.title), date: optText(r.releaseDate) };
     }),
+    bySlug,
   );
   sortEpisodesDesc(related);
 
@@ -287,6 +289,7 @@ export function normalizeSchedule(raw: unknown): ScheduleDay[] {
           genres: genres ? genres.split(/\s*,\s*/).map((g) => ({ id: slugify(g), name: g })) : [],
         };
       }),
+      bySlug,
     );
     return [{ day: name, items }];
   });

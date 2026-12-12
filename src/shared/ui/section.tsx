@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { Reveal, Stagger, StaggerItem } from "@/shared/motion/reveal";
-import type { Card } from "@/shared/sources/types";
+import { cardKey, type Card } from "@/shared/sources/types";
 import { cn } from "@/shared/lib/utils";
 import { CardView } from "./cards";
 
@@ -54,10 +54,14 @@ const GRID = {
 
 export function CardGrid({ items, variant, priorityCount = 0 }: { items: Card[]; variant?: keyof typeof GRID; priorityCount?: number }) {
   const v = variant ?? (items.every((i) => i.kind === "episode" && i.landscape) ? "landscape" : "portrait");
+  const keys = items.map(cardKey);
+  // Key the Stagger on its item set: on client navigation (pagination, tabs, search) React reuses this
+  // node, and because `whileInView` runs once, new items would mount in the "hidden" variant and stay
+  // invisible. Remounting replays the reveal for the new list.
   return (
-    <Stagger className={GRID[v]}>
+    <Stagger key={keys.join("|")} className={GRID[v]}>
       {items.map((card, i) => (
-        <StaggerItem key={card.kind === "series" ? `s:${card.slug}` : `e:${card.episodeSlug}`}>
+        <StaggerItem key={keys[i]}>
           <CardView card={card} priority={i < priorityCount} />
         </StaggerItem>
       ))}

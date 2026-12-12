@@ -12,6 +12,22 @@ const QUALITY_ORDER = ["Auto", "360p", "480p", "720p", "1080p", "4k"];
 const DEFAULT_ID = "__default";
 
 /**
+ * Dengan cacheComponents, halaman yang ditinggalkan tetap ter-mount di dalam
+ * <Activity> tersembunyi (display: none). display: none tidak menghentikan
+ * player embed lintas-origin, jadi suara video terus berjalan setelah pindah
+ * halaman. React melepas ref saat Activity disembunyikan dan memasangnya lagi
+ * saat ditampilkan: kosongkan iframe saat disembunyikan, pulihkan src-nya saat
+ * kembali. Didefinisikan di luar komponen agar ref tetap stabil antar-render.
+ */
+function unloadWhenHidden(iframe: HTMLIFrameElement | null) {
+  if (!iframe) return;
+  const src = iframe.dataset.src ?? iframe.getAttribute("src") ?? "";
+  iframe.dataset.src = src;
+  if (iframe.getAttribute("src") !== src) iframe.setAttribute("src", src);
+  return () => iframe.setAttribute("src", "about:blank");
+}
+
+/**
  * Player iframe + pemilih server. Server tanpa URL (Samehadaku) di-resolve
  * lewat /api/stream/:id saat dipilih, jadi kuota upstream hanya terpakai bila
  * pengguna benar-benar mengganti server.
@@ -67,6 +83,7 @@ export function Player({ title, defaultUrl, servers }: { title: string; defaultU
         {url && !error ? (
           <iframe
             key={url}
+            ref={unloadWhenHidden}
             src={url}
             title={`Pemutar: ${title}`}
             allow="autoplay; fullscreen; picture-in-picture; encrypted-media"

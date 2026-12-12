@@ -54,6 +54,11 @@ export interface EpisodeCard {
 
 export type Card = SeriesCard | EpisodeCard;
 
+/** Identitas unik kartu dalam satu daftar; dipakai untuk dedupe dan React key. */
+export function cardKey(card: Card): string {
+  return card.kind === "series" ? `s:${card.slug}` : `e:${card.episodeSlug}`;
+}
+
 export interface RankedCard extends SeriesCard {
   rank: number;
 }

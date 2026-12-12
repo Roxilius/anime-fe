@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { Search } from "lucide-react";
 
 import { watchHref } from "@/shared/lib/routes";
@@ -17,6 +17,9 @@ export function EpisodeGrid({
   episodes: EpisodeRef[];
   currentSlug?: string;
 }) {
+  // useId, bukan id tetap: halaman seri & nonton bisa ter-mount bersamaan (satu
+  // tersembunyi di <Activity>), dan id kembar membuat label menunjuk input yang salah.
+  const filterId = useId();
   const [query, setQuery] = useState("");
   const filtered = useMemo(() => {
     const q = query.trim();
@@ -32,11 +35,11 @@ export function EpisodeGrid({
       {episodes.length > 24 && (
         <div className="relative mb-5 max-w-xs">
           <Search aria-hidden className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
-          <label htmlFor="ep-filter" className="sr-only">
+          <label htmlFor={filterId} className="sr-only">
             Cari nomor episode
           </label>
           <input
-            id="ep-filter"
+            id={filterId}
             inputMode="numeric"
             value={query}
             onChange={(e) => setQuery(e.target.value)}

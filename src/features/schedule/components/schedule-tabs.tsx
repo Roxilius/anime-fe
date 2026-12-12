@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useSyncExternalStore } from "react";
+import { useId, useState, useSyncExternalStore } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Clock } from "lucide-react";
 
@@ -26,6 +26,7 @@ function useTodayIndex(days: ScheduleDay[]) {
 }
 
 export function ScheduleTabs({ days }: { days: ScheduleDay[] }) {
+  const uid = useId();
   const today = useTodayIndex(days);
   const [picked, setPicked] = useState<number | null>(null);
   const active = picked ?? (today >= 0 ? today : 0);
@@ -37,11 +38,11 @@ export function ScheduleTabs({ days }: { days: ScheduleDay[] }) {
         {days.map((d, i) => (
           <button
             key={d.day}
-            id={`tab-${i}`}
+            id={`${uid}-tab-${i}`}
             type="button"
             role="tab"
             aria-selected={i === active}
-            aria-controls="jadwal-panel"
+            aria-controls={`${uid}-panel`}
             onClick={() => setPicked(i)}
             className={cn(
               "relative shrink-0 px-5 py-3 text-left transition-colors",
@@ -57,7 +58,7 @@ export function ScheduleTabs({ days }: { days: ScheduleDay[] }) {
         ))}
       </div>
 
-      <div id="jadwal-panel" role="tabpanel" aria-labelledby={`tab-${active}`} className="mt-8 border-t border-line">
+      <div id={`${uid}-panel`} role="tabpanel" aria-labelledby={`${uid}-tab-${active}`} className="mt-8 border-t border-line">
         <AnimatePresence mode="wait" initial={false}>
           <motion.ul
             key={active}

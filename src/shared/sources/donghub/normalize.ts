@@ -14,11 +14,14 @@ import type {
   SeriesDetail,
   StreamServer,
 } from "../types";
+import { cardKey } from "../types";
 import {
   asArray,
   asRecord,
+  bySlug,
   cleanScore,
   cleanText,
+  compact,
   episodeNumber,
   firstTitle,
   optText,
@@ -51,10 +54,6 @@ const DAY_ID: Record<string, string> = {
 };
 
 const EPISODE_SLUG = /-episode-\d+/i;
-
-function compact<T>(list: (T | null)[]): T[] {
-  return list.filter((x): x is T => x !== null);
-}
 
 function meaningful(value: unknown): string | undefined {
   const s = optText(value);
@@ -140,23 +139,23 @@ function stripLanguageLabel(value: unknown): string {
 
 export function normalizeHome(raw: unknown): HomeData {
   const d = asRecord(raw);
-  const latest = compact(asArray(d.latest).map(card)).filter((c): c is EpisodeCard => c.kind === "episode");
-  const popular = compact(asArray(d.popular).map(card));
+  const latest = compact(asArray(d.latest).map(card), cardKey).filter((c): c is EpisodeCard => c.kind === "episode");
+  const popular = compact(asArray(d.popular).map(card), cardKey);
   return {
     catalog: CATALOG,
     latest,
-    spotlight: compact(asArray(d.slider).map(seriesCard)),
+    spotlight: compact(asArray(d.slider).map(seriesCard), cardKey),
     ranking: [],
     sections: popular.length ? [{ title: "Populer pekan ini", href: "/donghua?tab=popular", items: popular }] : [],
   };
 }
 
 export function normalizeList(raw: unknown, meta: unknown, page = 1): Paginated<Card> {
-  return { items: compact(asArray(raw).map(card)), pagination: normalizePagination(meta, page) };
+  return { items: compact(asArray(raw).map(card), cardKey), pagination: normalizePagination(meta, page) };
 }
 
 export function normalizeSeriesList(raw: unknown, meta: unknown, page = 1): Paginated<SeriesCard> {
-  return { items: compact(asArray(raw).map(seriesCard)), pagination: normalizePagination(meta, page) };
+  return { items: compact(asArray(raw).map(seriesCard), cardKey), pagination: normalizePagination(meta, page) };
 }
 
 const INFO_FIELDS: [key: string, label: string][] = [
@@ -191,6 +190,7 @@ export function normalizeDetail(raw: unknown, slug: string): SeriesDetail | null
       const number = episodeNumber(r.episode) ?? episodeNumber(epSlug);
       return { slug: epSlug, number, title: number ? `Episode ${number}` : firstTitle(r.title), date: optText(r.date) };
     }),
+    bySlug,
   );
   episodes.sort((a, b) => Number(b.number ?? -1) - Number(a.number ?? -1));
 
@@ -207,7 +207,7 @@ export function normalizeDetail(raw: unknown, slug: string): SeriesDetail | null
     info: items,
     genres: normalizeGenres(d.genres),
     episodes,
-    recommendations: compact(asArray(d.recommendations).map(card)),
+    recommendations: compact(asArray(d.recommendations).map(card), cardKey),
   };
 }
 
@@ -235,6 +235,7 @@ export function normalizeEpisode(raw: unknown, slug: string): EpisodePage | null
       const number = episodeNumber(epSlug);
       return { slug: epSlug, number, title: number ? `Episode ${number}` : firstTitle(r.title), date: optText(r.posted_date) };
     }),
+    bySlug,
   );
 
   const seriesSlug = cleanText(nav.all_slug);
@@ -273,6 +274,7 @@ export function normalizeSchedule(raw: unknown): ScheduleDay[] {
         const time = cleanText(asRecord(item).release_time).replace(/^at\s+/i, "");
         return { ...c, label: undefined, time: time || undefined };
       }),
+      bySlug,
     );
     return [{ day, items }];
   });
