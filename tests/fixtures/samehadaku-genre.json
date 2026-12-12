@@ -1,0 +1,992 @@
+{
+  "success": true,
+  "data": {
+    "animeList": [
+      {
+        "title": "#Compass2.0 Animation Project",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/04/Compass2.0-Animation-Project-212x300.jpg",
+        "type": "TV",
+        "score": "★ 6.01",
+        "status": "Completed",
+        "animeId": "compass2-0-animation-project",
+        "href": "/samehadaku/anime/compass2-0-animation-project",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/compass2-0-animation-project/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Strategy Game",
+            "genreId": "strategy-game",
+            "href": "/samehadaku/genres/strategy-game",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/strategy-game/"
+          }
+        ]
+      },
+      {
+        "title": "86",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2021/04/113797-212x300.jpg",
+        "type": "TV",
+        "score": "★ 8.18",
+        "status": "Completed",
+        "animeId": "86-2",
+        "href": "/samehadaku/anime/86-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/86-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Drama",
+            "genreId": "drama",
+            "href": "/samehadaku/genres/drama",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/drama/"
+          },
+          {
+            "title": "Mecha",
+            "genreId": "mecha",
+            "href": "/samehadaku/genres/mecha",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/mecha/"
+          },
+          {
+            "title": "Military",
+            "genreId": "military",
+            "href": "/samehadaku/genres/military",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/military/"
+          }
+        ]
+      },
+      {
+        "title": "Accel World",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/07/135430-216x300.jpg",
+        "type": "TV",
+        "score": "★ 7",
+        "status": "Completed",
+        "animeId": "accel-world",
+        "href": "/samehadaku/anime/accel-world",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/accel-world/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Romance",
+            "genreId": "romance",
+            "href": "/samehadaku/genres/romance",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/romance/"
+          },
+          {
+            "title": "Sci-Fi",
+            "genreId": "sci-fi",
+            "href": "/samehadaku/genres/sci-fi",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+          }
+        ]
+      },
+      {
+        "title": "Akame ga Kill!",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/07/95946-216x300.jpg",
+        "type": "TV",
+        "score": "★ 7",
+        "status": "Completed",
+        "animeId": "akame-ga-kill",
+        "href": "/samehadaku/anime/akame-ga-kill",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/akame-ga-kill/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          }
+        ]
+      },
+      {
+        "title": "Ansatsusha de Aru Ore no Status ga Yuusha",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/10/Ansatsusha-de-Aru-Ore-no-Status-ga-Yuusha-212x300.jpg",
+        "type": "TV",
+        "score": "★ 6.71",
+        "status": "Completed",
+        "animeId": "ansatsusha-de-aru-ore-no-status-ga-yuusha",
+        "href": "/samehadaku/anime/ansatsusha-de-aru-ore-no-status-ga-yuusha",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ansatsusha-de-aru-ore-no-status-ga-yuusha/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Isekai",
+            "genreId": "isekai",
+            "href": "/samehadaku/genres/isekai",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/isekai/"
+          }
+        ]
+      },
+      {
+        "title": "Ao no Exorcist Season 4",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/10/144043-213x300.jpg",
+        "type": "TV",
+        "score": "★ 7.3",
+        "status": "Completed",
+        "animeId": "ao-no-exorcist-yuki-no-hate-hen",
+        "href": "/samehadaku/anime/ao-no-exorcist-yuki-no-hate-hen",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-no-exorcist-yuki-no-hate-hen/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Mythology",
+            "genreId": "mythology",
+            "href": "/samehadaku/genres/mythology",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/mythology/"
+          },
+          {
+            "title": "School",
+            "genreId": "school",
+            "href": "/samehadaku/genres/school",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+          },
+          {
+            "title": "Supernatural",
+            "genreId": "supernatural",
+            "href": "/samehadaku/genres/supernatural",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+          }
+        ]
+      },
+      {
+        "title": "Ao no Exorcist Season 5",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/01/147040-212x300.jpg",
+        "type": "TV",
+        "score": "★ 7.9",
+        "status": "Completed",
+        "animeId": "ao-no-exorcist-yosuga-hen",
+        "href": "/samehadaku/anime/ao-no-exorcist-yosuga-hen",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-no-exorcist-yosuga-hen/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Mythology",
+            "genreId": "mythology",
+            "href": "/samehadaku/genres/mythology",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/mythology/"
+          },
+          {
+            "title": "School",
+            "genreId": "school",
+            "href": "/samehadaku/genres/school",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+          },
+          {
+            "title": "Supernatural",
+            "genreId": "supernatural",
+            "href": "/samehadaku/genres/supernatural",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+          }
+        ]
+      },
+      {
+        "title": "Ao no Exorcist: Shimane Illuminati-hen",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/01/138381-212x300.jpg",
+        "type": "TV",
+        "score": "★ 7.8",
+        "status": "Completed",
+        "animeId": "ao-no-exorcist-shimane-illuminati-hen",
+        "href": "/samehadaku/anime/ao-no-exorcist-shimane-illuminati-hen",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-no-exorcist-shimane-illuminati-hen/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Mythology",
+            "genreId": "mythology",
+            "href": "/samehadaku/genres/mythology",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/mythology/"
+          },
+          {
+            "title": "School",
+            "genreId": "school",
+            "href": "/samehadaku/genres/school",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+          }
+        ]
+      },
+      {
+        "title": "Ao no Miburo",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/10/Ao-no-Miburo.jpg",
+        "type": "TV",
+        "score": "★ 6.87",
+        "status": "Completed",
+        "animeId": "ao-no-miburo",
+        "href": "/samehadaku/anime/ao-no-miburo",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-no-miburo/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          }
+        ]
+      },
+      {
+        "title": "Ao no Miburo Season 2",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/12/Ao-no-Miburo-Season-2-225x300.jpg",
+        "type": "TV",
+        "score": "★ 7.18",
+        "status": "Completed",
+        "animeId": "ao-no-miburo-season-2",
+        "href": "/samehadaku/anime/ao-no-miburo-season-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-no-miburo-season-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Historical",
+            "genreId": "historical",
+            "href": "/samehadaku/genres/historical",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+          },
+          {
+            "title": "Samurai",
+            "genreId": "samurai",
+            "href": "/samehadaku/genres/samurai",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/samurai/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Aparida",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/01/146455-212x300.jpg",
+        "type": "TV",
+        "score": "★ 6.6",
+        "status": "Completed",
+        "animeId": "a-rank-party-wo-ridatsu-shita-ore-wa-moto-oshiego-tachi-to-meikyuu-shinbu-wo-mezasu",
+        "href": "/samehadaku/anime/a-rank-party-wo-ridatsu-shita-ore-wa-moto-oshiego-tachi-to-meikyuu-shinbu-wo-mezasu",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/a-rank-party-wo-ridatsu-shita-ore-wa-moto-oshiego-tachi-to-meikyuu-shinbu-wo-mezasu/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          }
+        ]
+      },
+      {
+        "title": "Arifureta Shokugyou de Sekai Saikyou",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2020/05/101266-212x300.jpg",
+        "type": "TV",
+        "score": "★ 6.52",
+        "status": "Completed",
+        "animeId": "arifureta-shokugyou-de-sekai-saikyou",
+        "href": "/samehadaku/anime/arifureta-shokugyou-de-sekai-saikyou",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/arifureta-shokugyou-de-sekai-saikyou/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Harem",
+            "genreId": "harem",
+            "href": "/samehadaku/genres/harem",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/harem/"
+          }
+        ]
+      },
+      {
+        "title": "Arifureta Shokugyou de Sekai Saikyou Season 2",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2022/01/119668-214x300.jpg",
+        "type": "TV",
+        "score": "★ 7.07",
+        "status": "Completed",
+        "animeId": "arifureta-shokugyou-de-sekai-saikyou-season-2",
+        "href": "/samehadaku/anime/arifureta-shokugyou-de-sekai-saikyou-season-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/arifureta-shokugyou-de-sekai-saikyou-season-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Harem",
+            "genreId": "harem",
+            "href": "/samehadaku/genres/harem",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/harem/"
+          }
+        ]
+      },
+      {
+        "title": "Arifureta Shokugyou de Sekai Saikyou Season 3",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/10/145597l-212x300.jpg",
+        "type": "TV",
+        "score": "★ 7.22",
+        "status": "Completed",
+        "animeId": "arifureta-shokugyou-de-sekai-saikyou-season-3",
+        "href": "/samehadaku/anime/arifureta-shokugyou-de-sekai-saikyou-season-3",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/arifureta-shokugyou-de-sekai-saikyou-season-3/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Harem",
+            "genreId": "harem",
+            "href": "/samehadaku/genres/harem",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/harem/"
+          }
+        ]
+      },
+      {
+        "title": "Ars no Kyojuu",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2023/01/132161l-212x300.jpg",
+        "type": "TV",
+        "score": "★ 6.33",
+        "status": "Completed",
+        "animeId": "ars-no-kyojuu",
+        "href": "/samehadaku/anime/ars-no-kyojuu",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/ars-no-kyojuu/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          }
+        ]
+      },
+      {
+        "title": "Assassination Classroom the Movie: Our Time",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-212x300.jpg",
+        "type": "Movie",
+        "score": "★ 7.62",
+        "status": "Completed",
+        "animeId": "assassination-classroom-the-movie-our-time",
+        "href": "/samehadaku/anime/assassination-classroom-the-movie-our-time",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Comedy",
+            "genreId": "comedy",
+            "href": "/samehadaku/genres/comedy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+          },
+          {
+            "title": "School",
+            "genreId": "school",
+            "href": "/samehadaku/genres/school",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Avatar The Last Airbender Live Action Season 2",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/06/ATLA-S2-Cover-261x300.jpg",
+        "type": "TV",
+        "score": "★ 7.2",
+        "status": "Completed",
+        "animeId": "avatar-the-last-airbender-live-action-season-2",
+        "href": "/samehadaku/anime/avatar-the-last-airbender-live-action-season-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/avatar-the-last-airbender-live-action-season-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Comedy",
+            "genreId": "comedy",
+            "href": "/samehadaku/genres/comedy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+          },
+          {
+            "title": "Drama",
+            "genreId": "drama",
+            "href": "/samehadaku/genres/drama",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/drama/"
+          }
+        ]
+      },
+      {
+        "title": "Bem",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2020/05/99941-214x300.jpg",
+        "type": "TV",
+        "score": "★ 6.06",
+        "status": "Completed",
+        "animeId": "bem",
+        "href": "/samehadaku/anime/bem",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/bem/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Demons",
+            "genreId": "demons",
+            "href": "/samehadaku/genres/demons",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/demons/"
+          },
+          {
+            "title": "Supernatural",
+            "genreId": "supernatural",
+            "href": "/samehadaku/genres/supernatural",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+          }
+        ]
+      },
+      {
+        "title": "Black Clover",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2020/04/88336-212x300.jpg",
+        "type": "TV",
+        "score": "★ 7.17",
+        "status": "Completed",
+        "animeId": "black-clover",
+        "href": "/samehadaku/anime/black-clover",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/black-clover/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Comedy",
+            "genreId": "comedy",
+            "href": "/samehadaku/genres/comedy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Magic",
+            "genreId": "magic",
+            "href": "/samehadaku/genres/magic",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/magic/"
+          }
+        ]
+      },
+      {
+        "title": "Black Clover Season 2",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Black-Clover-Season-2-212x300.jpg",
+        "type": "TV",
+        "score": "★ 8.89",
+        "status": "Ongoing",
+        "animeId": "black-clover-season-2",
+        "href": "/samehadaku/anime/black-clover-season-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/black-clover-season-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Black Clover: Mahou Tei no Ken",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2023/06/136363l-212x300.jpg",
+        "type": "Movie",
+        "score": "★ 8.41",
+        "status": "Completed",
+        "animeId": "black-clover-mahou-tei-no-ken",
+        "href": "/samehadaku/anime/black-clover-mahou-tei-no-ken",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/black-clover-mahou-tei-no-ken/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Comedy",
+            "genreId": "comedy",
+            "href": "/samehadaku/genres/comedy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Black Torch",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Black-Torch-212x300.jpg",
+        "type": "TV",
+        "score": "★ 7.39",
+        "status": "Completed",
+        "animeId": "black-torch",
+        "href": "/samehadaku/anime/black-torch",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/black-torch/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          },
+          {
+            "title": "Supernatural",
+            "genreId": "supernatural",
+            "href": "/samehadaku/genres/supernatural",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+          }
+        ]
+      },
+      {
+        "title": "Bleach: Sennen Kessen-hen",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2022/10/126621l-213x300.jpg",
+        "type": "TV",
+        "score": "★ 9.23",
+        "status": "Completed",
+        "animeId": "bleach-sennen-kessen-hen",
+        "href": "/samehadaku/anime/bleach-sennen-kessen-hen",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4)",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/bx185874-aU3e6tBT6wwA-212x300.jpg",
+        "type": "TV",
+        "score": "★ 8.86",
+        "status": "Completed",
+        "animeId": "bleach-sennen-kessen-hen-kashin-tan-cour-4",
+        "href": "/samehadaku/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-kashin-tan-cour-4/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          },
+          {
+            "title": "Supernatural",
+            "genreId": "supernatural",
+            "href": "/samehadaku/genres/supernatural",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+          }
+        ]
+      },
+      {
+        "title": "Bleach: Sennen Kessen-hen – Ketsubetsu-tan (Cour 2)",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2023/07/136667l-212x300.jpg",
+        "type": "TV",
+        "score": "★ 8.98",
+        "status": "Completed",
+        "animeId": "bleach-sennen-kessen-hen-ketsubetsu-tan-cour-2",
+        "href": "/samehadaku/anime/bleach-sennen-kessen-hen-ketsubetsu-tan-cour-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-ketsubetsu-tan-cour-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Bleach: Sennen Kessen-hen – Soukoku-tan (Cour 3)",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/10/144074l-213x300.jpg",
+        "type": "TV",
+        "score": "★ 8.99",
+        "status": "Completed",
+        "animeId": "bleach-sennen-kessen-hen-soukoku-tan-cour-3",
+        "href": "/samehadaku/anime/bleach-sennen-kessen-hen-soukoku-tan-cour-3",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/bleach-sennen-kessen-hen-soukoku-tan-cour-3/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Adventure",
+            "genreId": "adventure",
+            "href": "/samehadaku/genres/adventure",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          },
+          {
+            "title": "Supernatural",
+            "genreId": "supernatural",
+            "href": "/samehadaku/genres/supernatural",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+          }
+        ]
+      },
+      {
+        "title": "Blue Archive the Animation",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/04/Blue-Archive-the-Animation-213x300.jpg",
+        "type": "TV",
+        "score": "★ 7.36",
+        "status": "Completed",
+        "animeId": "blue-archive-the-animation",
+        "href": "/samehadaku/anime/blue-archive-the-animation",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/blue-archive-the-animation/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "School",
+            "genreId": "school",
+            "href": "/samehadaku/genres/school",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+          }
+        ]
+      },
+      {
+        "title": "BNA",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2020/05/106986-213x300.jpg",
+        "type": "TV",
+        "score": "★ 7.86",
+        "status": "Completed",
+        "animeId": "bna",
+        "href": "/samehadaku/anime/bna",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/bna/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Fantasy",
+            "genreId": "fantasy",
+            "href": "/samehadaku/genres/fantasy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+          },
+          {
+            "title": "Super Power",
+            "genreId": "super-power",
+            "href": "/samehadaku/genres/super-power",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/super-power/"
+          }
+        ]
+      },
+      {
+        "title": "Boku no Hero Academia 5th Season",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2021/03/113611-212x300.jpg",
+        "type": "TV",
+        "score": "★ 7.56",
+        "status": "Completed",
+        "animeId": "boku-no-hero-academia-5th-season",
+        "href": "/samehadaku/anime/boku-no-hero-academia-5th-season",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/boku-no-hero-academia-5th-season/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          },
+          {
+            "title": "Comedy",
+            "genreId": "comedy",
+            "href": "/samehadaku/genres/comedy",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+          },
+          {
+            "title": "School",
+            "genreId": "school",
+            "href": "/samehadaku/genres/school",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+          },
+          {
+            "title": "Shounen",
+            "genreId": "shounen",
+            "href": "/samehadaku/genres/shounen",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+          }
+        ]
+      },
+      {
+        "title": "Boku No Hero Academia Season 2",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2024/07/85221-212x300.jpg",
+        "type": "TV",
+        "score": "★ 8.08",
+        "status": "Completed",
+        "animeId": "boku-no-hero-academia-season-2",
+        "href": "/samehadaku/anime/boku-no-hero-academia-season-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/anime/boku-no-hero-academia-season-2/",
+        "genreList": [
+          {
+            "title": "Action",
+            "genreId": "action",
+            "href": "/samehadaku/genres/action",
+            "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "pagination": {
+      "currentPage": 1,
+      "hasPrevPage": false,
+      "prevPage": null,
+      "hasNextPage": true,
+      "nextPage": 2,
+      "totalPages": 14
+    },
+    "source": "samehadaku",
+    "stale": false
+  }
+}

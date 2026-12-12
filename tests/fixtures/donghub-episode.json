@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "title": "Beyond Time’s Gaze Episode 52 Subtitle Indonesia",
+    "release_date": "Desember 12, 2026",
+    "navigation": {
+      "prev_slug": "beyond-times-gaze-episode-51-subtitle-indonesia",
+      "next_slug": null,
+      "all_slug": "beyond-times-gaze"
+    },
+    "streams": [
+      {
+        "server": "Main Server",
+        "url": "https://play.d.tube/?v=42912a9f-fdc6-4a92-9b25-5830b102f025"
+      },
+      {
+        "server": "Dailymotion",
+        "url": "https://ok.ru/videoembed/16879547058866"
+      },
+      {
+        "server": "Oddsey",
+        "url": "https://odysee.com/%24/embed/%40anichincare%3A0%2F-ANICHIN.CARE--Beyond-Time%27s-Gaze--52-.-720p-%3Ae?r=9WwvKaBCBPma62j53afb7YFnr7EZYzQv&amp;signature=5cc4b8b04d92d9356f17ddc528a4b4e1e3684ec6b589dea8ed7258517501789874ead4e8c164a8556192b610d2d6224b01f647fd803369f84af22a1ea8d6e233&amp;signature_ts=1797045047"
+      },
+      {
+        "server": "OKRU",
+        "url": "https://morencius.com/embed/16gq5ck6lo85"
+      }
+    ],
+    "downloads": [],
+    "anime_info": {
+      "title": "Beyond Time’s Gaze",
+      "slug": null,
+      "thumbnail": "https://donghive.vip/wp-content/uploads/2025/12/Beyond-Time-Gaze-S2-768x1024-1.webp",
+      "rating": "Rating 0.0",
+      "rating_percentage": "0",
+      "status": "Ongoing",
+      "network": "Youku",
+      "studio": "",
+      "released": "Des 28, 2025",
+      "country": "China",
+      "type": "ONA",
+      "episodes": "26",
+      "fansub": "",
+      "genres": [
+        {
+          "name": "Action",
+          "url": "https://donghive.vip/genres/action/"
+        },
+        {
+          "name": "Adventure",
+          "url": "https://donghive.vip/genres/adventure/"
+        },
+        {
+          "name": "Fantasy",
+          "url": "https://donghive.vip/genres/fantasy/"
+        }
+      ],
+      "synopsis": ""
+    },
+    "related_episodes": [
+      {
+        "title": "Beyond Time’s Gaze Episode 51 Subtitle Indonesia",
+        "url": "https://donghive.vip/beyond-times-gaze-episode-51-subtitle-indonesia/",
+        "slug": "beyond-times-gaze-episode-51-subtitle-indonesia",
+        "thumbnail": "https://donghive.vip/wp-content/uploads/2025/12/Beyond-Time-Gaze-S2-768x1024-1.webp",
+        "posted_by": "Admin",
+        "posted_date": "1 minggu ago"
+      }
+    ],
+    "recommended_series": [
+      {
+        "title": "Under the Gate",
+        "url": "https://donghive.vip/under-the-gate/",
+        "slug": "under-the-gate",
+        "thumbnail": "https://donghive.vip/wp-content/uploads/2026/08/Under-the-Gate.jpg",
+        "type": "ONA",
+        "status": "Ongoing",
+        "sub_type": "Sub",
+        "is_hot": true
+      },
+      {
+        "title": "Coiling Dragon",
+        "url": "https://donghive.vip/coiling-dragon/",
+        "slug": "coiling-dragon",
+        "thumbnail": "https://donghive.vip/wp-content/uploads/2026/04/Coiling-Dragon-768x1077-1.jpg",
+        "type": "ONA",
+        "status": "Completed",
+        "sub_type": "Sub",
+        "is_hot": false
+      },
+      {
+        "title": "Primeval Overlord",
+        "url": "https://donghive.vip/primeval-overlord/",
+        "slug": "primeval-overlord",
+        "thumbnail": "https://donghive.vip/wp-content/uploads/2026/07/Primeval-Overlord-768x1365.jpg",
+        "type": "ONA",
+        "status": "Ongoing",
+        "sub_type": "Sub",
+        "is_hot": true
+      },
+      {
+        "title": "God of Eternity",
+        "url": "https://donghive.vip/god-of-eternity/",
+        "slug": "god-of-eternity",
+        "thumbnail": "https://donghive.vip/wp-content/uploads/2026/07/God-of-Eternity-768x1077-1.png",
+        "type": "ONA",
+        "status": "Ongoing",
+        "sub_type": "Sub",
+        "is_hot": true
+      },
+      {
+        "title": "The Eternal Supreme Li Yunxiao",
+        "url": "https://donghive.vip/the-eternal-supreme-li-yunxiao/",
+        "slug": "the-eternal-supreme-li-yunxiao",
+        "thumbnail": "https://donghive.vip/wp-content/uploads/2026/07/The-Eternal-Supreme-Li-Yunxiao-New-768x1024-1.jpg",
+        "type": "ONA",
+        "status": "Ongoing",
+        "sub_type": "Sub",
+        "is_hot": true
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "source": "donghub",
+    "stale": false
+  }
+}

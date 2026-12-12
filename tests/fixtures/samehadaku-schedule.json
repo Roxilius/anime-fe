@@ -1,0 +1,488 @@
+{
+  "success": true,
+  "data": {
+    "days": [
+      {
+        "day": "Senin",
+        "animeList": [
+          {
+            "title": "One Piece",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2020/04/E5RxYkWX0AAwdGH.png-212x300.jpg",
+            "type": "TV",
+            "score": "★ 8.72",
+            "estimation": "00:00",
+            "genres": "Action, Adventure",
+            "animeId": "one-piece",
+            "href": "/samehadaku/anime/one-piece",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/one-piece/"
+          },
+          {
+            "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.51",
+            "estimation": "00:30",
+            "genres": "Fantasy, Isekai",
+            "animeId": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+            "href": "/samehadaku/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/"
+          },
+          {
+            "title": "Dragon Ball Super: Beerus",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Dragon-Ball-Super-Beerus-212x300.jpg",
+            "type": "TV",
+            "score": "★ 8.10",
+            "estimation": "01:00",
+            "genres": "Action, Adventure",
+            "animeId": "dragon-ball-super-beerus",
+            "href": "/samehadaku/anime/dragon-ball-super-beerus",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/dragon-ball-super-beerus/"
+          },
+          {
+            "title": "Tensei Kizoku Kantei Skill de Nariagaru Season 3",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/09/159859-212x300.jpg",
+            "type": "TV",
+            "score": "",
+            "estimation": "01:00",
+            "genres": "Adventure, Fantasy",
+            "animeId": "tensei-kizoku-kantei-skill-de-nariagaru-season-3",
+            "href": "/samehadaku/anime/tensei-kizoku-kantei-skill-de-nariagaru-season-3",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tensei-kizoku-kantei-skill-de-nariagaru-season-3/"
+          },
+          {
+            "title": "Kanata kara",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Kanata-kara-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.44",
+            "estimation": "02:00",
+            "genres": "Adventure, Fantasy",
+            "animeId": "kanata-kara",
+            "href": "/samehadaku/anime/kanata-kara",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/kanata-kara/"
+          },
+          {
+            "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Doumo-Suki-na-Hito-ni-Horegusuri-wo-Irai-sareta-Majo-desu-212x300.jpg",
+            "type": "TV",
+            "score": "★ 7.73",
+            "estimation": "22:30",
+            "genres": "Fantasy, Josei",
+            "animeId": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+            "href": "/samehadaku/anime/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu/"
+          },
+          {
+            "title": "Sasaki to Pii-chan Season 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Sasaki-to-Pii-chan-Season-2-210x300.jpg",
+            "type": "TV",
+            "score": "★ 7.15",
+            "estimation": "23:00",
+            "genres": "Adventure, Comedy",
+            "animeId": "sasaki-to-pii-chan-season-2",
+            "href": "/samehadaku/anime/sasaki-to-pii-chan-season-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/sasaki-to-pii-chan-season-2/"
+          },
+          {
+            "title": "Tensei Goblin dakedo Shitsumon Aru?",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Tensei-Goblin-dakedo-Shitsumon-Aru-213x300.jpg",
+            "type": "TV",
+            "score": "★ 6.52",
+            "estimation": "23:00",
+            "genres": "Fantasy, Isekai",
+            "animeId": "tensei-goblin-dakedo-shitsumon-aru",
+            "href": "/samehadaku/anime/tensei-goblin-dakedo-shitsumon-aru",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tensei-goblin-dakedo-shitsumon-aru/"
+          }
+        ]
+      },
+      {
+        "day": "Selasa",
+        "animeList": [
+          {
+            "title": "Psyren",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Psyren-213x300.jpg",
+            "type": "TV",
+            "score": "★ 6.74",
+            "estimation": "00:30",
+            "genres": "Action, High Stakes Game",
+            "animeId": "psyren",
+            "href": "/samehadaku/anime/psyren",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/psyren/"
+          },
+          {
+            "title": "Tsuihou sareta Cheat Fuyo Majutsushi",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/160339-212x300.jpg",
+            "type": "TV",
+            "score": "★ 7.32",
+            "estimation": "02:00",
+            "genres": "Action, Comedy",
+            "animeId": "tsuihou-sareta-cheat-fuyo-majutsushi",
+            "href": "/samehadaku/anime/tsuihou-sareta-cheat-fuyo-majutsushi",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tsuihou-sareta-cheat-fuyo-majutsushi/"
+          },
+          {
+            "title": "Kyouran Reijou Nia Liston",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx206949-4HYI3YuP0eLI-236x300.png",
+            "type": "TV",
+            "score": "★ 7.58",
+            "estimation": "21:45",
+            "genres": "Fantasy, Reincarnation",
+            "animeId": "kyouran-reijou-nia-liston",
+            "href": "/samehadaku/anime/kyouran-reijou-nia-liston",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/kyouran-reijou-nia-liston/"
+          }
+        ]
+      },
+      {
+        "day": "Rabu",
+        "animeList": [
+          {
+            "title": "Sora wa Akai Kawa no Hotori",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/images-212x300.jpg",
+            "type": "TV",
+            "score": "★ 5.72",
+            "estimation": "01:35",
+            "genres": "Action, Adventure",
+            "animeId": "sora-wa-akai-kawa-no-hotori",
+            "href": "/samehadaku/anime/sora-wa-akai-kawa-no-hotori",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/sora-wa-akai-kawa-no-hotori/"
+          },
+          {
+            "title": "Chitose-kun wa Ramune Bin no Naka Cour 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx198727-BL0JTpg0G8tq-212x300.jpg",
+            "type": "TV",
+            "score": "★ 7.62",
+            "estimation": "03:30",
+            "genres": "Comedy, Harem",
+            "animeId": "chitose-kun-wa-ramune-bin-no-naka-cour-2",
+            "href": "/samehadaku/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2/"
+          },
+          {
+            "title": "Tantei wa Mou, Shindeiru S2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx152677-gtJbgjE94lCN-212x300.png",
+            "type": "TV",
+            "score": "★ 7.15",
+            "estimation": "23:00",
+            "genres": "Comedy, Detective",
+            "animeId": "tantei-wa-mou-shindeiru-s2",
+            "href": "/samehadaku/anime/tantei-wa-mou-shindeiru-s2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tantei-wa-mou-shindeiru-s2/"
+          },
+          {
+            "title": "Sekai Saikyou no Majo",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx211778-0MXK5HqVFBYH-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.81",
+            "estimation": "23:00",
+            "genres": "Adventure, Comedy",
+            "animeId": "sekai-saikyou-no-majo",
+            "href": "/samehadaku/anime/sekai-saikyou-no-majo",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/sekai-saikyou-no-majo/"
+          }
+        ]
+      },
+      {
+        "day": "Kamis",
+        "animeList": [
+          {
+            "title": "Tensei shitara Ken deshita S2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx159042-GGFwlDskc5vR-213x300.png",
+            "type": "TV",
+            "score": "★ 7.52",
+            "estimation": "00:30",
+            "genres": "Action, Adventure",
+            "animeId": "tensei-shitara-ken-deshita-s2",
+            "href": "/samehadaku/anime/tensei-shitara-ken-deshita-s2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tensei-shitara-ken-deshita-s2/"
+          },
+          {
+            "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Shin-Tennis-no-Oujisama-Kesshou-Member-Ketteisen-213x300.jpg",
+            "type": "TV",
+            "score": "★ 6.60",
+            "estimation": "02:00",
+            "genres": "School, Shounen",
+            "animeId": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+            "href": "/samehadaku/anime/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen/"
+          },
+          {
+            "title": "Kikansha no Mahou wa Tokubetsu desu Season 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Kikansha-no-Mahou-wa-Tokubetsu-desu-Season-2-213x300.jpg",
+            "type": "TV",
+            "score": "★ 6.93",
+            "estimation": "03:15",
+            "genres": "Action, Fantasy",
+            "animeId": "kikansha-no-mahou-wa-tokubetsu-desu-season-2",
+            "href": "/samehadaku/anime/kikansha-no-mahou-wa-tokubetsu-desu-season-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/kikansha-no-mahou-wa-tokubetsu-desu-season-2/"
+          },
+          {
+            "title": "FX Senshi Kurumi-chan",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/FX-Senshi-Kurumi-chan-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.96",
+            "estimation": "22:30",
+            "genres": "Adult Cast, Psychological",
+            "animeId": "fx-senshi-kurumi-chan",
+            "href": "/samehadaku/anime/fx-senshi-kurumi-chan",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/fx-senshi-kurumi-chan/"
+          }
+        ]
+      },
+      {
+        "day": "Jumaat",
+        "animeList": [
+          {
+            "title": "Tsuihou sareta Tensei Juukishi wa Game",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Tsuihou-sareta-Tensei-Juukishi-wa-Game-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.80",
+            "estimation": "02:00",
+            "genres": "Action, Adventure",
+            "animeId": "tsuihou-sareta-tensei-juukishi-wa-game",
+            "href": "/samehadaku/anime/tsuihou-sareta-tensei-juukishi-wa-game",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tsuihou-sareta-tensei-juukishi-wa-game/"
+          },
+          {
+            "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx212503-sXBpRZr96c4e-214x300.jpg",
+            "type": "TV",
+            "score": "★ 6.73",
+            "estimation": "02:30",
+            "genres": "Action, Fantasy",
+            "animeId": "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+            "href": "/samehadaku/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2/"
+          },
+          {
+            "title": "Tokyo Revengers S4",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx178083-bg7pg6TCHwtG-207x300.jpg",
+            "type": "TV",
+            "score": "★ 7.75",
+            "estimation": "17:00",
+            "genres": "Action, Delinquents",
+            "animeId": "tokyo-revengers-s4",
+            "href": "/samehadaku/anime/tokyo-revengers-s4",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tokyo-revengers-s4/"
+          }
+        ]
+      },
+      {
+        "day": "Sabtu",
+        "animeList": [
+          {
+            "title": "Hotaru no Yomeiri",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Hotaru-no-Yomeiri-213x300.jpg",
+            "type": "TV",
+            "score": "★ 7.73",
+            "estimation": "01:00",
+            "genres": "Historical, Romance",
+            "animeId": "hotaru-no-yomeiri",
+            "href": "/samehadaku/anime/hotaru-no-yomeiri",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/hotaru-no-yomeiri/"
+          },
+          {
+            "title": "Tougen Anki: Nikko Kegon no Taki-hen",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Tougen-Anki-Nikko-Kegon-no-Taki-hen-212x300.jpg",
+            "type": "TV",
+            "score": "★ 7.27",
+            "estimation": "02:00",
+            "genres": "Action, Fantasy",
+            "animeId": "tougen-anki-nikko-kegon-no-taki-hen",
+            "href": "/samehadaku/anime/tougen-anki-nikko-kegon-no-taki-hen",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tougen-anki-nikko-kegon-no-taki-hen/"
+          },
+          {
+            "title": "Shuiro no Kamen",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx195571-fvj7u5GI7BRT-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.84",
+            "estimation": "19:30",
+            "genres": "Action, Fantasy",
+            "animeId": "shuiro-no-kamen",
+            "href": "/samehadaku/anime/shuiro-no-kamen",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/shuiro-no-kamen/"
+          },
+          {
+            "title": "Black Clover Season 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Black-Clover-Season-2-212x300.jpg",
+            "type": "TV",
+            "score": "★ 8.89",
+            "estimation": "23.59",
+            "genres": "Action, Fantasy",
+            "animeId": "black-clover-season-2",
+            "href": "/samehadaku/anime/black-clover-season-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/black-clover-season-2/"
+          },
+          {
+            "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Tensei-shita-Daiseijo-wa-Seijo-de-Aru-Koto-wo-Hitakakusu-213x300.jpg",
+            "type": "TV",
+            "score": "★ 7.03",
+            "estimation": "23:00",
+            "genres": "Action, Adventure",
+            "animeId": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+            "href": "/samehadaku/anime/tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu/"
+          },
+          {
+            "title": "Romelia Senki",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/R-212x300.png",
+            "type": "TV",
+            "score": "★ 7.24",
+            "estimation": "23:55",
+            "genres": "Action, Fantasy",
+            "animeId": "romelia-senki",
+            "href": "/samehadaku/anime/romelia-senki",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/romelia-senki/"
+          }
+        ]
+      },
+      {
+        "day": "Minggu",
+        "animeList": [
+          {
+            "title": "Magical★Explorer",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/160106-213x300.jpg",
+            "type": "TV",
+            "score": "★ 6.66",
+            "estimation": "01:00",
+            "genres": "Adventure, Comedy",
+            "animeId": "magical%e2%98%85explorer",
+            "href": "/samehadaku/anime/magical%e2%98%85explorer",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/magical%e2%98%85explorer/"
+          },
+          {
+            "title": "#Zombie Sagashitemasu",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.60",
+            "estimation": "01:00",
+            "genres": "Adventure, Shounen",
+            "animeId": "zombie-sagashitemasu",
+            "href": "/samehadaku/anime/zombie-sagashitemasu",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/zombie-sagashitemasu/"
+          },
+          {
+            "title": "Kusuriya no Hitorigoto Season 3",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/160277-212x300.jpg",
+            "type": "TV",
+            "score": "★ 8.38",
+            "estimation": "01:00",
+            "genres": "Drama, Mystery",
+            "animeId": "kusuriya-no-hitorigoto-season-3",
+            "href": "/samehadaku/anime/kusuriya-no-hitorigoto-season-3",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/kusuriya-no-hitorigoto-season-3/"
+          },
+          {
+            "title": "Kashita Maryoku",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/sdasdasdasdasd-212x300.jpg",
+            "type": "TV",
+            "score": "★ 6.25",
+            "estimation": "03:00",
+            "genres": "Action, Fantasy",
+            "animeId": "kashita-maryoku",
+            "href": "/samehadaku/anime/kashita-maryoku",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/kashita-maryoku/"
+          },
+          {
+            "title": "Digimon Beatbreak",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/10/151242-213x300.jpg",
+            "type": "TV",
+            "score": "★ 7.10",
+            "estimation": "12:30",
+            "genres": "Action, Adventure",
+            "animeId": "digimon-beatbreak",
+            "href": "/samehadaku/anime/digimon-beatbreak",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/digimon-beatbreak/"
+          },
+          {
+            "title": "Ao no Hako Season 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Ao-no-Hako-Season-2-212x300.jpg",
+            "type": "TV",
+            "score": "★ 8.25",
+            "estimation": "18:00",
+            "genres": "Love Polygon, Romance",
+            "animeId": "ao-no-hako-season-2",
+            "href": "/samehadaku/anime/ao-no-hako-season-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-no-hako-season-2/"
+          },
+          {
+            "title": "Diamond no Ace Act II Season 2 Cour 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/DAceC2-209x300.png",
+            "type": "TV",
+            "score": "★ 7.76",
+            "estimation": "18:30",
+            "genres": "School, Shounen",
+            "animeId": "diamond-no-ace-act-ii-season-2-cour-2",
+            "href": "/samehadaku/anime/diamond-no-ace-act-ii-season-2-cour-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/diamond-no-ace-act-ii-season-2-cour-2/"
+          },
+          {
+            "title": "Mission: Yozakura Family Season 2 Part 2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Mission-Yozakura-Family-Season-2-Part-2-212x300.jpg",
+            "type": "TV",
+            "score": "★ 7.47",
+            "estimation": "18:30",
+            "genres": "Action, Comedy",
+            "animeId": "mission-yozakura-family-season-2-part-2",
+            "href": "/samehadaku/anime/mission-yozakura-family-season-2-part-2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/mission-yozakura-family-season-2-part-2/"
+          },
+          {
+            "title": "Ao Ashi S2",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx191788-XC6F24LdX6a4-212x300.jpg",
+            "type": "TV",
+            "score": "★ 8.19",
+            "estimation": "18:30",
+            "genres": "Seinen, Sports",
+            "animeId": "ao-ashi-s2",
+            "href": "/samehadaku/anime/ao-ashi-s2",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/ao-ashi-s2/"
+          },
+          {
+            "title": "Tank Chair",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/159472-212x300.jpg",
+            "type": "TV",
+            "score": "",
+            "estimation": "23:00",
+            "genres": "Action",
+            "animeId": "tank-chair",
+            "href": "/samehadaku/anime/tank-chair",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/tank-chair/"
+          },
+          {
+            "title": "Overgeared",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/09/bx212888-NhyvqPt5aIuJ-196x300.jpg",
+            "type": "TV",
+            "score": "★ 7.33",
+            "estimation": "23:30",
+            "genres": "Action, Fantasy",
+            "animeId": "overgeared",
+            "href": "/samehadaku/anime/overgeared",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/overgeared/"
+          },
+          {
+            "title": "Yowaki Max",
+            "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx200455-P3XStRQMJ7Di-211x300.png",
+            "type": "TV",
+            "score": "",
+            "estimation": "23:55",
+            "genres": "Isekai, Romance",
+            "animeId": "yowaki-max",
+            "href": "/samehadaku/anime/yowaki-max",
+            "samehadakuUrl": "https://v2.samehadaku.how/anime/yowaki-max/"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "pagination": null,
+    "source": "samehadaku",
+    "stale": false
+  }
+}

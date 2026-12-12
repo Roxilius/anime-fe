@@ -1,0 +1,517 @@
+{
+  "success": true,
+  "data": {
+    "genreList": [
+      {
+        "title": "Action",
+        "genreId": "action",
+        "href": "/samehadaku/genres/action",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/action"
+      },
+      {
+        "title": "Adult Cast",
+        "genreId": "adult-cast",
+        "href": "/samehadaku/genres/adult-cast",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/adult-cast"
+      },
+      {
+        "title": "Adventure",
+        "genreId": "adventure",
+        "href": "/samehadaku/genres/adventure",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure"
+      },
+      {
+        "title": "Anthropomorphic",
+        "genreId": "anthropomorphic",
+        "href": "/samehadaku/genres/anthropomorphic",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/anthropomorphic"
+      },
+      {
+        "title": "Avant Garde",
+        "genreId": "avant-garde",
+        "href": "/samehadaku/genres/avant-garde",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/avant-garde"
+      },
+      {
+        "title": "Award Winning",
+        "genreId": "award-winning",
+        "href": "/samehadaku/genres/award-winning",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/award-winning"
+      },
+      {
+        "title": "CGDCT",
+        "genreId": "cgdct",
+        "href": "/samehadaku/genres/cgdct",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/cgdct"
+      },
+      {
+        "title": "Childcare",
+        "genreId": "childcare",
+        "href": "/samehadaku/genres/childcare",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/childcare"
+      },
+      {
+        "title": "Comedy",
+        "genreId": "comedy",
+        "href": "/samehadaku/genres/comedy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy"
+      },
+      {
+        "title": "Delinquents",
+        "genreId": "delinquents",
+        "href": "/samehadaku/genres/delinquents",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/delinquents"
+      },
+      {
+        "title": "Dementia",
+        "genreId": "dementia",
+        "href": "/samehadaku/genres/dementia",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/dementia"
+      },
+      {
+        "title": "Demons",
+        "genreId": "demons",
+        "href": "/samehadaku/genres/demons",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/demons"
+      },
+      {
+        "title": "Detective",
+        "genreId": "detective",
+        "href": "/samehadaku/genres/detective",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/detective"
+      },
+      {
+        "title": "Drama",
+        "genreId": "drama",
+        "href": "/samehadaku/genres/drama",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/drama"
+      },
+      {
+        "title": "Ecchi",
+        "genreId": "ecchi",
+        "href": "/samehadaku/genres/ecchi",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/ecchi"
+      },
+      {
+        "title": "Erotica",
+        "genreId": "erotica",
+        "href": "/samehadaku/genres/erotica",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/erotica"
+      },
+      {
+        "title": "Family",
+        "genreId": "family",
+        "href": "/samehadaku/genres/family",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/family"
+      },
+      {
+        "title": "Fantasy",
+        "genreId": "fantasy",
+        "href": "/samehadaku/genres/fantasy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy"
+      },
+      {
+        "title": "Gag Humor",
+        "genreId": "gag-humor",
+        "href": "/samehadaku/genres/gag-humor",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gag-humor"
+      },
+      {
+        "title": "GagHumor",
+        "genreId": "gaghumor",
+        "href": "/samehadaku/genres/gaghumor",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gaghumor"
+      },
+      {
+        "title": "Game",
+        "genreId": "game",
+        "href": "/samehadaku/genres/game",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/game"
+      },
+      {
+        "title": "Gore",
+        "genreId": "gore",
+        "href": "/samehadaku/genres/gore",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gore"
+      },
+      {
+        "title": "Gourmet",
+        "genreId": "gourmet",
+        "href": "/samehadaku/genres/gourmet",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gourmet"
+      },
+      {
+        "title": "Harem",
+        "genreId": "harem",
+        "href": "/samehadaku/genres/harem",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/harem"
+      },
+      {
+        "title": "High Stakes Game",
+        "genreId": "high-stakes-game",
+        "href": "/samehadaku/genres/high-stakes-game",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/high-stakes-game"
+      },
+      {
+        "title": "Historical",
+        "genreId": "historical",
+        "href": "/samehadaku/genres/historical",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/historical"
+      },
+      {
+        "title": "Horror",
+        "genreId": "horror",
+        "href": "/samehadaku/genres/horror",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/horror"
+      },
+      {
+        "title": "Isekai",
+        "genreId": "isekai",
+        "href": "/samehadaku/genres/isekai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/isekai"
+      },
+      {
+        "title": "Iyashikei",
+        "genreId": "iyashikei",
+        "href": "/samehadaku/genres/iyashikei",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/iyashikei"
+      },
+      {
+        "title": "Josei",
+        "genreId": "josei",
+        "href": "/samehadaku/genres/josei",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/josei"
+      },
+      {
+        "title": "Kids",
+        "genreId": "kids",
+        "href": "/samehadaku/genres/kids",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/kids"
+      },
+      {
+        "title": "Love Polygon",
+        "genreId": "love-polygon",
+        "href": "/samehadaku/genres/love-polygon",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/love-polygon"
+      },
+      {
+        "title": "Love Status Quo",
+        "genreId": "love-status-quo",
+        "href": "/samehadaku/genres/love-status-quo",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/love-status-quo"
+      },
+      {
+        "title": "Magic",
+        "genreId": "magic",
+        "href": "/samehadaku/genres/magic",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/magic"
+      },
+      {
+        "title": "Mahou Shoujo",
+        "genreId": "mahou-shoujo",
+        "href": "/samehadaku/genres/mahou-shoujo",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/mahou-shoujo"
+      },
+      {
+        "title": "Martial Arts",
+        "genreId": "martial-arts",
+        "href": "/samehadaku/genres/martial-arts",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/martial-arts"
+      },
+      {
+        "title": "Mecha",
+        "genreId": "mecha",
+        "href": "/samehadaku/genres/mecha",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/mecha"
+      },
+      {
+        "title": "Medical",
+        "genreId": "medical",
+        "href": "/samehadaku/genres/medical",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/medical"
+      },
+      {
+        "title": "Military",
+        "genreId": "military",
+        "href": "/samehadaku/genres/military",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/military"
+      },
+      {
+        "title": "Music",
+        "genreId": "music",
+        "href": "/samehadaku/genres/music",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/music"
+      },
+      {
+        "title": "Mystery",
+        "genreId": "mystery",
+        "href": "/samehadaku/genres/mystery",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/mystery"
+      },
+      {
+        "title": "Mythology",
+        "genreId": "mythology",
+        "href": "/samehadaku/genres/mythology",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/mythology"
+      },
+      {
+        "title": "Organized Crime",
+        "genreId": "organized-crime",
+        "href": "/samehadaku/genres/organized-crime",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/organized-crime"
+      },
+      {
+        "title": "Otaku Culture",
+        "genreId": "otaku-culture",
+        "href": "/samehadaku/genres/otaku-culture",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/otaku-culture"
+      },
+      {
+        "title": "Parody",
+        "genreId": "parody",
+        "href": "/samehadaku/genres/parody",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/parody"
+      },
+      {
+        "title": "Performing Arts",
+        "genreId": "performing-arts",
+        "href": "/samehadaku/genres/performing-arts",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/performing-arts"
+      },
+      {
+        "title": "Police",
+        "genreId": "police",
+        "href": "/samehadaku/genres/police",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/police"
+      },
+      {
+        "title": "Psychological",
+        "genreId": "psychological",
+        "href": "/samehadaku/genres/psychological",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/psychological"
+      },
+      {
+        "title": "Reincarnation",
+        "genreId": "reincarnation",
+        "href": "/samehadaku/genres/reincarnation",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/reincarnation"
+      },
+      {
+        "title": "Romance",
+        "genreId": "romance",
+        "href": "/samehadaku/genres/romance",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/romance"
+      },
+      {
+        "title": "Romantic Subtext",
+        "genreId": "romantic-subtext",
+        "href": "/samehadaku/genres/romantic-subtext",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/romantic-subtext"
+      },
+      {
+        "title": "Romantic1",
+        "genreId": "romantic1",
+        "href": "/samehadaku/genres/romantic1",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/romantic1"
+      },
+      {
+        "title": "Samurai",
+        "genreId": "samurai",
+        "href": "/samehadaku/genres/samurai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/samurai"
+      },
+      {
+        "title": "School",
+        "genreId": "school",
+        "href": "/samehadaku/genres/school",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/school"
+      },
+      {
+        "title": "Sci-Fi",
+        "genreId": "sci-fi",
+        "href": "/samehadaku/genres/sci-fi",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi"
+      },
+      {
+        "title": "Seinen",
+        "genreId": "seinen",
+        "href": "/samehadaku/genres/seinen",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/seinen"
+      },
+      {
+        "title": "Shoujo",
+        "genreId": "shoujo",
+        "href": "/samehadaku/genres/shoujo",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/shoujo"
+      },
+      {
+        "title": "Shoujo Ai",
+        "genreId": "shoujo-ai",
+        "href": "/samehadaku/genres/shoujo-ai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/shoujo-ai"
+      },
+      {
+        "title": "Shounen",
+        "genreId": "shounen",
+        "href": "/samehadaku/genres/shounen",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen"
+      },
+      {
+        "title": "Showbiz",
+        "genreId": "showbiz",
+        "href": "/samehadaku/genres/showbiz",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/showbiz"
+      },
+      {
+        "title": "Slice of Life",
+        "genreId": "slice-of-life",
+        "href": "/samehadaku/genres/slice-of-life",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/slice-of-life"
+      },
+      {
+        "title": "Space",
+        "genreId": "space",
+        "href": "/samehadaku/genres/space",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/space"
+      },
+      {
+        "title": "Sports",
+        "genreId": "sports",
+        "href": "/samehadaku/genres/sports",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/sports"
+      },
+      {
+        "title": "Spring 2023",
+        "genreId": "spring-2023",
+        "href": "/samehadaku/genres/spring-2023",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/spring-2023"
+      },
+      {
+        "title": "Strategy Game",
+        "genreId": "strategy-game",
+        "href": "/samehadaku/genres/strategy-game",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/strategy-game"
+      },
+      {
+        "title": "Subtext",
+        "genreId": "subtext",
+        "href": "/samehadaku/genres/subtext",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/subtext"
+      },
+      {
+        "title": "Super Power",
+        "genreId": "super-power",
+        "href": "/samehadaku/genres/super-power",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/super-power"
+      },
+      {
+        "title": "Supernatural",
+        "genreId": "supernatural",
+        "href": "/samehadaku/genres/supernatural",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural"
+      },
+      {
+        "title": "Survival",
+        "genreId": "survival",
+        "href": "/samehadaku/genres/survival",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/survival"
+      },
+      {
+        "title": "Suspense",
+        "genreId": "suspense",
+        "href": "/samehadaku/genres/suspense",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/suspense"
+      },
+      {
+        "title": "Team",
+        "genreId": "team",
+        "href": "/samehadaku/genres/team",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/team"
+      },
+      {
+        "title": "Team Sports",
+        "genreId": "team-sports",
+        "href": "/samehadaku/genres/team-sports",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/team-sports"
+      },
+      {
+        "title": "TeamSports",
+        "genreId": "teamsports",
+        "href": "/samehadaku/genres/teamsports",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/teamsports"
+      },
+      {
+        "title": "Thriller",
+        "genreId": "thriller",
+        "href": "/samehadaku/genres/thriller",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/thriller"
+      },
+      {
+        "title": "Time Travel",
+        "genreId": "time-travel",
+        "href": "/samehadaku/genres/time-travel",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/time-travel"
+      },
+      {
+        "title": "Urban Fantasy",
+        "genreId": "urban-fantasy",
+        "href": "/samehadaku/genres/urban-fantasy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/urban-fantasy"
+      },
+      {
+        "title": "Vampire",
+        "genreId": "vampire",
+        "href": "/samehadaku/genres/vampire",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/vampire"
+      },
+      {
+        "title": "Video Game",
+        "genreId": "video-game",
+        "href": "/samehadaku/genres/video-game",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/video-game"
+      },
+      {
+        "title": "VideoGame",
+        "genreId": "videogame",
+        "href": "/samehadaku/genres/videogame",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/videogame"
+      },
+      {
+        "title": "vidiogame",
+        "genreId": "vidiogame",
+        "href": "/samehadaku/genres/vidiogame",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/vidiogame"
+      },
+      {
+        "title": "Villainess",
+        "genreId": "villainess",
+        "href": "/samehadaku/genres/villainess",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/villainess"
+      },
+      {
+        "title": "Visual Arts",
+        "genreId": "visual-arts",
+        "href": "/samehadaku/genres/visual-arts",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/visual-arts"
+      },
+      {
+        "title": "Work Life",
+        "genreId": "work-life",
+        "href": "/samehadaku/genres/work-life",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/work-life"
+      },
+      {
+        "title": "Workplace",
+        "genreId": "workplace",
+        "href": "/samehadaku/genres/workplace",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/workplace"
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "pagination": null,
+    "source": "samehadaku",
+    "stale": false
+  }
+}

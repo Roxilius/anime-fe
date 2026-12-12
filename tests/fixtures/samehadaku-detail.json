@@ -1,0 +1,235 @@
+{
+  "success": true,
+  "data": {
+    "title": "#Zombie Sagashitemasu",
+    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu.jpg",
+    "score": {
+      "value": "7.23",
+      "users": ""
+    },
+    "japanese": "#ゾンビさがしてます",
+    "synonyms": "",
+    "english": "#I'm Looking For a Zombie",
+    "status": "Ongoing",
+    "type": "TV",
+    "source": "Manga",
+    "duration": "23 min. per ep.",
+    "episodes": 12,
+    "season": "Fall 2026",
+    "studios": "Studio Comet",
+    "producers": "Kadokawa",
+    "aired": "Oct 3, 2026 to ?",
+    "trailer": "",
+    "synopsis": {
+      "paragraphs": [
+        "Berlatar di dunia yang 90% umat manusianya terjangkit dan mati karena penyakit yang sangat ganas—lalu bangkit kmbali sebagai zombie. Tiga belas tahun telah berlalu sejak “Hari Merah,” hari runtuhnya tatanan masyarakat terjadi. Manusia yang masih hidup sekarang tinggal jauh dari kota beesar, dan masih bereharap untuk bisa kembali suatu saat nanti. Generas baru yang sepenuhnya tidak mengenal dunia sebelum peristiwa “Hari Merah” pun mulai tumbuh dan berkembang.",
+        "Cerita ini bermula ketika Aki, yang tidak memiliki kenangan dunia seblum kehancurannya—melarikan diri dari desa bersama teman-teman dekatnya, Haru dan Natsuki, demi mencari sang ayah yang hilang. Ketika mereka melangkah ke dunia luar, mereka mendapati diri mereka dikepung oleh zombie! Di tengah perjalanan, mereka menyelamatkan Yu dan Sakura, lalu berlindung di sebuah depo rumah. Mereka menyusun rencana, dan serangan balik pun dimulai—!!",
+        "[#I’m Looking For a Zombie]"
+      ],
+      "connections": []
+    },
+    "genreList": [
+      {
+        "title": "Adventure",
+        "genreId": "adventure",
+        "href": "/samehadaku/genres/adventure",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+      },
+      {
+        "title": "Shounen",
+        "genreId": "shounen",
+        "href": "/samehadaku/genres/shounen",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+      },
+      {
+        "title": "Survival",
+        "genreId": "survival",
+        "href": "/samehadaku/genres/survival",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/survival/"
+      },
+      {
+        "title": "Action",
+        "genreId": "action",
+        "href": "/samehadaku/genres/action",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+      },
+      {
+        "title": "Comedy",
+        "genreId": "comedy",
+        "href": "/samehadaku/genres/comedy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+      },
+      {
+        "title": "Fantasy",
+        "genreId": "fantasy",
+        "href": "/samehadaku/genres/fantasy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+      },
+      {
+        "title": "Drama",
+        "genreId": "drama",
+        "href": "/samehadaku/genres/drama",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/drama/"
+      },
+      {
+        "title": "Romance",
+        "genreId": "romance",
+        "href": "/samehadaku/genres/romance",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/romance/"
+      },
+      {
+        "title": "Sci-Fi",
+        "genreId": "sci-fi",
+        "href": "/samehadaku/genres/sci-fi",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+      },
+      {
+        "title": "Military",
+        "genreId": "military",
+        "href": "/samehadaku/genres/military",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/military/"
+      },
+      {
+        "title": "Music",
+        "genreId": "music",
+        "href": "/samehadaku/genres/music",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/music/"
+      },
+      {
+        "title": "Performing Arts",
+        "genreId": "performing-arts",
+        "href": "/samehadaku/genres/performing-arts",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/performing-arts/"
+      },
+      {
+        "title": "School",
+        "genreId": "school",
+        "href": "/samehadaku/genres/school",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+      },
+      {
+        "title": "Gag Humor",
+        "genreId": "gag-humor",
+        "href": "/samehadaku/genres/gag-humor",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gag-humor/"
+      },
+      {
+        "title": "Historical",
+        "genreId": "historical",
+        "href": "/samehadaku/genres/historical",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+      },
+      {
+        "title": "Parody",
+        "genreId": "parody",
+        "href": "/samehadaku/genres/parody",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/parody/"
+      },
+      {
+        "title": "Samurai",
+        "genreId": "samurai",
+        "href": "/samehadaku/genres/samurai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/samurai/"
+      },
+      {
+        "title": "Isekai",
+        "genreId": "isekai",
+        "href": "/samehadaku/genres/isekai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/isekai/"
+      },
+      {
+        "title": "Reincarnation",
+        "genreId": "reincarnation",
+        "href": "/samehadaku/genres/reincarnation",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/reincarnation/"
+      },
+      {
+        "title": "Supernatural",
+        "genreId": "supernatural",
+        "href": "/samehadaku/genres/supernatural",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+      },
+      {
+        "title": "Gore",
+        "genreId": "gore",
+        "href": "/samehadaku/genres/gore",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gore/"
+      },
+      {
+        "title": "Urban Fantasy",
+        "genreId": "urban-fantasy",
+        "href": "/samehadaku/genres/urban-fantasy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/urban-fantasy/"
+      }
+    ],
+    "batchList": [],
+    "episodeList": [
+      {
+        "title": 10,
+        "episodeId": "zombie-sagashitemasu-episode-10",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-10",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-10/"
+      },
+      {
+        "title": 9,
+        "episodeId": "zombie-sagashitemasu-episode-9",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-9",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-9/"
+      },
+      {
+        "title": 8,
+        "episodeId": "zombie-sagashitemasu-episode-8",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-8",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-8/"
+      },
+      {
+        "title": 7,
+        "episodeId": "zombie-sagashitemasu-episode-7",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-7",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-7/"
+      },
+      {
+        "title": 6,
+        "episodeId": "zombie-sagashitemasu-episode-6",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-6",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-6/"
+      },
+      {
+        "title": 5,
+        "episodeId": "zombie-sagashitemasu-episode-5",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-5",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-5/"
+      },
+      {
+        "title": 4,
+        "episodeId": "zombie-sagashitemasu-episode-4",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-4",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-4/"
+      },
+      {
+        "title": 3,
+        "episodeId": "zombie-sagashitemasu-episode-3",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-3",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-3/"
+      },
+      {
+        "title": 2,
+        "episodeId": "zombie-sagashitemasu-episode-2",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-2/"
+      },
+      {
+        "title": 1,
+        "episodeId": "zombie-sagashitemasu-episode-1",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-1",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-1/"
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "pagination": null,
+    "source": "samehadaku",
+    "stale": false
+  }
+}

@@ -1,0 +1,793 @@
+{
+  "success": true,
+  "data": {
+    "title": "#Zombie Sagashitemasu Episode 10",
+    "animeId": "zombie-sagashitemasu",
+    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-10-300x169.jpg",
+    "releasedOn": "2 Jam yang lalu",
+    "defaultStreamingUrl": "https://sametv.online/embed/6738a1260bda1de869b1b0667f3fb659",
+    "hasPrevEpisode": true,
+    "prevEpisode": {
+      "title": "Prev",
+      "episodeId": "zombie-sagashitemasu-episode-9",
+      "href": "/samehadaku/episode/zombie-sagashitemasu-episode-9",
+      "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-9/"
+    },
+    "hasNextEpisode": false,
+    "nextEpisode": null,
+    "synopsis": {
+      "paragraphs": [
+        "Nonton Streaming anime #Zombie Sagashitemasu Episode 10, download #Zombie Sagashitemasu Episode 10 HD Subtitle Indonesia terbaru di Samehadaku!                            \n                                    Berlatar di dunia yang 90% umat manusianya terjangkit dan mati karena penyakit yang sangat ganas—lalu bangkit kmbali sebagai zombie. Tiga belas tahun telah berlalu sejak \"Hari Merah,\" hari runtuhnya tatanan masyarakat terjadi. Manusia yang masih hidup sekarang tinggal jauh dari kota beesar, dan masih bereharap untuk bisa kembali suatu saat nanti. Generas baru yang sepenuhnya tidak mengenal dunia sebelum peristiwa \"Hari Merah\" pun mulai tumbuh dan berkembang. \n\nCerita ini bermula ketika Aki, yang tidak memiliki kenangan dunia seblum kehancurannya—melarikan diri dari desa bersama teman-teman dekatnya, Haru dan Natsuki, demi mencari sang ayah yang hilang. Ketika mereka melangkah ke dunia luar, mereka mendapati diri mereka dikepung oleh zombie! Di tengah perjalanan, mereka menyelamatkan Yu dan Sakura, lalu berlindung di sebuah depo rumah. Mereka menyusun rencana, dan serangan balik pun dimulai—!!\n\n \n\n[#I'm Looking For a Zombie]"
+      ],
+      "connections": []
+    },
+    "genreList": [
+      {
+        "title": "Adventure",
+        "genreId": "adventure",
+        "href": "/samehadaku/genres/adventure",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/adventure/"
+      },
+      {
+        "title": "Shounen",
+        "genreId": "shounen",
+        "href": "/samehadaku/genres/shounen",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+      },
+      {
+        "title": "Survival",
+        "genreId": "survival",
+        "href": "/samehadaku/genres/survival",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/survival/"
+      },
+      {
+        "title": "Drama",
+        "genreId": "drama",
+        "href": "/samehadaku/genres/drama",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/drama/"
+      },
+      {
+        "title": "Music",
+        "genreId": "music",
+        "href": "/samehadaku/genres/music",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/music/"
+      },
+      {
+        "title": "Performing Arts",
+        "genreId": "performing-arts",
+        "href": "/samehadaku/genres/performing-arts",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/performing-arts/"
+      },
+      {
+        "title": "School",
+        "genreId": "school",
+        "href": "/samehadaku/genres/school",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+      },
+      {
+        "title": "Action",
+        "genreId": "action",
+        "href": "/samehadaku/genres/action",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+      },
+      {
+        "title": "Comedy",
+        "genreId": "comedy",
+        "href": "/samehadaku/genres/comedy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+      },
+      {
+        "title": "Gag Humor",
+        "genreId": "gag-humor",
+        "href": "/samehadaku/genres/gag-humor",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gag-humor/"
+      },
+      {
+        "title": "Historical",
+        "genreId": "historical",
+        "href": "/samehadaku/genres/historical",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+      },
+      {
+        "title": "Parody",
+        "genreId": "parody",
+        "href": "/samehadaku/genres/parody",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/parody/"
+      },
+      {
+        "title": "Samurai",
+        "genreId": "samurai",
+        "href": "/samehadaku/genres/samurai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/samurai/"
+      },
+      {
+        "title": "Sci-Fi",
+        "genreId": "sci-fi",
+        "href": "/samehadaku/genres/sci-fi",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+      },
+      {
+        "title": "Fantasy",
+        "genreId": "fantasy",
+        "href": "/samehadaku/genres/fantasy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+      },
+      {
+        "title": "Isekai",
+        "genreId": "isekai",
+        "href": "/samehadaku/genres/isekai",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/isekai/"
+      },
+      {
+        "title": "Reincarnation",
+        "genreId": "reincarnation",
+        "href": "/samehadaku/genres/reincarnation",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/reincarnation/"
+      },
+      {
+        "title": "Supernatural",
+        "genreId": "supernatural",
+        "href": "/samehadaku/genres/supernatural",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+      },
+      {
+        "title": "Gore",
+        "genreId": "gore",
+        "href": "/samehadaku/genres/gore",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/gore/"
+      },
+      {
+        "title": "Urban Fantasy",
+        "genreId": "urban-fantasy",
+        "href": "/samehadaku/genres/urban-fantasy",
+        "samehadakuUrl": "https://v2.samehadaku.how/genre/urban-fantasy/"
+      }
+    ],
+    "server": {
+      "qualities": [
+        {
+          "title": "unknown",
+          "serverList": [
+            {
+              "title": "VIP HD",
+              "serverId": "AAE8B-6-xhmyrq-597A6A58hf",
+              "href": "/samehadaku/server/AAE8B-6-xhmyrq-597A6A58hf"
+            },
+            {
+              "title": "Blogspot",
+              "serverId": "AAE8B-8-xhmyrq-597A6A58hf",
+              "href": "/samehadaku/server/AAE8B-8-xhmyrq-597A6A58hf"
+            },
+            {
+              "title": "VIP STREAMING",
+              "serverId": "AAE8B-9-xhmyrq-597A6A58hf",
+              "href": "/samehadaku/server/AAE8B-9-xhmyrq-597A6A58hf"
+            }
+          ]
+        },
+        {
+          "title": "360p",
+          "serverList": []
+        },
+        {
+          "title": "480p",
+          "serverList": [
+            {
+              "title": "Mega 480p",
+              "serverId": "AAE8B-A-xhmyrq-597A6A58hf",
+              "href": "/samehadaku/server/AAE8B-A-xhmyrq-597A6A58hf"
+            }
+          ]
+        },
+        {
+          "title": "720p",
+          "serverList": [
+            {
+              "title": "Mega 720p",
+              "serverId": "AAE8B-B-xhmyrq-597A6A58hf",
+              "href": "/samehadaku/server/AAE8B-B-xhmyrq-597A6A58hf"
+            }
+          ]
+        },
+        {
+          "title": "1080p",
+          "serverList": [
+            {
+              "title": "Mega 1080p",
+              "serverId": "AAE8B-C-xhmyrq-597A6A58hf",
+              "href": "/samehadaku/server/AAE8B-C-xhmyrq-597A6A58hf"
+            }
+          ]
+        },
+        {
+          "title": "4k",
+          "serverList": []
+        }
+      ]
+    },
+    "downloadUrl": {
+      "formats": [
+        {
+          "title": "MKV",
+          "qualities": [
+            {
+              "title": "360p",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/zX92kZs5"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/wIG6N59Kvz"
+                },
+                {
+                  "title": "Acefile",
+                  "url": "https://acefile.co/f/112545752/zosg-10-360p-samehadaku-care-mkv"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/FxdJ51hs"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/3nqzt3z7onvd6p2/ZoSg-10-360p-MKV-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "480p",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/ZvZpKVR4"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/D9fMRvgWVY"
+                },
+                {
+                  "title": "Acefile",
+                  "url": "https://acefile.co/f/112545734/zosg-10-480p-samehadaku-care-mkv"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/nMtXqqkQ"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/7nswc3h0q7gvkuz/ZoSg-10-480p-MKV-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "720p",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/ogzGe2BR"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/362ZmtJSag"
+                },
+                {
+                  "title": "Acefile",
+                  "url": "https://acefile.co/f/112545745/zosg-10-720p-samehadaku-care-mkv"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/a2tmMCG9"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/syjh5x1co0drbhc/ZoSg-10-720p-MKV-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "1080p",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/nyzsm1og"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/sNaWboym60"
+                },
+                {
+                  "title": "Acefile",
+                  "url": "https://acefile.co/f/112545754/zosg-10-1080p-samehadaku-care-mkv"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/WdRiXtam"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/drrjw7djz56bwv0/ZoSg-10-1080p-MKV-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "VIP HD",
+              "urls": [
+                {
+                  "title": "MULTI RESOLUSI 360p-1080p",
+                  "url": "https://sametv.online/download/6738a1260bda1de869b1b0667f3fb659"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "MP4",
+          "qualities": [
+            {
+              "title": "360p",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/SkkAEI0A"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/OapI9iyvhe"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/MFdVzMLL"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/uwn0p7ev1k9hk3o/ZoSg-10-360p-MP4-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "480p",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/1mqs5xdn"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/VXH8plST9Q"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/zRD2gm4g"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/veioqc0ew6487cp/ZoSg-10-480p-MP4-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "MP4HD",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/uzbVgk51"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/IjbvpLLBjs"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/wuFjMTCM"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/98sfe2m21ijuobh/ZoSg-10-MP4HD-MP4-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            },
+            {
+              "title": "FULLHD",
+              "urls": [
+                {
+                  "title": "Gofile",
+                  "url": "https://gofile.io/d/WEbX5NA2"
+                },
+                {
+                  "title": "Filedon",
+                  "url": "https://filedon.co/view/Hw97QJYW6Y"
+                },
+                {
+                  "title": "Pixeldrain",
+                  "url": "https://pixeldrain.com/u/Wmt1ifSF"
+                },
+                {
+                  "title": "Mediafire (RAR)",
+                  "url": "https://www.mediafire.com/file/6rvgmb0gchcnsag/ZoSg-10-FULLHD-MP4-SAMEHADAKU.CARE.rar/file"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "x265 [Mode Irit Kuota tapi Kualitas Sama Beningnya]",
+          "qualities": [
+            {
+              "title": "480p",
+              "urls": []
+            },
+            {
+              "title": "720p",
+              "urls": []
+            },
+            {
+              "title": "1080p",
+              "urls": []
+            },
+            {
+              "title": "VIP x265",
+              "urls": []
+            }
+          ]
+        }
+      ]
+    },
+    "recommendedEpisodeList": [
+      {
+        "title": "#Zombie Sagashitemasu Episode 10",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-10-300x169.jpg",
+        "releaseDate": "13 December 2026",
+        "episodeId": "zombie-sagashitemasu-episode-10",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-10",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-10/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 9",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-9-300x169.jpg",
+        "releaseDate": "6 December 2026",
+        "episodeId": "zombie-sagashitemasu-episode-9",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-9",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-9/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 8",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/11/Zombie-Sagashitemasu-Episode-8-300x169.jpg",
+        "releaseDate": "29 November 2026",
+        "episodeId": "zombie-sagashitemasu-episode-8",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-8",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-8/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 7",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/11/Zombie-Sagashitemasu-Episode-7-300x169.jpg",
+        "releaseDate": "22 November 2026",
+        "episodeId": "zombie-sagashitemasu-episode-7",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-7",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-7/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 6",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/11/Zombie-Sagashitemasu-Episode-6-300x169.jpg",
+        "releaseDate": "15 November 2026",
+        "episodeId": "zombie-sagashitemasu-episode-6",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-6",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-6/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 5",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/11/Zombie-Sagashitemasu-Episode-5-300x169.jpg",
+        "releaseDate": "1 November 2026",
+        "episodeId": "zombie-sagashitemasu-episode-5",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-5",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-5/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 4",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-Episode-4-300x169.jpg",
+        "releaseDate": "25 October 2026",
+        "episodeId": "zombie-sagashitemasu-episode-4",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-4",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-4/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 3",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-Episode-3-300x169.jpg",
+        "releaseDate": "18 October 2026",
+        "episodeId": "zombie-sagashitemasu-episode-3",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-3",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-3/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 2",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-Episode-2-300x169.jpg",
+        "releaseDate": "11 October 2026",
+        "episodeId": "zombie-sagashitemasu-episode-2",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-2",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-2/"
+      },
+      {
+        "title": "#Zombie Sagashitemasu Episode 1",
+        "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-Episode-1-300x169.jpg",
+        "releaseDate": "4 October 2026",
+        "episodeId": "zombie-sagashitemasu-episode-1",
+        "href": "/samehadaku/episode/zombie-sagashitemasu-episode-1",
+        "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-1/"
+      }
+    ],
+    "movie": {
+      "href": "/samehadaku/movies",
+      "samehadakuUrl": "https://v2.samehadaku.how/anime-movie/",
+      "animeList": [
+        {
+          "title": "Hibike! Euphonium: The Final Movie Part 1",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/09/bx188035-wTA4Yse8APa1-100x150.png",
+          "releaseDate": "Apr 24, 2026",
+          "animeId": "hibike-euphonium-the-final-movie-part-1",
+          "href": "/samehadaku/anime/hibike-euphonium-the-final-movie-part-1",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/hibike-euphonium-the-final-movie-part-1/",
+          "genreList": [
+            {
+              "title": "Drama",
+              "genreId": "drama",
+              "href": "/samehadaku/genres/drama",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/drama/"
+            },
+            {
+              "title": "Music",
+              "genreId": "music",
+              "href": "/samehadaku/genres/music",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/music/"
+            },
+            {
+              "title": "Performing Arts",
+              "genreId": "performing-arts",
+              "href": "/samehadaku/genres/performing-arts",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/performing-arts/"
+            },
+            {
+              "title": "School",
+              "genreId": "school",
+              "href": "/samehadaku/genres/school",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+            }
+          ]
+        },
+        {
+          "title": "Gintama Movie 3: Yoshiwara Daienjou",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/08/bx197474-jTeY1G9gtD8i-105x150.jpg",
+          "releaseDate": "Feb 13, 2026",
+          "animeId": "gintama-movie-3-yoshiwara-daienjou",
+          "href": "/samehadaku/anime/gintama-movie-3-yoshiwara-daienjou",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/gintama-movie-3-yoshiwara-daienjou/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Comedy",
+              "genreId": "comedy",
+              "href": "/samehadaku/genres/comedy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+            },
+            {
+              "title": "Gag Humor",
+              "genreId": "gag-humor",
+              "href": "/samehadaku/genres/gag-humor",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/gag-humor/"
+            },
+            {
+              "title": "Historical",
+              "genreId": "historical",
+              "href": "/samehadaku/genres/historical",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+            },
+            {
+              "title": "Parody",
+              "genreId": "parody",
+              "href": "/samehadaku/genres/parody",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/parody/"
+            },
+            {
+              "title": "Samurai",
+              "genreId": "samurai",
+              "href": "/samehadaku/genres/samurai",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/samurai/"
+            },
+            {
+              "title": "Sci-Fi",
+              "genreId": "sci-fi",
+              "href": "/samehadaku/genres/sci-fi",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            }
+          ]
+        },
+        {
+          "title": "Assassination Classroom the Movie: Our Time",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-106x150.jpg",
+          "releaseDate": "Mar 20, 2026",
+          "animeId": "assassination-classroom-the-movie-our-time",
+          "href": "/samehadaku/anime/assassination-classroom-the-movie-our-time",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Comedy",
+              "genreId": "comedy",
+              "href": "/samehadaku/genres/comedy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+            },
+            {
+              "title": "School",
+              "genreId": "school",
+              "href": "/samehadaku/genres/school",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            }
+          ]
+        },
+        {
+          "title": "Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Tensei-shitara-Slime-Datta-Ken-Movie-2-Soukai-no-Namida-hen-106x150.jpg",
+          "releaseDate": "Feb 27, 2026",
+          "animeId": "tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen",
+          "href": "/samehadaku/anime/tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Comedy",
+              "genreId": "comedy",
+              "href": "/samehadaku/genres/comedy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+            },
+            {
+              "title": "Fantasy",
+              "genreId": "fantasy",
+              "href": "/samehadaku/genres/fantasy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+            },
+            {
+              "title": "Isekai",
+              "genreId": "isekai",
+              "href": "/samehadaku/genres/isekai",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/isekai/"
+            },
+            {
+              "title": "Reincarnation",
+              "genreId": "reincarnation",
+              "href": "/samehadaku/genres/reincarnation",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/reincarnation/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            }
+          ]
+        },
+        {
+          "title": "Kimetsu no Yaiba – The Movie: Infinity Castle – Part 1: Akaza Returns",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/01/148216-106x150.jpg",
+          "releaseDate": "Jul 18, 2025",
+          "animeId": "kimetsu-no-yaiba-the-movie-infinity-castle-part-1-akaza-returns",
+          "href": "/samehadaku/anime/kimetsu-no-yaiba-the-movie-infinity-castle-part-1-akaza-returns",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/kimetsu-no-yaiba-the-movie-infinity-castle-part-1-akaza-returns/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Historical",
+              "genreId": "historical",
+              "href": "/samehadaku/genres/historical",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+            },
+            {
+              "title": "Supernatural",
+              "genreId": "supernatural",
+              "href": "/samehadaku/genres/supernatural",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+            }
+          ]
+        },
+        {
+          "title": "Chainsaw Man Reze-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/12/bx171627-ZN9D7P46yHnw-106x150.png",
+          "releaseDate": "Sep 19, 2025",
+          "animeId": "chainsaw-man-reze-hen-index",
+          "href": "/samehadaku/anime/chainsaw-man-reze-hen-index",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/chainsaw-man-reze-hen-index/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Fantasy",
+              "genreId": "fantasy",
+              "href": "/samehadaku/genres/fantasy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+            },
+            {
+              "title": "Gore",
+              "genreId": "gore",
+              "href": "/samehadaku/genres/gore",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/gore/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            },
+            {
+              "title": "Urban Fantasy",
+              "genreId": "urban-fantasy",
+              "href": "/samehadaku/genres/urban-fantasy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/urban-fantasy/"
+            }
+          ]
+        },
+        {
+          "title": "Sidonia no Kishi Ai Tsumugu Hoshi",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/07/108354-106x150.jpg",
+          "releaseDate": "Jun 4, 2021",
+          "animeId": "sidonia-no-kishi-ai-tsumugu-hoshi",
+          "href": "/samehadaku/anime/sidonia-no-kishi-ai-tsumugu-hoshi",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/sidonia-no-kishi-ai-tsumugu-hoshi/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Sci-Fi",
+              "genreId": "sci-fi",
+              "href": "/samehadaku/genres/sci-fi",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "meta": {
+    "cached": false,
+    "pagination": null,
+    "source": "samehadaku",
+    "stale": false
+  }
+}

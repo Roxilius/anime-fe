@@ -1,0 +1,618 @@
+{
+  "success": true,
+  "data": {
+    "Monday": [
+      {
+        "title": "World’s Best Martial Artist",
+        "slug": "worlds-best-martial-artist",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/09/Worlds-Best-Martial-Artist-Subtitle-Indonesia-768x1077.webp",
+        "episode": "at 02:51",
+        "type": "",
+        "status": "Unknown",
+        "sub": "3",
+        "release_time": "at 02:51",
+        "url": "https://donghive.vip/worlds-best-martial-artist/"
+      },
+      {
+        "title": "Under the Gate",
+        "slug": "under-the-gate",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/08/Under-the-Gate.jpg",
+        "episode": "at 01:37",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 01:37",
+        "url": "https://donghive.vip/under-the-gate/"
+      },
+      {
+        "title": "Action Monster Big Movie",
+        "slug": "action-monster-big-movie",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/04/Action-Monster-Big-Movie.webp",
+        "episode": "at 10:43",
+        "type": "",
+        "status": "Unknown",
+        "sub": "2",
+        "release_time": "at 10:43",
+        "url": "https://donghive.vip/action-monster-big-movie/"
+      },
+      {
+        "title": "Apotheosis",
+        "slug": "apotheosis",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/12/Apotheosis-S3.jpg",
+        "episode": "at 10:55",
+        "type": "",
+        "status": "Unknown",
+        "sub": "131",
+        "release_time": "at 10:55",
+        "url": "https://donghive.vip/apotheosis/"
+      },
+      {
+        "title": "Against the Sky Supreme",
+        "slug": "against-the-sky-supreme",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/Against.webp",
+        "episode": "released",
+        "type": "",
+        "status": "Unknown",
+        "sub": "573",
+        "release_time": null,
+        "url": "https://donghive.vip/against-the-sky-supreme/"
+      },
+      {
+        "title": "One Slash to the Heavens",
+        "slug": "one-slash-to-the-heavens",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/One-Slash-to-the-Heavens-768x1152.webp",
+        "episode": "released",
+        "type": "",
+        "status": "Unknown",
+        "sub": "21",
+        "release_time": null,
+        "url": "https://donghive.vip/one-slash-to-the-heavens/"
+      },
+      {
+        "title": "Supreme God Emperor",
+        "slug": "supreme-god-emperor",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
+        "episode": "released",
+        "type": "",
+        "status": "Unknown",
+        "sub": "664",
+        "release_time": null,
+        "url": "https://donghive.vip/supreme-god-emperor/"
+      },
+      {
+        "title": "Lingwu Continent",
+        "slug": "lingwu-continent",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/Lingwu-Continent-Subtitle-Indonesia-Anichin.site_.webp",
+        "episode": "released",
+        "type": "",
+        "status": "Unknown",
+        "sub": "239",
+        "release_time": null,
+        "url": "https://donghive.vip/lingwu-continent/"
+      },
+      {
+        "title": "Surviving The Apocalypse",
+        "slug": "surviving-the-apocalypse",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/11/Surviving-The-Apocalypse.webp",
+        "episode": "released",
+        "type": "",
+        "status": "Unknown",
+        "sub": "08",
+        "release_time": null,
+        "url": "https://donghive.vip/surviving-the-apocalypse/"
+      },
+      {
+        "title": "Swallowed Star",
+        "slug": "swallowed-star",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/swallowed-star-s4-768x1365.webp",
+        "episode": "released",
+        "type": "",
+        "status": "Unknown",
+        "sub": "253",
+        "release_time": null,
+        "url": "https://donghive.vip/swallowed-star/"
+      }
+    ],
+    "Tuesday": [
+      {
+        "title": "100.000 Years of Refining Qi",
+        "slug": "100-000-years-of-refining-qi",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/100.000-Years-of-Refining-Qi-1.jpg",
+        "episode": "at 02:43",
+        "type": "",
+        "status": "Unknown",
+        "sub": "400",
+        "release_time": "at 02:43",
+        "url": "https://donghive.vip/100-000-years-of-refining-qi/"
+      },
+      {
+        "title": "The Eternal Supreme Li Yunxiao",
+        "slug": "the-eternal-supreme-li-yunxiao",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/The-Eternal-Supreme-Li-Yunxiao-New-768x1024-1.jpg",
+        "episode": "at 03:31",
+        "type": "",
+        "status": "Unknown",
+        "sub": "34",
+        "release_time": "at 03:31",
+        "url": "https://donghive.vip/the-eternal-supreme-li-yunxiao/"
+      },
+      {
+        "title": "Shrouding The Heavens",
+        "slug": "shrouding-the-heavens",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/Shrouding-the-Heavens.jpg",
+        "episode": "at 03:39",
+        "type": "",
+        "status": "Unknown",
+        "sub": "193",
+        "release_time": "at 03:39",
+        "url": "https://donghive.vip/shrouding-the-heavens/"
+      },
+      {
+        "title": "Wealth and Wonder",
+        "slug": "wealth-and-wonder",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/06/Wealth-and-Wonder-768x1090.jpg",
+        "episode": "at 03:45",
+        "type": "",
+        "status": "Unknown",
+        "sub": "27",
+        "release_time": "at 03:45",
+        "url": "https://donghive.vip/wealth-and-wonder/"
+      },
+      {
+        "title": "Sword and Fairy 3",
+        "slug": "sword-and-fairy-3",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/12/Sword-and-Fairy-3-768x1077-1.jpg",
+        "episode": "at 03:49",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 03:49",
+        "url": "https://donghive.vip/sword-and-fairy-3/"
+      },
+      {
+        "title": "Aliens Among Immortal",
+        "slug": "aliens-among-immortal",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/03/Aliens-Among-Immortal-768x1023.jpg",
+        "episode": "at 04:07",
+        "type": "",
+        "status": "Unknown",
+        "sub": "61",
+        "release_time": "at 04:07",
+        "url": "https://donghive.vip/aliens-among-immortal/"
+      },
+      {
+        "title": "Kultivator vs Hero",
+        "slug": "kultivator-vs-hero",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/02/Kultivator-vs-Hero.webp",
+        "episode": "at 04:09",
+        "type": "",
+        "status": "Unknown",
+        "sub": "41",
+        "release_time": "at 04:09",
+        "url": "https://donghive.vip/kultivator-vs-hero/"
+      },
+      {
+        "title": "The Long March Toward the Universe",
+        "slug": "the-long-march-toward-the-universe",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/08/The-Long-March-Toward-the-Universe-768x1152.jpg",
+        "episode": "at 04:14",
+        "type": "",
+        "status": "Unknown",
+        "sub": "5",
+        "release_time": "at 04:14",
+        "url": "https://donghive.vip/the-long-march-toward-the-universe/"
+      },
+      {
+        "title": "God of Eternity",
+        "slug": "god-of-eternity",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/God-of-Eternity-768x1077-1.png",
+        "episode": "at 04:48",
+        "type": "",
+        "status": "Unknown",
+        "sub": "4",
+        "release_time": "at 04:48",
+        "url": "https://donghive.vip/god-of-eternity/"
+      },
+      {
+        "title": "Heaven Sealing Contract",
+        "slug": "heaven-sealing-contract",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/08/Heaven-Sealing-Contract-768x1152.jpg",
+        "episode": "at 11:20",
+        "type": "",
+        "status": "Unknown",
+        "sub": "14",
+        "release_time": "at 11:20",
+        "url": "https://donghive.vip/heaven-sealing-contract/"
+      },
+      {
+        "title": "Yi Nian Yong Heng",
+        "slug": "yi-nian-yong-heng",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/ynyh-final-768x1365.jpg",
+        "episode": "at 11:52",
+        "type": "",
+        "status": "Unknown",
+        "sub": "188",
+        "release_time": "at 11:52",
+        "url": "https://donghive.vip/yi-nian-yong-heng/"
+      },
+      {
+        "title": "Peerless Battle Spirit",
+        "slug": "peerless-battle-spirit",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/Peerless-Battle-Spirit-Subtitle-Indonesia.webp",
+        "episode": "at 21:56",
+        "type": "",
+        "status": "Unknown",
+        "sub": "196",
+        "release_time": "at 21:56",
+        "url": "https://donghive.vip/peerless-battle-spirit/"
+      }
+    ],
+    "Wednesday": [
+      {
+        "title": "Dragon God’s Myriad Forms: Dragon Soul",
+        "slug": "dragon-gods-myriad-forms-dragon-soul",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/12/Dragon-Gods-Myriad-Forms-Dragon-Soul.jpg",
+        "episode": "at 01:44",
+        "type": "",
+        "status": "Unknown",
+        "sub": "9",
+        "release_time": "at 01:44",
+        "url": "https://donghive.vip/dragon-gods-myriad-forms-dragon-soul/"
+      },
+      {
+        "title": "Raised by Demons: Panda Li",
+        "slug": "raised-by-demons-panda-li",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/Raised-by-Demons-Panda-Li-768x1057-1.jpg",
+        "episode": "at 01:48",
+        "type": "",
+        "status": "Unknown",
+        "sub": "19",
+        "release_time": "at 01:48",
+        "url": "https://donghive.vip/raised-by-demons-panda-li/"
+      },
+      {
+        "title": "Spiritual Realm Walker",
+        "slug": "spiritual-realm-walker",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/09/Spiritual-Realm-Walker.jpg",
+        "episode": "at 03:00",
+        "type": "",
+        "status": "Unknown",
+        "sub": "16",
+        "release_time": "at 03:00",
+        "url": "https://donghive.vip/spiritual-realm-walker/"
+      },
+      {
+        "title": "The Gate of Mystical Realm",
+        "slug": "the-gate-of-mystical-realm",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/11/The-Gate-of-Mystical-Realm.jpg",
+        "episode": "at 03:12",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 03:12",
+        "url": "https://donghive.vip/the-gate-of-mystical-realm/"
+      },
+      {
+        "title": "The Supreme Dantian",
+        "slug": "the-supreme-dantian",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/10/The-Supreme-Dantian.webp",
+        "episode": "at 03:34",
+        "type": "",
+        "status": "Unknown",
+        "sub": "36",
+        "release_time": "at 03:34",
+        "url": "https://donghive.vip/the-supreme-dantian/"
+      },
+      {
+        "title": "Urban Miracle Doctor",
+        "slug": "urban-miracle-doctor",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/04/Urban-Miracle-Doctor.webp",
+        "episode": "at 05:44",
+        "type": "",
+        "status": "Unknown",
+        "sub": "235",
+        "release_time": "at 05:44",
+        "url": "https://donghive.vip/urban-miracle-doctor/"
+      },
+      {
+        "title": "The Heavenly Fate Villain",
+        "slug": "the-heavenly-fate-villain",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/The-Heavenly-Fate-Villain-768x1077.png",
+        "episode": "at 05:49",
+        "type": "",
+        "status": "Unknown",
+        "sub": "44",
+        "release_time": "at 05:49",
+        "url": "https://donghive.vip/the-heavenly-fate-villain/"
+      }
+    ],
+    "Thursday": [
+      {
+        "title": "Against the Gods",
+        "slug": "against-the-gods",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/04/against-the-gods-s2-768x1249-1.jpg",
+        "episode": "at 01:46",
+        "type": "",
+        "status": "Unknown",
+        "sub": "67",
+        "release_time": "at 01:46",
+        "url": "https://donghive.vip/against-the-gods/"
+      },
+      {
+        "title": "Perfect World",
+        "slug": "perfect-world",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/6102684551348947810-768x1044.jpg",
+        "episode": "at 03:21",
+        "type": "",
+        "status": "Unknown",
+        "sub": "289",
+        "release_time": "at 03:21",
+        "url": "https://donghive.vip/perfect-world/"
+      },
+      {
+        "title": "Oriental Martial Academy",
+        "slug": "oriental-martial-academy",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/Oriental-Master-Academy.jpg",
+        "episode": "at 03:40",
+        "type": "",
+        "status": "Unknown",
+        "sub": "22",
+        "release_time": "at 03:40",
+        "url": "https://donghive.vip/oriental-martial-academy/"
+      },
+      {
+        "title": "Throne of Seal: The Crownless God",
+        "slug": "throne-of-seal-the-crownless-god",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/05/Throne-of-Seal-The-Crownless-God-768x1152.jpg",
+        "episode": "at 04:18",
+        "type": "",
+        "status": "Unknown",
+        "sub": "2",
+        "release_time": "at 04:18",
+        "url": "https://donghive.vip/throne-of-seal-the-crownless-god/"
+      },
+      {
+        "title": "The Guardian of Daxia",
+        "slug": "the-guardian-of-daxia",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/09/The-Guardian-of-Daxia-768x1078-1.webp",
+        "episode": "at 04:39",
+        "type": "",
+        "status": "Unknown",
+        "sub": "23",
+        "release_time": "at 04:39",
+        "url": "https://donghive.vip/the-guardian-of-daxia/"
+      },
+      {
+        "title": "Primeval Overlord",
+        "slug": "primeval-overlord",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/Primeval-Overlord-768x1365.jpg",
+        "episode": "at 05:45",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 05:45",
+        "url": "https://donghive.vip/primeval-overlord/"
+      },
+      {
+        "title": "Jade Dynasty",
+        "slug": "jade-dynasty",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/08/Jade-Dynasty-Final-Season-768x1077-1.jpg",
+        "episode": "at 05:47",
+        "type": "",
+        "status": "Unknown",
+        "sub": "97",
+        "release_time": "at 05:47",
+        "url": "https://donghive.vip/jade-dynasty/"
+      },
+      {
+        "title": "The Ravages Of Time Season 2",
+        "slug": "the-ravages-of-time",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/the-ravege-of-time-2-768x1075.jpg",
+        "episode": "at 07:04",
+        "type": "",
+        "status": "Unknown",
+        "sub": "7",
+        "release_time": "at 07:04",
+        "url": "https://donghive.vip/the-ravages-of-time/"
+      },
+      {
+        "title": "Slay the Gods Season 2",
+        "slug": "slay-the-gods-season-2",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/06/Slay-The-Gods-S2-Subtitle-Indonesia.jpg",
+        "episode": "at 11:12",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 11:12",
+        "url": "https://donghive.vip/slay-the-gods-season-2/"
+      },
+      {
+        "title": "Ever Night",
+        "slug": "ever-night",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/04/ever-night-768x1024.jpg",
+        "episode": "at 11:23",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 11:23",
+        "url": "https://donghive.vip/ever-night/"
+      }
+    ],
+    "Friday": [
+      {
+        "title": "The Great Ruler",
+        "slug": "the-great-ruler",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/01/TGR-Season-2.jpg",
+        "episode": "at 01:30",
+        "type": "",
+        "status": "Unknown",
+        "sub": "103",
+        "release_time": "at 01:30",
+        "url": "https://donghive.vip/the-great-ruler/"
+      },
+      {
+        "title": "Candle in the Tomb: Return to the South Sea",
+        "slug": "candle-in-the-tomb-return-to-the-south-sea",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/08/Candle-in-the-Tomb-Return-to-the-South-Sea-768x1077.webp",
+        "episode": "at 01:52",
+        "type": "",
+        "status": "Unknown",
+        "sub": "10",
+        "release_time": "at 01:52",
+        "url": "https://donghive.vip/candle-in-the-tomb-return-to-the-south-sea/"
+      },
+      {
+        "title": "Eat Around the Mortal World",
+        "slug": "eat-around-the-mortal-world",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/11/Eat-Around-the-Mortal-World-Subtitle-Indonesia.jpg",
+        "episode": "at 03:19",
+        "type": "",
+        "status": "Unknown",
+        "sub": "22",
+        "release_time": "at 03:19",
+        "url": "https://donghive.vip/eat-around-the-mortal-world/"
+      }
+    ],
+    "Saturday": [
+      {
+        "title": "A Good Day to Ascend",
+        "slug": "a-good-day-to-ascend",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/07/A-Good-Day-to-Ascend.jpg",
+        "episode": "at 01:12",
+        "type": "",
+        "status": "Unknown",
+        "sub": "24",
+        "release_time": "at 01:12",
+        "url": "https://donghive.vip/a-good-day-to-ascend/"
+      },
+      {
+        "title": "Divine Love – Deep Blue",
+        "slug": "divine-love-deep-blue",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/Divine-Love-–-Deep-Blue.jpg",
+        "episode": "at 02:27",
+        "type": "",
+        "status": "Unknown",
+        "sub": "8",
+        "release_time": "at 02:27",
+        "url": "https://donghive.vip/divine-love-deep-blue/"
+      },
+      {
+        "title": "A Record Of Immortality",
+        "slug": "a-record-of-immortality",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/A-Record-Of-Immortality-768x1365.jpg",
+        "episode": "at 03:35",
+        "type": "",
+        "status": "Unknown",
+        "sub": "204",
+        "release_time": "at 03:35",
+        "url": "https://donghive.vip/a-record-of-immortality/"
+      },
+      {
+        "title": "Lord of the Ancient God Grave",
+        "slug": "lord-of-the-ancient-god-grave",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/Lord-of-the-Ancient-God-Grave-Subtitle-Indonesia.webp",
+        "episode": "at 03:54",
+        "type": "",
+        "status": "Unknown",
+        "sub": "507",
+        "release_time": "at 03:54",
+        "url": "https://donghive.vip/lord-of-the-ancient-god-grave/"
+      },
+      {
+        "title": "Peerless Divine Emperor",
+        "slug": "peerless-divine-emperor",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/10/Peerless-Divine-Emperor-Subtitle-Indonesia.webp",
+        "episode": "at 10:30",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 10:30",
+        "url": "https://donghive.vip/peerless-divine-emperor/"
+      },
+      {
+        "title": "Dao of the Bizarre Immortal",
+        "slug": "dao-of-the-bizarre-immortal",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/12/Dao-of-the-Bizarre-Immortal.jpg",
+        "episode": "at 12:25",
+        "type": "",
+        "status": "Unknown",
+        "sub": "4",
+        "release_time": "at 12:25",
+        "url": "https://donghive.vip/dao-of-the-bizarre-immortal/"
+      }
+    ],
+    "Sunday": [
+      {
+        "title": "In Search of Gods",
+        "slug": "in-search-of-gods",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/03/In-Search-of-Gods.webp",
+        "episode": "at 02:08",
+        "type": "",
+        "status": "Unknown",
+        "sub": "??",
+        "release_time": "at 02:08",
+        "url": "https://donghive.vip/in-search-of-gods/"
+      },
+      {
+        "title": "Tales of Herding Gods",
+        "slug": "tales-of-herding-gods",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/02/herding-god-2025-768x1024.jpg",
+        "episode": "at 03:30",
+        "type": "",
+        "status": "Unknown",
+        "sub": "113",
+        "release_time": "at 03:30",
+        "url": "https://donghive.vip/tales-of-herding-gods/"
+      },
+      {
+        "title": "The new chronicles of extraordinary Beings: Preface",
+        "slug": "the-new-chronicles-of-extraordinary-beings-preface",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/07/The-new-chronicles-of-extraordinary-Beings-Preface.jpg",
+        "episode": "at 03:32",
+        "type": "",
+        "status": "Unknown",
+        "sub": "3",
+        "release_time": "at 03:32",
+        "url": "https://donghive.vip/the-new-chronicles-of-extraordinary-beings-preface/"
+      },
+      {
+        "title": "Lord of the Mysteries Special",
+        "slug": "lord-of-the-mysteries-special",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/06/Lord-of-Mysteries-SP-768x1077-1.jpg",
+        "episode": "at 04:11",
+        "type": "",
+        "status": "Unknown",
+        "sub": "4",
+        "release_time": "at 04:11",
+        "url": "https://donghive.vip/lord-of-the-mysteries-special/"
+      },
+      {
+        "title": "Heaven Scrap Master",
+        "slug": "heaven-scrap-master",
+        "poster": "https://donghive.vip/wp-content/uploads/2025/09/Screenshot-2025-09-29-112728.png",
+        "episode": "at 10:17",
+        "type": "",
+        "status": "Unknown",
+        "sub": "40",
+        "release_time": "at 10:17",
+        "url": "https://donghive.vip/heaven-scrap-master/"
+      },
+      {
+        "title": "Spirit Cage: No Regrets",
+        "slug": "spirit-cage-no-regrets",
+        "poster": "https://donghive.vip/wp-content/uploads/2026/12/Spirit-Cage-No-Regrets.webp",
+        "episode": "at 11:37",
+        "type": "",
+        "status": "Unknown",
+        "sub": "1",
+        "release_time": "at 11:37",
+        "url": "https://donghive.vip/spirit-cage-no-regrets/"
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "source": "donghub",
+    "stale": false
+  }
+}

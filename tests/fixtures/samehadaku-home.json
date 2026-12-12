@@ -1,0 +1,637 @@
+{
+  "success": true,
+  "data": {
+    "recent": {
+      "href": "/samehadaku/recent",
+      "samehadakuUrl": "https://v2.samehadaku.how/anime-terbaru/",
+      "animeList": [
+        {
+          "title": "Magical★Explorer",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-9-300x170.jpg",
+          "episodes": "12",
+          "releasedOn": "28 menit yang lalu",
+          "animeId": "magical%e2%98%85explorer",
+          "episodeId": "magical%e2%98%85explorer-episode-12",
+          "href": "/samehadaku/anime/magical%e2%98%85explorer",
+          "samehadakuUrl": "https://v2.samehadaku.how/magical%e2%98%85explorer-episode-12/"
+        },
+        {
+          "title": "Kashita Maryoku",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-6-1-300x169.jpg",
+          "episodes": "11",
+          "releasedOn": "32 menit yang lalu",
+          "animeId": "kashita-maryoku",
+          "episodeId": "kashita-maryoku-episode-11",
+          "href": "/samehadaku/anime/kashita-maryoku",
+          "samehadakuUrl": "https://v2.samehadaku.how/kashita-maryoku-episode-11/"
+        },
+        {
+          "title": "#Zombie Sagashitemasu",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-10-300x169.jpg",
+          "episodes": "10",
+          "releasedOn": "2 jam yang lalu",
+          "animeId": "zombie-sagashitemasu",
+          "episodeId": "zombie-sagashitemasu-episode-10",
+          "href": "/samehadaku/anime/zombie-sagashitemasu",
+          "samehadakuUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-10/"
+        },
+        {
+          "title": "Romelia Senki",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-4-4-300x169.jpg",
+          "episodes": "11",
+          "releasedOn": "3 jam yang lalu",
+          "animeId": "romelia-senki",
+          "episodeId": "romelia-senki-episode-11",
+          "href": "/samehadaku/anime/romelia-senki",
+          "samehadakuUrl": "https://v2.samehadaku.how/romelia-senki-episode-11/"
+        },
+        {
+          "title": "Yasei no Last Boss ga Arawareta! S2",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-2-6-300x169.jpg",
+          "episodes": "12",
+          "releasedOn": "4 jam yang lalu",
+          "animeId": "yasei-no-last-boss-ga-arawareta-s2",
+          "episodeId": "yasei-no-last-boss-ga-arawareta-s2-episode-12-end",
+          "href": "/samehadaku/anime/yasei-no-last-boss-ga-arawareta-s2",
+          "samehadakuUrl": "https://v2.samehadaku.how/yasei-no-last-boss-ga-arawareta-s2-episode-12-end/"
+        },
+        {
+          "title": "Black Clover Season 2",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-11-v2-300x168.jpg",
+          "episodes": "11",
+          "releasedOn": "4 jam yang lalu",
+          "animeId": "black-clover-season-2",
+          "episodeId": "black-clover-season-2-episode-11",
+          "href": "/samehadaku/anime/black-clover-season-2",
+          "samehadakuUrl": "https://v2.samehadaku.how/black-clover-season-2-episode-11/"
+        },
+        {
+          "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Tensei-shita-Daiseijo-wa-Seijo-de-Aru-Koto-wo-Hitakakusu-Episode-12-300x167.jpg",
+          "episodes": "12",
+          "releasedOn": "5 jam yang lalu",
+          "animeId": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+          "episodeId": "tensei-shita-daiseijo-wa-episode-12",
+          "href": "/samehadaku/anime/tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+          "samehadakuUrl": "https://v2.samehadaku.how/tensei-shita-daiseijo-wa-episode-12/"
+        },
+        {
+          "title": "Shuiro no Kamen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-11-300x169.jpg",
+          "episodes": "10",
+          "releasedOn": "8 jam yang lalu",
+          "animeId": "shuiro-no-kamen",
+          "episodeId": "shuiro-no-kamen-episode-10",
+          "href": "/samehadaku/anime/shuiro-no-kamen",
+          "samehadakuUrl": "https://v2.samehadaku.how/shuiro-no-kamen-episode-10/"
+        },
+        {
+          "title": "Tokyo Revengers S4",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-10-300x169.jpg",
+          "episodes": "11",
+          "releasedOn": "1 hari yang lalu",
+          "animeId": "tokyo-revengers-s4",
+          "episodeId": "tokyo-revengers-s4-episode-11",
+          "href": "/samehadaku/anime/tokyo-revengers-s4",
+          "samehadakuUrl": "https://v2.samehadaku.how/tokyo-revengers-s4-episode-11/"
+        },
+        {
+          "title": "Hotaru no Yomeiri",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-10-300x168.jpg",
+          "episodes": "10",
+          "releasedOn": "1 hari yang lalu",
+          "animeId": "hotaru-no-yomeiri",
+          "episodeId": "hotaru-no-yomeiri-episode-10",
+          "href": "/samehadaku/anime/hotaru-no-yomeiri",
+          "samehadakuUrl": "https://v2.samehadaku.how/hotaru-no-yomeiri-episode-10/"
+        },
+        {
+          "title": "Tougen Anki: Nikko Kegon no Taki-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Tougen-Anki-Nikko-Kegon-no-Taki-hen-Episode-11-300x168.jpg",
+          "episodes": "11",
+          "releasedOn": "1 hari yang lalu",
+          "animeId": "tougen-anki-nikko-kegon-no-taki-hen",
+          "episodeId": "tougen-anki-nikko-kegon-no-taki-hen-episode-11",
+          "href": "/samehadaku/anime/tougen-anki-nikko-kegon-no-taki-hen",
+          "samehadakuUrl": "https://v2.samehadaku.how/tougen-anki-nikko-kegon-no-taki-hen-episode-11/"
+        },
+        {
+          "title": "Kusuriya no Hitorigoto Season 3",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-8-300x170.jpg",
+          "episodes": "11",
+          "releasedOn": "1 hari yang lalu",
+          "animeId": "kusuriya-no-hitorigoto-season-3",
+          "episodeId": "kusuriya-no-hitorigoto-season-3-episode-11",
+          "href": "/samehadaku/anime/kusuriya-no-hitorigoto-season-3",
+          "samehadakuUrl": "https://v2.samehadaku.how/kusuriya-no-hitorigoto-season-3-episode-11/"
+        },
+        {
+          "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-4-3-300x169.jpg",
+          "episodes": "10",
+          "releasedOn": "2 hari yang lalu",
+          "animeId": "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+          "episodeId": "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-10",
+          "href": "/samehadaku/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+          "samehadakuUrl": "https://v2.samehadaku.how/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-10/"
+        },
+        {
+          "title": "Tsuihou sareta Tensei Juukishi wa Game",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Tsuihou-sareta-Tensei-Juukishi-wa-Game-Episode-24-300x169.jpg",
+          "episodes": "24",
+          "releasedOn": "2 hari yang lalu",
+          "animeId": "tsuihou-sareta-tensei-juukishi-wa-game",
+          "episodeId": "tsuihou-sareta-tensei-juukishi-wa-game-episode-24",
+          "href": "/samehadaku/anime/tsuihou-sareta-tensei-juukishi-wa-game",
+          "samehadakuUrl": "https://v2.samehadaku.how/tsuihou-sareta-tensei-juukishi-wa-game-episode-24/"
+        },
+        {
+          "title": "FX Senshi Kurumi-chan",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/FX-Senshi-Kurumi-chan-Episode-11-300x169.jpg",
+          "episodes": "11",
+          "releasedOn": "2 hari yang lalu",
+          "animeId": "fx-senshi-kurumi-chan",
+          "episodeId": "fx-senshi-kurumi-chan-episode-11",
+          "href": "/samehadaku/anime/fx-senshi-kurumi-chan",
+          "samehadakuUrl": "https://v2.samehadaku.how/fx-senshi-kurumi-chan-episode-11/"
+        },
+        {
+          "title": "Kikansha no Mahou wa Tokubetsu desu Season 2",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Kikansha-no-Mahou-wa-Tokubetsu-desu-Season-2-Episode-10-300x169.jpg",
+          "episodes": "10",
+          "releasedOn": "3 hari yang lalu",
+          "animeId": "kikansha-no-mahou-wa-tokubetsu-desu-season-2",
+          "episodeId": "kikansha-no-mahou-wa-tokubetsu-desu-season-2-episode-10",
+          "href": "/samehadaku/anime/kikansha-no-mahou-wa-tokubetsu-desu-season-2",
+          "samehadakuUrl": "https://v2.samehadaku.how/kikansha-no-mahou-wa-tokubetsu-desu-season-2-episode-10/"
+        }
+      ]
+    },
+    "batch": {
+      "href": "/samehadaku/batch",
+      "samehadakuUrl": "https://v2.samehadaku.how/daftar-batch/",
+      "batchList": [
+        {
+          "title": "Bleach: Sennen Kessen-hen – Kashin-tan (Cour 4) Episode 1-10 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/bx185874-aU3e6tBT6wwA-212x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "bleach-sennen-kessen-hen-kashin-tan-cour-4-episode-1-10-batch",
+          "href": "/samehadaku/batch/bleach-sennen-kessen-hen-kashin-tan-cour-4-episode-1-10-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/bleach-sennen-kessen-hen-kashin-tan-cour-4-episode-1-10-batch/"
+        },
+        {
+          "title": "Tomb Raider King (Dogulwang) Episode 1-12 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Tomb-Rider-King-v2-211x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "tomb-raider-king-dogulwang-episode-1-12-batch",
+          "href": "/samehadaku/batch/tomb-raider-king-dogulwang-episode-1-12-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/tomb-raider-king-dogulwang-episode-1-12-batch/"
+        },
+        {
+          "title": "Nige Jouzu no Wakagimi S2 Episode 1-12 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx182616-ZOCgArw9cgqIaa-212x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "nige-jouzu-no-wakagimi-s2-episode-1-12-batch",
+          "href": "/samehadaku/batch/nige-jouzu-no-wakagimi-s2-episode-1-12-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/nige-jouzu-no-wakagimi-s2-episode-1-12-batch/"
+        },
+        {
+          "title": "Honzuki no Gekokujou Season 4 Episode 1-24 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/04/Honzuki-no-Gekokujou-Season-4-212x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "honzuki-no-gekokujou-season-4-episode-1-24-batch",
+          "href": "/samehadaku/batch/honzuki-no-gekokujou-season-4-episode-1-24-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/honzuki-no-gekokujou-season-4-episode-1-24-batch/"
+        },
+        {
+          "title": "Youjo Senki II Episode 1-12 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/158371-1-1-212x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "youjo-senki-ii-episode-1-12-batch",
+          "href": "/samehadaku/batch/youjo-senki-ii-episode-1-12-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/youjo-senki-ii-episode-1-12-batch/"
+        },
+        {
+          "title": "Toumei na Yoru ni Kakeru Episode 1-12 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/158339-1-212x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "toumei-na-yoru-ni-kakeru-episode-1-12-batch",
+          "href": "/samehadaku/batch/toumei-na-yoru-ni-kakeru-episode-1-12-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/toumei-na-yoru-ni-kakeru-episode-1-12-batch/"
+        },
+        {
+          "title": "Sekai Saikyou no Kouei Episode 1-12 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/157378-205x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "sekai-saikyou-no-kouei-episode-1-12-batch",
+          "href": "/samehadaku/batch/sekai-saikyou-no-kouei-episode-1-12-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/sekai-saikyou-no-kouei-episode-1-12-batch/"
+        },
+        {
+          "title": "Degarashi Ouji Episode 1-12 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/158522-214x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "degarashi-ouji-episode-1-12-batch",
+          "href": "/samehadaku/batch/degarashi-ouji-episode-1-12-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/degarashi-ouji-episode-1-12-batch/"
+        },
+        {
+          "title": "Clevatess S2 Episode 1-13 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/157105-214x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "clevatess-s2-episode-1-13-batch",
+          "href": "/samehadaku/batch/clevatess-s2-episode-1-13-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/clevatess-s2-episode-1-13-batch/"
+        },
+        {
+          "title": "Re:Zero kara Hajimeru Isekai Seikatsu Season 4 Episode 1-19 [BATCH]",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx189046-yaHWtS5FII46-226x300.jpg",
+          "episodes": "TV",
+          "releasedOn": "",
+          "batchId": "rezero-kara-hajimeru-isekai-seikatsu-season-4-episode-1-19-batch",
+          "href": "/samehadaku/batch/rezero-kara-hajimeru-isekai-seikatsu-season-4-episode-1-19-batch",
+          "samehadakuUrl": "https://v2.samehadaku.how/batch/rezero-kara-hajimeru-isekai-seikatsu-season-4-episode-1-19-batch/"
+        }
+      ]
+    },
+    "movie": {
+      "href": "/samehadaku/movies",
+      "samehadakuUrl": "https://v2.samehadaku.how/anime-movie/",
+      "animeList": [
+        {
+          "title": "Hibike! Euphonium: The Final Movie Part 1",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/09/bx188035-wTA4Yse8APa1-100x150.png",
+          "releaseDate": "Apr 24, 2026",
+          "animeId": "hibike-euphonium-the-final-movie-part-1",
+          "href": "/samehadaku/anime/hibike-euphonium-the-final-movie-part-1",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/hibike-euphonium-the-final-movie-part-1/",
+          "genreList": [
+            {
+              "title": "Drama",
+              "genreId": "drama",
+              "href": "/samehadaku/genres/drama",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/drama/"
+            },
+            {
+              "title": "Music",
+              "genreId": "music",
+              "href": "/samehadaku/genres/music",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/music/"
+            },
+            {
+              "title": "Performing Arts",
+              "genreId": "performing-arts",
+              "href": "/samehadaku/genres/performing-arts",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/performing-arts/"
+            },
+            {
+              "title": "School",
+              "genreId": "school",
+              "href": "/samehadaku/genres/school",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+            }
+          ]
+        },
+        {
+          "title": "Gintama Movie 3: Yoshiwara Daienjou",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/08/bx197474-jTeY1G9gtD8i-105x150.jpg",
+          "releaseDate": "Feb 13, 2026",
+          "animeId": "gintama-movie-3-yoshiwara-daienjou",
+          "href": "/samehadaku/anime/gintama-movie-3-yoshiwara-daienjou",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/gintama-movie-3-yoshiwara-daienjou/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Comedy",
+              "genreId": "comedy",
+              "href": "/samehadaku/genres/comedy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+            },
+            {
+              "title": "Gag Humor",
+              "genreId": "gag-humor",
+              "href": "/samehadaku/genres/gag-humor",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/gag-humor/"
+            },
+            {
+              "title": "Historical",
+              "genreId": "historical",
+              "href": "/samehadaku/genres/historical",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+            },
+            {
+              "title": "Parody",
+              "genreId": "parody",
+              "href": "/samehadaku/genres/parody",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/parody/"
+            },
+            {
+              "title": "Samurai",
+              "genreId": "samurai",
+              "href": "/samehadaku/genres/samurai",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/samurai/"
+            },
+            {
+              "title": "Sci-Fi",
+              "genreId": "sci-fi",
+              "href": "/samehadaku/genres/sci-fi",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            }
+          ]
+        },
+        {
+          "title": "Assassination Classroom the Movie: Our Time",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-106x150.jpg",
+          "releaseDate": "Mar 20, 2026",
+          "animeId": "assassination-classroom-the-movie-our-time",
+          "href": "/samehadaku/anime/assassination-classroom-the-movie-our-time",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/assassination-classroom-the-movie-our-time/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Comedy",
+              "genreId": "comedy",
+              "href": "/samehadaku/genres/comedy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+            },
+            {
+              "title": "School",
+              "genreId": "school",
+              "href": "/samehadaku/genres/school",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/school/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            }
+          ]
+        },
+        {
+          "title": "Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Tensei-shitara-Slime-Datta-Ken-Movie-2-Soukai-no-Namida-hen-106x150.jpg",
+          "releaseDate": "Feb 27, 2026",
+          "animeId": "tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen",
+          "href": "/samehadaku/anime/tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Comedy",
+              "genreId": "comedy",
+              "href": "/samehadaku/genres/comedy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/comedy/"
+            },
+            {
+              "title": "Fantasy",
+              "genreId": "fantasy",
+              "href": "/samehadaku/genres/fantasy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+            },
+            {
+              "title": "Isekai",
+              "genreId": "isekai",
+              "href": "/samehadaku/genres/isekai",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/isekai/"
+            },
+            {
+              "title": "Reincarnation",
+              "genreId": "reincarnation",
+              "href": "/samehadaku/genres/reincarnation",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/reincarnation/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            }
+          ]
+        },
+        {
+          "title": "Kimetsu no Yaiba – The Movie: Infinity Castle – Part 1: Akaza Returns",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/01/148216-106x150.jpg",
+          "releaseDate": "Jul 18, 2025",
+          "animeId": "kimetsu-no-yaiba-the-movie-infinity-castle-part-1-akaza-returns",
+          "href": "/samehadaku/anime/kimetsu-no-yaiba-the-movie-infinity-castle-part-1-akaza-returns",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/kimetsu-no-yaiba-the-movie-infinity-castle-part-1-akaza-returns/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Historical",
+              "genreId": "historical",
+              "href": "/samehadaku/genres/historical",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/historical/"
+            },
+            {
+              "title": "Supernatural",
+              "genreId": "supernatural",
+              "href": "/samehadaku/genres/supernatural",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/supernatural/"
+            }
+          ]
+        },
+        {
+          "title": "Chainsaw Man Reze-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/12/bx171627-ZN9D7P46yHnw-106x150.png",
+          "releaseDate": "Sep 19, 2025",
+          "animeId": "chainsaw-man-reze-hen-index",
+          "href": "/samehadaku/anime/chainsaw-man-reze-hen-index",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/chainsaw-man-reze-hen-index/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Fantasy",
+              "genreId": "fantasy",
+              "href": "/samehadaku/genres/fantasy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/fantasy/"
+            },
+            {
+              "title": "Gore",
+              "genreId": "gore",
+              "href": "/samehadaku/genres/gore",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/gore/"
+            },
+            {
+              "title": "Shounen",
+              "genreId": "shounen",
+              "href": "/samehadaku/genres/shounen",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/shounen/"
+            },
+            {
+              "title": "Urban Fantasy",
+              "genreId": "urban-fantasy",
+              "href": "/samehadaku/genres/urban-fantasy",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/urban-fantasy/"
+            }
+          ]
+        },
+        {
+          "title": "Sidonia no Kishi Ai Tsumugu Hoshi",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2025/07/108354-106x150.jpg",
+          "releaseDate": "Jun 4, 2021",
+          "animeId": "sidonia-no-kishi-ai-tsumugu-hoshi",
+          "href": "/samehadaku/anime/sidonia-no-kishi-ai-tsumugu-hoshi",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/sidonia-no-kishi-ai-tsumugu-hoshi/",
+          "genreList": [
+            {
+              "title": "Action",
+              "genreId": "action",
+              "href": "/samehadaku/genres/action",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/action/"
+            },
+            {
+              "title": "Sci-Fi",
+              "genreId": "sci-fi",
+              "href": "/samehadaku/genres/sci-fi",
+              "samehadakuUrl": "https://v2.samehadaku.how/genre/sci-fi/"
+            }
+          ]
+        }
+      ]
+    },
+    "top10": {
+      "href": "/samehadaku/top10",
+      "samehadakuUrl": "https://v2.samehadaku.how/top10",
+      "animeList": [
+        {
+          "rank": 1,
+          "title": "Tsuihou sareta Tensei Juukishi wa Game",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Tsuihou-sareta-Tensei-Juukishi-wa-Game-212x300.jpg",
+          "score": "★ 6.80",
+          "animeId": "tsuihou-sareta-tensei-juukishi-wa-game",
+          "href": "/samehadaku/anime/tsuihou-sareta-tensei-juukishi-wa-game",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/tsuihou-sareta-tensei-juukishi-wa-game/"
+        },
+        {
+          "rank": 2,
+          "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx212503-sXBpRZr96c4e-214x300.jpg",
+          "score": "★ 6.73",
+          "animeId": "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+          "href": "/samehadaku/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2/"
+        },
+        {
+          "rank": 3,
+          "title": "Hotaru no Yomeiri",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Hotaru-no-Yomeiri-213x300.jpg",
+          "score": "★ 7.73",
+          "animeId": "hotaru-no-yomeiri",
+          "href": "/samehadaku/anime/hotaru-no-yomeiri",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/hotaru-no-yomeiri/"
+        },
+        {
+          "rank": 4,
+          "title": "Tokyo Revengers S4",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/bx178083-bg7pg6TCHwtG-207x300.jpg",
+          "score": "★ 7.75",
+          "animeId": "tokyo-revengers-s4",
+          "href": "/samehadaku/anime/tokyo-revengers-s4",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/tokyo-revengers-s4/"
+        },
+        {
+          "rank": 5,
+          "title": "Tougen Anki: Nikko Kegon no Taki-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Tougen-Anki-Nikko-Kegon-no-Taki-hen-212x300.jpg",
+          "score": "★ 7.27",
+          "animeId": "tougen-anki-nikko-kegon-no-taki-hen",
+          "href": "/samehadaku/anime/tougen-anki-nikko-kegon-no-taki-hen",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/tougen-anki-nikko-kegon-no-taki-hen/"
+        },
+        {
+          "rank": 6,
+          "title": "Kusuriya no Hitorigoto Season 3",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/160277-212x300.jpg",
+          "score": "★ 8.38",
+          "animeId": "kusuriya-no-hitorigoto-season-3",
+          "href": "/samehadaku/anime/kusuriya-no-hitorigoto-season-3",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/kusuriya-no-hitorigoto-season-3/"
+        },
+        {
+          "rank": 7,
+          "title": "FX Senshi Kurumi-chan",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/FX-Senshi-Kurumi-chan-212x300.jpg",
+          "score": "★ 6.96",
+          "animeId": "fx-senshi-kurumi-chan",
+          "href": "/samehadaku/anime/fx-senshi-kurumi-chan",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/fx-senshi-kurumi-chan/"
+        },
+        {
+          "rank": 8,
+          "title": "Shingeki no Kyojin The Final Season Part 3",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2023/03/131078l-214x300.jpg",
+          "score": "★ 9.21",
+          "animeId": "shingeki-no-kyojin-the-final-season-part-3",
+          "href": "/samehadaku/anime/shingeki-no-kyojin-the-final-season-part-3",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/shingeki-no-kyojin-the-final-season-part-3/"
+        },
+        {
+          "rank": 9,
+          "title": "Shingeki no Kyojin: The Final Season – Kanketsu-hen",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2023/11/131078l-214x300.jpg",
+          "score": "★ 9",
+          "animeId": "shingeki-no-kyojin-the-final-season-kanketsu-hen",
+          "href": "/samehadaku/anime/shingeki-no-kyojin-the-final-season-kanketsu-hen",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/shingeki-no-kyojin-the-final-season-kanketsu-hen/"
+        },
+        {
+          "rank": 10,
+          "title": "Black Clover Season 2",
+          "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Black-Clover-Season-2-212x300.jpg",
+          "score": "★ 8.89",
+          "animeId": "black-clover-season-2",
+          "href": "/samehadaku/anime/black-clover-season-2",
+          "samehadakuUrl": "https://v2.samehadaku.how/anime/black-clover-season-2/"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "cached": false,
+    "pagination": null,
+    "source": "samehadaku",
+    "stale": false
+  }
+}
