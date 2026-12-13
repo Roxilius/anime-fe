@@ -52,11 +52,7 @@ export function episodeNumber(value: unknown): string | undefined {
   return m ? String(Number(m[1])) : undefined;
 }
 
-/**
- * Buang item null. Dengan `key`, buang juga item yang key-nya sudah muncul:
- * upstream kadang mengirim entri ganda (mis. episode yang sama dua kali di
- * "latest"), yang membuat React key bentrok dan kartu tampil dobel.
- */
+/** Buang null; dengan `key`, buang juga duplikat (upstream kadang mengirim entri ganda). */
 export function compact<T>(list: (T | null)[], key?: (item: T) => string): T[] {
   const seen = new Set<string>();
   return list.filter((x): x is T => {

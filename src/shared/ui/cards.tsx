@@ -1,36 +1,59 @@
 import Link from "next/link";
-import { Play, Star } from "lucide-react";
+import { Flame, Play, Star } from "lucide-react";
 
 import { cardHref, seriesHref, watchHref } from "@/shared/lib/routes";
 import type { Card, EpisodeCard, RankedCard, SeriesCard } from "@/shared/sources/types";
 import { cn } from "@/shared/lib/utils";
 import { Poster } from "./poster";
 
+const BADGE = "absolute rounded-md px-1.5 py-1 text-[0.68rem] leading-none font-bold tracking-wide uppercase";
+
+function CardPoster({
+  card,
+  priority,
+  landscape,
+  children,
+}: {
+  card: Card;
+  priority?: boolean;
+  landscape?: boolean;
+  children?: React.ReactNode;
+}) {
+  return (
+    <div className="relative overflow-hidden rounded-[0.625rem] bg-card ring-1 ring-line transition-shadow group-hover:ring-primary/60">
+      <Poster
+        src={card.poster}
+        title={card.title}
+        priority={priority}
+        className={landscape ? "aspect-16/10" : "aspect-2/3"}
+        imgClassName="transition duration-700 ease-out group-hover:scale-[1.05]"
+      />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-linear-to-t from-black/85 to-transparent" />
+      {card.hot && (
+        <span className="absolute top-2 left-2 grid size-7 place-items-center rounded-full bg-primary text-primary-foreground shadow">
+          <Flame aria-hidden className="size-4 fill-current" />
+          <span className="sr-only">Populer</span>
+        </span>
+      )}
+      {card.type && <span className={cn(BADGE, "top-2 right-2 bg-background/85 backdrop-blur-sm")}>{card.type}</span>}
+      {children}
+    </div>
+  );
+}
+
 export function SeriesCardView({ card, priority }: { card: SeriesCard; priority?: boolean }) {
   return (
     <Link href={seriesHref(card.catalog, card.slug)} className="group block focus-visible:outline-offset-4">
-      <div className="relative">
-        <Poster
-          src={card.poster}
-          title={card.title}
-          priority={priority}
-          className="aspect-2/3"
-          imgClassName="transition duration-700 ease-out group-hover:scale-[1.04]"
-        />
-        <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+      <CardPoster card={card} priority={priority}>
         {card.score && (
-          <span className="absolute top-2 left-2 flex items-center gap-1 bg-background/90 px-1.5 py-0.5 text-xs font-semibold">
+          <span className={cn(BADGE, "bottom-2 left-2 flex items-center gap-1 bg-background/85 backdrop-blur-sm")}>
             <Star aria-hidden className="size-3 fill-primary text-primary" />
             {card.score}
           </span>
         )}
-        {(card.label || card.type) && (
-          <span className="absolute right-2 bottom-2 bg-background/90 px-1.5 py-0.5 text-[0.7rem] font-semibold tracking-wider uppercase">
-            {card.label ?? card.type}
-          </span>
-        )}
-      </div>
-      <h3 className="mt-3 line-clamp-2 text-sm leading-snug font-semibold transition-colors group-hover:text-primary">
+        {card.label && <span className={cn(BADGE, "right-2 bottom-2 bg-primary text-primary-foreground")}>{card.label}</span>}
+      </CardPoster>
+      <h3 className="mt-2.5 line-clamp-2 text-sm leading-snug font-semibold transition-colors group-hover:text-primary">
         {card.title}
       </h3>
       {card.status && <p className="mt-1 text-xs text-muted-foreground">{card.status}</p>}
@@ -40,26 +63,21 @@ export function SeriesCardView({ card, priority }: { card: SeriesCard; priority?
 
 export function EpisodeCardView({ card, priority }: { card: EpisodeCard; priority?: boolean }) {
   return (
-    <Link href={watchHref(card.catalog, card.episodeSlug)} className="group block bg-card focus-visible:outline-offset-4">
-      <div className="relative">
-        <Poster
-          src={card.poster}
-          title={card.title}
-          priority={priority}
-          className={card.landscape ? "aspect-16/10" : "aspect-3/4"}
-          imgClassName="transition duration-700 ease-out grayscale-[25%] group-hover:scale-[1.05] group-hover:grayscale-0"
-        />
+    <Link href={watchHref(card.catalog, card.episodeSlug)} className="group block focus-visible:outline-offset-4">
+      <CardPoster card={card} priority={priority} landscape={card.landscape}>
         <span className="absolute inset-0 grid place-items-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
           <span className="grid size-12 place-items-center rounded-full bg-primary text-primary-foreground shadow-lg">
             <Play aria-hidden className="ml-0.5 size-5 fill-current" />
           </span>
         </span>
-      </div>
-      <div className="px-3 pt-2.5 pb-3">
-        {card.episode && <span className="display text-xl leading-none font-semibold text-primary italic">Ep {card.episode}</span>}
-        <h3 className="mt-1 line-clamp-2 text-[0.82rem] leading-snug font-semibold">{card.title}</h3>
-        {card.released && <p className="mt-1.5 text-xs text-muted-foreground">{card.released}</p>}
-      </div>
+        {card.episode && (
+          <span className={cn(BADGE, "bottom-2 left-2 bg-primary px-2 text-xs text-primary-foreground normal-case")}>Ep {card.episode}</span>
+        )}
+      </CardPoster>
+      <h3 className="mt-2.5 line-clamp-2 text-sm leading-snug font-semibold transition-colors group-hover:text-primary">
+        {card.title}
+      </h3>
+      {card.released && <p className="mt-1 text-xs text-muted-foreground">{card.released}</p>}
     </Link>
   );
 }

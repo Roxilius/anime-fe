@@ -55,9 +55,7 @@ const GRID = {
 export function CardGrid({ items, variant, priorityCount = 0 }: { items: Card[]; variant?: keyof typeof GRID; priorityCount?: number }) {
   const v = variant ?? (items.every((i) => i.kind === "episode" && i.landscape) ? "landscape" : "portrait");
   const keys = items.map(cardKey);
-  // Key the Stagger on its item set: on client navigation (pagination, tabs, search) React reuses this
-  // node, and because `whileInView` runs once, new items would mount in the "hidden" variant and stay
-  // invisible. Remounting replays the reveal for the new list.
+  // Remount saat daftar berganti agar animasi reveal (once) jalan lagi.
   return (
     <Stagger key={keys.join("|")} className={GRID[v]}>
       {items.map((card, i) => (

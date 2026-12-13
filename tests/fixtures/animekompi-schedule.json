@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": [
+    {
+      "day": "Senin",
+      "list": [
+        {
+          "title": "Psyren",
+          "slug": "psyren",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/psyren.jpg",
+          "episode": "7",
+          "time": "2026-12-07T16:05:09.611Z"
+        },
+        {
+          "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+          "slug": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu.jpg",
+          "episode": "10",
+          "time": "2026-12-07T14:11:36.876Z"
+        }
+      ]
+    },
+    {
+      "day": "Selasa",
+      "list": [
+        {
+          "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru.",
+          "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru.jpg",
+          "episode": "10",
+          "time": "2026-12-08T16:44:55.163Z"
+        },
+        {
+          "title": "Gensou Suikoden",
+          "slug": "gensou-suikoden",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/gensou-suikoden.jpg",
+          "episode": "10",
+          "time": "2026-12-08T16:27:00.355Z"
+        }
+      ]
+    },
+    {
+      "day": "Rabu",
+      "list": [
+        {
+          "title": "Tensei shitara Ken deshita II",
+          "slug": "tensei-shitara-ken-deshita-ii",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/tensei-shitara-ken-deshita-ii.jpg",
+          "episode": "11",
+          "time": "2026-12-09T16:10:53.763Z"
+        },
+        {
+          "title": "Tantei wa Mou, Shindeiru. Season 2",
+          "slug": "tantei-wa-mou-shindeiru-season-2",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/tantei-wa-mou-shindeiru-season-2.jpg",
+          "episode": "10",
+          "time": "2026-12-09T15:43:34.489Z"
+        }
+      ]
+    },
+    {
+      "day": "Kamis",
+      "list": [
+        {
+          "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+          "slug": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru.jpg",
+          "episode": "24",
+          "time": "2026-12-10T16:49:34.878Z"
+        },
+        {
+          "title": "Koori no Jouheki 2nd Season",
+          "slug": "koori-no-jouheki-2nd-season",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/koori-no-jouheki-2nd-season.jpg",
+          "episode": "11",
+          "time": "2026-12-10T16:12:18.681Z"
+        }
+      ]
+    },
+    {
+      "day": "Jumat",
+      "list": [
+        {
+          "title": "Tougen Anki: Nikko Kegon no Taki-hen",
+          "slug": "tougen-anki-nikko-kegon-no-taki-hen",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/tougen-anki-nikko-kegon-no-taki-hen.jpg",
+          "episode": "11",
+          "time": "2026-12-11T16:44:29.930Z"
+        },
+        {
+          "title": "Hotaru no Yomeiri",
+          "slug": "hotaru-no-yomeiri",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/hotaru-no-yomeiri.jpg",
+          "episode": "10",
+          "time": "2026-12-11T16:39:49.135Z"
+        }
+      ]
+    },
+    {
+      "day": "Sabtu",
+      "list": [
+        {
+          "title": "#Zombie Sagashitemasu",
+          "slug": "zombie-sagashitemasu",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/zombie-sagashitemasu.jpg",
+          "episode": "10",
+          "time": "2026-12-12T15:50:16.851Z"
+        },
+        {
+          "title": "Black Clover 2nd Season",
+          "slug": "black-clover-2nd-season",
+          "poster": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+          "episode": "11",
+          "time": "2026-12-12T15:29:54.949Z"
+        }
+      ]
+    },
+    {
+      "day": "Minggu",
+      "list": [
+        {
+          "title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu",
+          "slug": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu.jpg",
+          "episode": "11",
+          "time": "2026-12-12T18:45:13.212Z"
+        },
+        {
+          "title": "Magical★Explorer",
+          "slug": "magical%e2%98%85explorer",
+          "poster": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+          "episode": "12",
+          "time": "2026-12-12T18:15:35.880Z"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "cached": false,
+    "source": "animekompi",
+    "stale": false
+  }
+}

@@ -17,8 +17,7 @@ export function EpisodeGrid({
   episodes: EpisodeRef[];
   currentSlug?: string;
 }) {
-  // useId, bukan id tetap: halaman seri & nonton bisa ter-mount bersamaan (satu
-  // tersembunyi di <Activity>), dan id kembar membuat label menunjuk input yang salah.
+  // Halaman seri & nonton bisa ter-mount bersamaan, jadi id harus unik.
   const filterId = useId();
   const [query, setQuery] = useState("");
   const filtered = useMemo(() => {

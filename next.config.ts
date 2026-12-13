@@ -34,7 +34,7 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   poweredByHeader: false,
   images: {
-    // Domain poster sering berganti (v2.samehadaku.how, donghive.vip, ...) dan
+    // Domain poster sering berganti (v10.animekompi.sbs, donghive.vip, ...) dan
     // sebagian di balik proteksi bot, jadi gambar dimuat langsung oleh browser.
     unoptimized: true,
   },

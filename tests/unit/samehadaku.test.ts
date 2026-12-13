@@ -33,6 +33,7 @@ describe("samehadaku home", () => {
     expect(home.ranking).toHaveLength(10);
     expect(home.ranking.map((r) => r.rank)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     expect(home.ranking[0].score).toMatch(/^\d+\.\d{2}$/);
+    expect(home.hotSlugs).toEqual(home.ranking.map((r) => r.slug));
   });
 
   it("poster thumbnail kecil diganti ke file asli", () => {
@@ -130,11 +131,11 @@ describe("samehadaku lain-lain", () => {
     expect(days[0].items[0]).toMatchObject({ slug: "one-piece", time: "00:00" });
   });
 
-  it("genre 18+ dan duplikat sampah disaring", () => {
+  it("entri genre sampah dan duplikat disaring, genre 18+ tetap ada", () => {
     const genres = normalizeGenres((fixture("samehadaku-genres").data as { genreList: unknown }).genreList);
     const ids = genres.map((g) => g.id);
     expect(ids).toContain("action");
-    expect(ids).not.toContain("erotica");
+    expect(ids).toContain("erotica");
     expect(ids).not.toContain("vidiogame");
     expect(new Set(ids).size).toBe(ids.length);
   });

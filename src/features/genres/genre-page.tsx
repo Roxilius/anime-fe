@@ -15,7 +15,7 @@ type Props = PageProps<"/[catalog]/genre/[genre]">;
 const titleCase = (slug: string) => slug.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 
 /**
- * Genre anime harus ada di daftar Samehadaku (yang sudah membuang genre dewasa).
+ * Genre anime harus ada di daftar genre sumbernya (yang sudah membuang genre dewasa).
  * Donghub tidak punya daftar lengkap, jadi slug valid apa pun diterima.
  */
 async function resolveGenre(catalog: CatalogId, slug: string): Promise<Genre | null> {

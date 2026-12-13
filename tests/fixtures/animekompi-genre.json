@@ -1,0 +1,292 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 9816,
+      "title": "Dao of the Bizarre Immortal",
+      "slug": "dao-of-the-bizarre-immortal",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/dao-of-the-bizarre-immortal.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/dao-of-the-bizarre-immortal.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/dao-of-the-bizarre-immortal.jpg",
+      "banner": null,
+      "rating": 8,
+      "views": 0,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "D.ROCK-ART",
+      "synopsis": "Sebuah Dao Surgawi yang aneh, para dewa dan Buddha yang luar biasa—apakah itu nyata? Atau palsu? Li Huowang, yang tersesat dalam kebingungan, tidak dapat membedakan kebenaran.",
+      "genres": [
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "historical",
+          "name": "Historical"
+        },
+        {
+          "slug": "horror",
+          "name": "Horror"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/dao-of-the-bizarre-immortal/"
+    },
+    {
+      "id": 9814,
+      "title": "Wu Dong Qian Kun Season 7",
+      "slug": "pv-wu-dong-qian-kun-season-7",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/pv-wu-dong-qian-kun-season-7.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/pv-wu-dong-qian-kun-season-7.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/pv-wu-dong-qian-kun-season-7.jpg",
+      "banner": null,
+      "rating": 9.2,
+      "views": 0,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "Shanghai Motion Magic",
+      "synopsis": "Mengemban nama Sekte Dao, mereka berangkat menuju Turnamen Antar Sekte. Di dalam Wilayah Iblis Asing, gejolak terus bermunculan dan niat membunuh mengintai dari balik bayang-bayang. Tiga bersaudara Lin Dong, Xiao Diao, dan Xiao Yan kembali berjuang bahu-membahu, menghadapi musuh bebuyutan mereka, Sekte Yuan. Dendam lama dan kebencian baru kini saling berbenturan. Api peperangan pun berkobar, dan permusuhan yang membumbung setinggi langit itu tidak akan berakhir sebelum salah satu pihak binasa. Sebuah pertempuran dahsyat yang akan mengguncang seluruh Wilayah Profound Timur siap meletus. Saksikan Lin Dong mengangkat senjata dan bertarung demi menjaga kejayaan Sekte Dao! Mulai tayang secara resmi pada 29 November 2026!",
+      "genres": [
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "romance",
+          "name": "Romance"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/pv-wu-dong-qian-kun-season-7/"
+    },
+    {
+      "id": 9813,
+      "title": "Wu Dong Qian Kun Season 6",
+      "slug": "wu-dong-qian-kun-season-6",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-6.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-6.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-6.jpg",
+      "banner": null,
+      "rating": 9.6,
+      "views": 0,
+      "type": "TV",
+      "status": "completed",
+      "year": 2025,
+      "studio": "Shanghai Motion Magic",
+      "synopsis": "Wu Dong Qian Wu Dong Qian Kun Season 6 –\n\nMusim Keenam Donghua Wu Dong Qian Kun “Martial Universe”",
+      "genres": [
+        {
+          "slug": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "romance",
+          "name": "Romance"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/wu-dong-qian-kun-season-6/"
+    },
+    {
+      "id": 9812,
+      "title": "Wu Dong Qian Kun Season 5",
+      "slug": "wu-dong-qian-kun-season-5",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-5.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-5.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-5.jpg",
+      "banner": null,
+      "rating": 9.2,
+      "views": 0,
+      "type": "TV",
+      "status": "completed",
+      "year": 2025,
+      "studio": "Shanghai Motion Magic",
+      "synopsis": "Wu Dong Qian Kun Season 5 – Musim kelima dari donghuan Wu Dong Qian Kun “Martial Universe” dan melanjutkan perjalanan Lin Dong.\n\nRilis perdana tanggal 1 januari 2025, untuk rilis selanjutnya mulai tanggal 9 (hari kamis)",
+      "genres": [
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "slug": "romance",
+          "name": "Romance"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/wu-dong-qian-kun-season-5/"
+    },
+    {
+      "id": 9811,
+      "title": "Wu Dong Qian Kun Season 4",
+      "slug": "wu-dong-qian-kun-season-4",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-4.webp",
+      "image": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-4.webp",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/wu-dong-qian-kun-season-4.webp",
+      "banner": null,
+      "rating": 8.6,
+      "views": 0,
+      "type": "TV",
+      "status": "completed",
+      "year": 2023,
+      "studio": "DC Impression Vision",
+      "synopsis": "Wu Dong Qian Kun Season 4 – Di dunia Kekaisaran Yan Agung, kekuatan memerintah hormat. Lin Dong, dari Klan Lin yang diusir, menyaksikan kejatuhan keluarganya oleh tangan Lin Langtian, seorang anak ajaib dari klan tersebut. Didorong oleh balas dendam, Lin Dong berusaha membalas penderitaan keluarganya. Perjalanannya mengambil belokan yang tak terduga ketika ia menemukan sebuah azimat misterius, mengungkap takdir di luar imajinasinya.",
+      "genres": [
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "historical",
+          "name": "Historical"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/wu-dong-qian-kun-season-4/"
+    },
+    {
+      "id": 9808,
+      "title": "Surviving The Apocalypse",
+      "slug": "surviving-the-apocalypse",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/surviving-the-apocalypse.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/surviving-the-apocalypse.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/surviving-the-apocalypse.jpg",
+      "banner": null,
+      "rating": 8,
+      "views": 0,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "Origin",
+      "synopsis": "Wang Jixuan sudah mencari Dao sejak kecil, tapi gagal saat menghadapi tribulasi. Jiwanya lalu masuk ke tubuh Mu Liang, orang kecil di dunia kiamat. Ia ingin mengulang jalan kultivasi sambil belajar soal hubungan antarmanusia yang dulu ia lewatkan. Masalahnya, dunia ini tidak punya Qi spiritual. Karena kemampuan “kultivasinya” unik, ia dianggap sebagai pengguna energi psikis (Esper), sehingga diincar militer dan monster bilah. Akhirnya ia bersekutu dengan militer dan menggabungkan kultivasinya dengan teknologi mereka. Sebagai “Badai Hitam”, ia menggagalkan serangan para pengguna energi psikis dan membunuh Ren Shou tingkat Raja.",
+      "genres": [
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "drama",
+          "name": "Drama"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "reincarnation",
+          "name": "Reincarnation"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/surviving-the-apocalypse/"
+    }
+  ],
+  "meta": {
+    "cached": false,
+    "genre": "action",
+    "pagination": {
+      "current_page": 1,
+      "max_page": 82,
+      "has_next": true,
+      "has_prev": false,
+      "next_page": 2,
+      "prev_page": null,
+      "total": 1960
+    },
+    "source": "animekompi",
+    "stale": false
+  }
+}

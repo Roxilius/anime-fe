@@ -1,0 +1,267 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 9187,
+      "title": "One Piece: Heroines",
+      "slug": "one-piece-heroines",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/one-piece-heroines.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/one-piece-heroines.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/one-piece-heroines.jpg",
+      "banner": null,
+      "rating": null,
+      "views": 0,
+      "type": "TV",
+      "status": "completed",
+      "year": 2026,
+      "studio": null,
+      "synopsis": "Kumpulan cerita pendek yang menampilkan \"kehidupan pribadi\" para karakter perempuan di One Piece. Anime ini mengungkap berbagai episode yang tidak diperlihatkan di cerita utama, seperti Nami yang tampil dalam sebuah peragaan busana, Robin yang membantu Koala dan Sabo menerjemahkan prasasti, Vivi yang ramai dibicarakan karena gosip surat cinta, hingga Perona yang berebut anggur dengan Mihawk. Kisah-kisah di dalamnya merangkum sisi unik dari keseharian para heroine tersebut.",
+      "genres": [
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "slice-of-life",
+          "name": "Slice of Life"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/one-piece-heroines/"
+    },
+    {
+      "id": 9180,
+      "title": "One Piece Film: God Valley",
+      "slug": "one-piece-film-god-valley",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-god-valley.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-god-valley.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-god-valley.jpg",
+      "banner": null,
+      "rating": null,
+      "views": 0,
+      "type": "Movie",
+      "status": "upcoming",
+      "year": 2026,
+      "studio": null,
+      "synopsis": "INFO:\r\n\r\nKabar fantastis untuk para Nakama! Hari kedua gelaran \"One Piece Day'26\" di Makuhari Messe, Chiba, menghadirkan kejutan besar: manga One Piece karya Eiichiro Oda dipastikan memboyong dua film anime baru sekaligus ke layar lebar!\r\n\r\nBerikut deretan poin penting yang wajib kamu tahu:\r\n\r\nOne Piece Film God Valley (Musim Panas 2027)\r\n\r\nFilm pertama ini siap menguncang bioskop Jepang tepat di perayaan 30 tahun serialisasi manga One Piece pada 22 Juli 2027. Ini menjadi film teater pertama sejak One Piece Film: Red (2022) yang mencetak rekor fantastis $127,89 juta USD.\r\n\r\nOne Piece Film Baad (2029)\r\n\r\nFilm kedua diproyeksikan tayang pada 2029. Menariknya, logo film ini menampilkan huruf \"D\" yang menonjol dan digambar langsung oleh tangan Eiichiro Oda. Teaser promo serta logo resmi kedua film sudah dipamerkan di situs resminya!\r\n\r\nhttps://www.youtube.com/watch?v=E3Zk2270um8",
+      "genres": [
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/one-piece-film-god-valley/"
+    },
+    {
+      "id": 6193,
+      "title": "One Piece 3D: Mugiwara Chase",
+      "slug": "one-piece-3d-mugiwara-chase-sub-indonesia",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/one-piece-3d-mugiwara-chase-sub-indonesia.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/one-piece-3d-mugiwara-chase-sub-indonesia.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/one-piece-3d-mugiwara-chase-sub-indonesia.jpg",
+      "banner": null,
+      "rating": 7.15,
+      "views": 0,
+      "type": "Movie",
+      "status": "completed",
+      "year": 2011,
+      "studio": "Toei Animation",
+      "synopsis": "Menurut Weekly Shonen Jump, film 3D One Piece dan Toriko diumumkan akan ditayangkan pada 19 Maret 2011. One Piece 3D adalah kisah orisinal tentang topi jerami Luffy yang hilang.",
+      "genres": [
+        {
+          "slug": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/one-piece-3d-mugiwara-chase-sub-indonesia/"
+    },
+    {
+      "id": 6192,
+      "title": "One Piece 3D2Y: Ace no shi wo Koete! Luffy Nakama Tono Chikai",
+      "slug": "one-piece-3d2y-ace-no-shi-wo-koete-luffy-nakama-tono-chikai-subtitle-indonesia",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/one-piece-3d2y-ace-no-shi-wo-koete-luffy-nakama-tono-chikai-subtitle-indonesia.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/one-piece-3d2y-ace-no-shi-wo-koete-luffy-nakama-tono-chikai-subtitle-indonesia.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/one-piece-3d2y-ace-no-shi-wo-koete-luffy-nakama-tono-chikai-subtitle-indonesia.jpg",
+      "banner": null,
+      "rating": 7.98,
+      "views": 0,
+      "type": "Special",
+      "status": "completed",
+      "year": 2014,
+      "studio": "Toei Animation",
+      "synopsis": "Setelah menderita kerugian pribadi yang besar selama pertempuran Marineford, Monyet D. Luffy menemukan dirinya terdampar di Rusukaina, sebuah pulau berbahaya yang merangkak dengan makhluk besar dan berbahaya. Di sana, ia telah berkomitmen untuk menjalani pelatihan selama dua tahun untuk mempelajari “Haki,” energi yang dapat digunakan para pejuang untuk memberikan diri mereka berbagai kemampuan dalam pertempuran. Luffy tersentak menjauh dari pelatihannya yang damai dengan penculikan Sandersonia. dan Marigold, saudara perempuan dari teman dan sekutunya Boa Hancock. Dengan bantuan Boa, Luffy berusaha melacak bajak laut terkenal yang bertanggung jawab atas penculikan itu, seorang pria yang istirahat penjara baru-baru ini adalah hasil dari tindakan ceroboh Luffy sendiri. Luffy harus menggunakan pemahamannya yang berkembang tentang Haki untuk mengalahkan musuh baru ini sementara berdamai dengan kesedihannya yang sombong dalam prosesnya. [Ditulis oleh Animasu Menulis Ulang]",
+      "genres": [
+        {
+          "slug": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/one-piece-3d2y-ace-no-shi-wo-koete-luffy-nakama-tono-chikai-subtitle-indonesia/"
+    },
+    {
+      "id": 6188,
+      "title": "One Piece Film: Z",
+      "slug": "one-piece-film-z-sub-indonesia",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-z-sub-indonesia.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-z-sub-indonesia.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-z-sub-indonesia.jpg",
+      "banner": null,
+      "rating": 8.24,
+      "views": 0,
+      "type": "Movie",
+      "status": "completed",
+      "year": 2012,
+      "studio": "Toei Animation",
+      "synopsis": "Bajak Laut Topi Jerami memasuki lautan kasar Dunia Baru untuk mencari harta karun Raja Bajak Laut, Gol D. Roger － One Piece. Dalam perjalanan mereka, para perompak menemukan seorang pria yang menakutkan dan kuat, mantan Laksamana Marinir Z.Z dituduh telah mencuri “Batu Dyna”, senjata yang diyakini memiliki kekuatan untuk mengguncang Dunia Baru. Markas Besar Marinir percaya Z akan menggunakannya untuk mengakhiri era bajak laut, dan dengan itu, kehidupan banyak orang yang tidak bersalah. Karena takut akan peristiwa fenomenal seperti itu, marinir mulai mengambil tindakan terhadap mantan laksamana itu. Bahkan jika itu berarti menemukan marinir dan angkatan laut, Bajak Laut Topi Jerami memutuskan untuk mengejar Z dan menghentikannya dari menyebabkan kekacauan. Ketika mereka terus memulai usaha mereka, para perompak bertemu dengan kenalan baru dan akrab.",
+      "genres": [
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "drama",
+          "name": "Drama"
+        },
+        {
+          "slug": "comedy",
+          "name": "Comedy"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/one-piece-film-z-sub-indonesia/"
+    },
+    {
+      "id": 6190,
+      "title": "One Piece Film: Gold",
+      "slug": "one-piece-film-gold-sub-indonesia",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-gold-sub-indonesia.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-gold-sub-indonesia.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/one-piece-film-gold-sub-indonesia.jpg",
+      "banner": null,
+      "rating": 8.04,
+      "views": 0,
+      "type": "Movie",
+      "status": "completed",
+      "year": 2016,
+      "studio": "Toei Animation",
+      "synopsis": "Dalam One Piece Film Gold, The Straw Hats kembali terlibat dalam petualangan terbang tinggi yang baru! Sebuah kisah mencekam terungkap di kota Gran Tesoro yang spektakuler, tempat Luffy dan krunya tertarik oleh mimpi-mimpi mengenai jackpot. Dengan begitu banyak keberuntungan, kemenangan beruntun Luffy tidak mungkin berakhir. Namun di balik tirai berlapis emas itu terdapat seorang raja yang kuat yang kantongnya dalam dan ambisi yang lebih dalam mengeja bencana bagi semua orang. (Sumber: FUNimation)",
+      "genres": [
+        {
+          "slug": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "drama",
+          "name": "Drama"
+        },
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/one-piece-film-gold-sub-indonesia/"
+    }
+  ],
+  "meta": {
+    "cached": false,
+    "pagination": {
+      "current_page": 1,
+      "max_page": 2,
+      "has_next": true,
+      "has_prev": false,
+      "next_page": 2,
+      "prev_page": null,
+      "total": 28
+    },
+    "source": "animekompi",
+    "stale": false
+  }
+}

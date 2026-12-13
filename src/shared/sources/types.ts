@@ -1,4 +1,4 @@
-// Model bersama yang dipakai semua halaman. Setiap sumber (Samehadaku, Donghub,
+// Model bersama yang dipakai semua halaman. Setiap sumber (Animekompi, Samehadaku, Donghub,
 // dst.) punya adapter yang mengubah data mentahnya ke bentuk ini, sehingga UI
 // tidak pernah bergantung pada bentuk respons upstream tertentu.
 
@@ -38,6 +38,8 @@ export interface SeriesCard {
   label?: string;
   synopsis?: string;
   genres?: Genre[];
+  year?: string;
+  hot?: boolean;
 }
 
 export interface EpisodeCard {
@@ -49,14 +51,23 @@ export interface EpisodeCard {
   poster?: string;
   episode?: string;
   released?: string;
+  type?: string;
   landscape?: boolean;
+  hot?: boolean;
 }
 
 export type Card = SeriesCard | EpisodeCard;
 
-/** Identitas unik kartu dalam satu daftar; dipakai untuk dedupe dan React key. */
 export function cardKey(card: Card): string {
   return card.kind === "series" ? `s:${card.slug}` : `e:${card.episodeSlug}`;
+}
+
+export function markHot<T extends Card>(cards: T[], hot: ReadonlySet<string>): T[] {
+  if (!hot.size) return cards;
+  return cards.map((c) => {
+    const slug = c.kind === "series" ? c.slug : c.seriesSlug;
+    return slug && hot.has(slug) ? { ...c, hot: true } : c;
+  });
 }
 
 export interface RankedCard extends SeriesCard {
@@ -75,6 +86,8 @@ export interface HomeData {
   spotlight: SeriesCard[];
   ranking: RankedCard[];
   sections: HomeSection[];
+  /** Slug seri populer, untuk menandai kartu `hot`. */
+  hotSlugs: string[];
 }
 
 export interface EpisodeRef {

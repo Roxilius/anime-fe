@@ -147,6 +147,7 @@ export function normalizeHome(raw: unknown): HomeData {
     spotlight: compact(asArray(d.slider).map(seriesCard), cardKey),
     ranking: [],
     sections: popular.length ? [{ title: "Populer pekan ini", href: "/donghua?tab=popular", items: popular }] : [],
+    hotSlugs: popular.flatMap((c) => (c.kind === "series" ? [c.slug] : [])),
   };
 }
 

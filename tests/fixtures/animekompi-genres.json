@@ -1,0 +1,585 @@
+{
+  "success": true,
+  "data": [
+    {
+      "name": "2D",
+      "value": "2d",
+      "count": 1
+    },
+    {
+      "name": "Action",
+      "value": "action",
+      "count": 1960
+    },
+    {
+      "name": "Adult Cast",
+      "value": "adult-cast",
+      "count": 42
+    },
+    {
+      "name": "Adventure",
+      "value": "adventure",
+      "count": 1029
+    },
+    {
+      "name": "Antariksa",
+      "value": "antariksa",
+      "count": 54
+    },
+    {
+      "name": "Anthropomorphic",
+      "value": "anthropomorphic",
+      "count": 8
+    },
+    {
+      "name": "Avant Garde",
+      "value": "avant-garde",
+      "count": 1
+    },
+    {
+      "name": "Award Winning",
+      "value": "award-winning",
+      "count": 0
+    },
+    {
+      "name": "Batch",
+      "value": "batch",
+      "count": 0
+    },
+    {
+      "name": "Boys Love",
+      "value": "boys-love",
+      "count": 3
+    },
+    {
+      "name": "CGDCT",
+      "value": "cgdct",
+      "count": 8
+    },
+    {
+      "name": "Cars",
+      "value": "cars",
+      "count": 0
+    },
+    {
+      "name": "Childcare",
+      "value": "childcare",
+      "count": 4
+    },
+    {
+      "name": "Combat Sports",
+      "value": "combat-sports",
+      "count": 0
+    },
+    {
+      "name": "Comedy",
+      "value": "comedy",
+      "count": 1981
+    },
+    {
+      "name": "Crossdressing",
+      "value": "crossdressing",
+      "count": 3
+    },
+    {
+      "name": "Cultivation",
+      "value": "cultivation",
+      "count": 1
+    },
+    {
+      "name": "Delinquents",
+      "value": "delinquents",
+      "count": 2
+    },
+    {
+      "name": "Dementia",
+      "value": "dementia",
+      "count": 0
+    },
+    {
+      "name": "Demons",
+      "value": "demons",
+      "count": 0
+    },
+    {
+      "name": "Detective",
+      "value": "detective",
+      "count": 5
+    },
+    {
+      "name": "Dimensia",
+      "value": "dimensia",
+      "count": 23
+    },
+    {
+      "name": "Donghua",
+      "value": "donghua",
+      "count": 278
+    },
+    {
+      "name": "Drama",
+      "value": "drama",
+      "count": 991
+    },
+    {
+      "name": "Ecchi",
+      "value": "ecchi",
+      "count": 450
+    },
+    {
+      "name": "Erotica",
+      "value": "erotica",
+      "count": 9
+    },
+    {
+      "name": "Family",
+      "value": "family",
+      "count": 1
+    },
+    {
+      "name": "Fantasi Urban",
+      "value": "fantasi-urban",
+      "count": 4
+    },
+    {
+      "name": "Fantasy",
+      "value": "fantasy",
+      "count": 1557
+    },
+    {
+      "name": "Gag Humor",
+      "value": "gag-humor",
+      "count": 5
+    },
+    {
+      "name": "Game",
+      "value": "game",
+      "count": 148
+    },
+    {
+      "name": "Girls Love",
+      "value": "girls-love",
+      "count": 8
+    },
+    {
+      "name": "Gore",
+      "value": "gore",
+      "count": 5
+    },
+    {
+      "name": "Gourmet",
+      "value": "gourmet",
+      "count": 17
+    },
+    {
+      "name": "Harem",
+      "value": "harem",
+      "count": 289
+    },
+    {
+      "name": "Hentai",
+      "value": "hentai",
+      "count": 2
+    },
+    {
+      "name": "Hentong",
+      "value": "hentong",
+      "count": 2
+    },
+    {
+      "name": "High Stakes Game",
+      "value": "high-stakes-game",
+      "count": 4
+    },
+    {
+      "name": "Historical",
+      "value": "historical",
+      "count": 251
+    },
+    {
+      "name": "Horror",
+      "value": "horror",
+      "count": 149
+    },
+    {
+      "name": "Iblis",
+      "value": "iblis",
+      "count": 146
+    },
+    {
+      "name": "Idols (Female)",
+      "value": "idols-female",
+      "count": 0
+    },
+    {
+      "name": "Idols (Male)",
+      "value": "idols-male",
+      "count": 1
+    },
+    {
+      "name": "Isekai",
+      "value": "isekai",
+      "count": 251
+    },
+    {
+      "name": "Iyashikei",
+      "value": "iyashikei",
+      "count": 3
+    },
+    {
+      "name": "Josei",
+      "value": "josei",
+      "count": 46
+    },
+    {
+      "name": "Ketegangan",
+      "value": "ketegangan",
+      "count": 22
+    },
+    {
+      "name": "Kids",
+      "value": "kids",
+      "count": 57
+    },
+    {
+      "name": "Life",
+      "value": "life",
+      "count": 0
+    },
+    {
+      "name": "Live Action",
+      "value": "live-action",
+      "count": 108
+    },
+    {
+      "name": "Love Polygon",
+      "value": "love-polygon",
+      "count": 6
+    },
+    {
+      "name": "Love Status Quo",
+      "value": "love-status-quo",
+      "count": 6
+    },
+    {
+      "name": "Magic",
+      "value": "magic",
+      "count": 355
+    },
+    {
+      "name": "Magical Sex Shift",
+      "value": "magical-sex-shift",
+      "count": 2
+    },
+    {
+      "name": "Mahou Shoujo",
+      "value": "mahou-shoujo",
+      "count": 2
+    },
+    {
+      "name": "Makanan",
+      "value": "makanan",
+      "count": 12
+    },
+    {
+      "name": "Martial Arts",
+      "value": "martial-arts",
+      "count": 149
+    },
+    {
+      "name": "Mecha",
+      "value": "mecha",
+      "count": 4
+    },
+    {
+      "name": "Medical",
+      "value": "medical",
+      "count": 4
+    },
+    {
+      "name": "Medis",
+      "value": "medis",
+      "count": 13
+    },
+    {
+      "name": "Military",
+      "value": "military",
+      "count": 166
+    },
+    {
+      "name": "Mitologi",
+      "value": "mitologi",
+      "count": 1
+    },
+    {
+      "name": "Mobil",
+      "value": "mobil",
+      "count": 19
+    },
+    {
+      "name": "Music",
+      "value": "music",
+      "count": 180
+    },
+    {
+      "name": "Mystery",
+      "value": "mystery",
+      "count": 410
+    },
+    {
+      "name": "Mythology",
+      "value": "mythology",
+      "count": 13
+    },
+    {
+      "name": "Organized Crime",
+      "value": "organized-crime",
+      "count": 7
+    },
+    {
+      "name": "Otaku Culture",
+      "value": "otaku-culture",
+      "count": 6
+    },
+    {
+      "name": "Parody",
+      "value": "parody",
+      "count": 96
+    },
+    {
+      "name": "Perang",
+      "value": "perang",
+      "count": 3
+    },
+    {
+      "name": "Performing Arts",
+      "value": "performing-arts",
+      "count": 7
+    },
+    {
+      "name": "Pets",
+      "value": "pets",
+      "count": 1
+    },
+    {
+      "name": "Police",
+      "value": "police",
+      "count": 69
+    },
+    {
+      "name": "Politik",
+      "value": "politik",
+      "count": 0
+    },
+    {
+      "name": "Psychological",
+      "value": "psychological",
+      "count": 185
+    },
+    {
+      "name": "Racing",
+      "value": "racing",
+      "count": 2
+    },
+    {
+      "name": "Reincarnation",
+      "value": "reincarnation",
+      "count": 41
+    },
+    {
+      "name": "Reinkarnasi",
+      "value": "reinkarnasi",
+      "count": 108
+    },
+    {
+      "name": "Reverse Harem",
+      "value": "reverse-harem",
+      "count": 2
+    },
+    {
+      "name": "Robot",
+      "value": "robot",
+      "count": 180
+    },
+    {
+      "name": "Romance",
+      "value": "romance",
+      "count": 1110
+    },
+    {
+      "name": "Romantic Subtext",
+      "value": "romantic-subtext",
+      "count": 0
+    },
+    {
+      "name": "Samurai",
+      "value": "samurai",
+      "count": 61
+    },
+    {
+      "name": "School",
+      "value": "school",
+      "count": 100
+    },
+    {
+      "name": "Sci-Fi",
+      "value": "sci-fi",
+      "count": 720
+    },
+    {
+      "name": "Seinen",
+      "value": "seinen",
+      "count": 429
+    },
+    {
+      "name": "Sekolahan",
+      "value": "sekolahan",
+      "count": 907
+    },
+    {
+      "name": "Shoujo",
+      "value": "shoujo",
+      "count": 161
+    },
+    {
+      "name": "Shoujo Ai",
+      "value": "shoujo-ai",
+      "count": 44
+    },
+    {
+      "name": "Shounen",
+      "value": "shounen",
+      "count": 904
+    },
+    {
+      "name": "Shounen Ai",
+      "value": "shounen-ai",
+      "count": 25
+    },
+    {
+      "name": "Showbiz",
+      "value": "showbiz",
+      "count": 2
+    },
+    {
+      "name": "Slice of Life",
+      "value": "slice-of-life",
+      "count": 679
+    },
+    {
+      "name": "Space",
+      "value": "space",
+      "count": 4
+    },
+    {
+      "name": "Sports",
+      "value": "sports",
+      "count": 254
+    },
+    {
+      "name": "Steampunk",
+      "value": "steampunk",
+      "count": 0
+    },
+    {
+      "name": "Strategy Game",
+      "value": "strategy-game",
+      "count": 3
+    },
+    {
+      "name": "Super Power",
+      "value": "super-power",
+      "count": 259
+    },
+    {
+      "name": "Supernatural",
+      "value": "supernatural",
+      "count": 49
+    },
+    {
+      "name": "Supranatural",
+      "value": "supranatural",
+      "count": 774
+    },
+    {
+      "name": "Survival",
+      "value": "survival",
+      "count": 2
+    },
+    {
+      "name": "Suspense",
+      "value": "suspense",
+      "count": 13
+    },
+    {
+      "name": "Team Sports",
+      "value": "team-sports",
+      "count": 5
+    },
+    {
+      "name": "Thriller",
+      "value": "thriller",
+      "count": 77
+    },
+    {
+      "name": "Time Travel",
+      "value": "time-travel",
+      "count": 89
+    },
+    {
+      "name": "Tokusatsu",
+      "value": "tokusatsu",
+      "count": 0
+    },
+    {
+      "name": "Urban Fantasy",
+      "value": "urban-fantasy",
+      "count": 18
+    },
+    {
+      "name": "Vampire",
+      "value": "vampire",
+      "count": 89
+    },
+    {
+      "name": "Video Game",
+      "value": "video-game",
+      "count": 4
+    },
+    {
+      "name": "Villainess",
+      "value": "villainess",
+      "count": 9
+    },
+    {
+      "name": "Visual Arts",
+      "value": "visual-arts",
+      "count": 1
+    },
+    {
+      "name": "Work Life",
+      "value": "work-life",
+      "count": 0
+    },
+    {
+      "name": "Workplace",
+      "value": "workplace",
+      "count": 9
+    },
+    {
+      "name": "Wuxia",
+      "value": "wuxia",
+      "count": 0
+    },
+    {
+      "name": "Yaoi",
+      "value": "yaoi",
+      "count": 1
+    }
+  ],
+  "meta": {
+    "cached": false,
+    "source": "animekompi",
+    "stale": false
+  }
+}

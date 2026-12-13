@@ -31,10 +31,8 @@ import { isSafeHttpsUrl, isValidSlug } from "@/shared/lib/validation";
 
 const CATALOG = "anime" as const;
 
-/** Genre 18+ atau entri sampah dari upstream yang tidak ditampilkan. */
+/** Entri genre rusak/duplikat dari upstream yang tidak ditampilkan. */
 export const HIDDEN_GENRES = new Set([
-  "erotica",
-  "hentai",
   "gaghumor",
   "romantic1",
   "spring-2023",
@@ -123,6 +121,7 @@ export function normalizeHome(raw: unknown): HomeData {
     spotlight: [],
     ranking,
     sections: movies.length ? [{ title: "Movie terbaru", href: "/anime?tab=movie", items: movies }] : [],
+    hotSlugs: ranking.map((c) => c.slug),
   };
 }
 

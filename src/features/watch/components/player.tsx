@@ -11,14 +11,7 @@ import type { StreamServer } from "@/shared/sources/types";
 const QUALITY_ORDER = ["Auto", "360p", "480p", "720p", "1080p", "4k"];
 const DEFAULT_ID = "__default";
 
-/**
- * Dengan cacheComponents, halaman yang ditinggalkan tetap ter-mount di dalam
- * <Activity> tersembunyi (display: none). display: none tidak menghentikan
- * player embed lintas-origin, jadi suara video terus berjalan setelah pindah
- * halaman. React melepas ref saat Activity disembunyikan dan memasangnya lagi
- * saat ditampilkan: kosongkan iframe saat disembunyikan, pulihkan src-nya saat
- * kembali. Didefinisikan di luar komponen agar ref tetap stabil antar-render.
- */
+/** Kosongkan iframe saat halaman disembunyikan <Activity> agar video berhenti; pulihkan saat tampil lagi. */
 function unloadWhenHidden(iframe: HTMLIFrameElement | null) {
   if (!iframe) return;
   const src = iframe.dataset.src ?? iframe.getAttribute("src") ?? "";

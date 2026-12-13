@@ -1,0 +1,255 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 9778,
+      "title": "The Guardian of Daxia",
+      "slug": "the-guardian-of-daxia",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/the-guardian-of-daxia.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/the-guardian-of-daxia.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/the-guardian-of-daxia.jpg",
+      "banner": null,
+      "rating": 8,
+      "views": 0,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "Soyep",
+      "synopsis": "Sepuluh tahun yang lalu, setelah tiga hari berturut-turut terjadi bulan darah, hantu, dewa, mata heterokromatik, dan kisah-kisah aneh datang bertubi-tubi. Misteri dan teka-teki menyelimuti dunia manusia. Teror dan keputusasaan berkeliaran di bumi. Sebagai manusia, haruskah kita berlutut dalam ketundukan, menangis tersedu-sedu, atau menghunus pedang kita? Ini adalah era baru, dan era ini—milik hal-hal yang luar biasa! Membuka pintu menuju hal-hal yang luar biasa, Su Bai menemukan dunia baru…",
+      "genres": [
+        {
+          "slug": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "donghua",
+          "name": "Donghua"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/the-guardian-of-daxia/"
+    },
+    {
+      "id": 9170,
+      "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "slug": "steel-ball-run-jojo-no-kimyou-na-bouken",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/steel-ball-run-jojo-no-kimyou-na-bouken.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/steel-ball-run-jojo-no-kimyou-na-bouken.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/steel-ball-run-jojo-no-kimyou-na-bouken.jpg",
+      "banner": null,
+      "rating": 9.04,
+      "views": 0,
+      "type": "ONA",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "David Production",
+      "synopsis": "Di Amerika Old West, perlombaan terbesar di dunia akan segera dimulai. Ribuan orang mengantri di San Diego untuk melakukan perjalanan lebih dari enam ribu kilometer untuk mendapatkan kesempatan memenangkan hadiah utama lima puluh juta dolar. Dengan berakhirnya era kuda, kontestan diperbolehkan menggunakan kendaraan apa pun yang mereka inginkan. Para pesaing harus menanggung kondisi yang sangat melelahkan, melakukan perjalanan hingga seratus kilometer setiap hari melalui daerah terlantar yang belum dipetakan. Steel Ball Run benar-benar acara yang unik.\n\nJohnny Joestar yang masih muda, mantan pembalap kuda yang cacat, datang ke San Diego untuk menyaksikan dimulainya perlombaan. Di sana ia bertemu Gyro Zeppeli, seorang pembalap dengan dua bola baja di pinggangnya, bukan pistol. Johnny menyaksikan Gyro menggunakan salah satu bola bajanya untuk melepaskan kekuatan luar biasa, memaksa seorang pria menembakkan senjatanya ke dirinya sendiri selama duel. Di tengah aksinya, Johnny kebetulan menyentuh bola baja dan merasakan kekuatan mengalir di kakinya, sehingga dia bisa berdiri untuk pertama kalinya dalam dua tahun. Bersumpah untuk menemukan rahasia bola baja, Johnny memutuskan untuk berkompetisi dalam perlombaan, dan memulai petualangan anehnya melintasi Amerika di Steel Ball Run.",
+      "genres": [
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "slug": "historical",
+          "name": "Historical"
+        },
+        {
+          "slug": "mystery",
+          "name": "Mystery"
+        },
+        {
+          "slug": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "supernatural",
+          "name": "Supernatural"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/steel-ball-run-jojo-no-kimyou-na-bouken/"
+    },
+    {
+      "id": 4424,
+      "title": "Ao no Hako Season 2",
+      "slug": "ao-no-hako-season-2",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/ao-no-hako-season-2.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/ao-no-hako-season-2.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/ao-no-hako-season-2.jpg",
+      "banner": null,
+      "rating": 8.19,
+      "views": 1321,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "Electric Circus",
+      "synopsis": "Musim kedua dari Ao no Hako.",
+      "genres": [
+        {
+          "slug": "romance",
+          "name": "Romance"
+        },
+        {
+          "slug": "school",
+          "name": "School"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "sports",
+          "name": "Sports"
+        },
+        {
+          "slug": "team-sports",
+          "name": "Team Sports"
+        },
+        {
+          "slug": "love-polygon",
+          "name": "Love Polygon"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/ao-no-hako-season-2/"
+    },
+    {
+      "id": 4440,
+      "title": "Diamond no Ace: Act II Second Season Part 2",
+      "slug": "diamond-no-ace-act-ii-second-season-part-2",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/diamond-no-ace-act-ii-second-season-part-2.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/diamond-no-ace-act-ii-second-season-part-2.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/diamond-no-ace-act-ii-second-season-part-2.jpg",
+      "banner": null,
+      "rating": 7.5,
+      "views": 1132,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "OLM",
+      "synopsis": "Part kedua dari Diamond no Ace: Act II Second Season.",
+      "genres": [
+        {
+          "slug": "school",
+          "name": "School"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "slug": "sports",
+          "name": "Sports"
+        },
+        {
+          "slug": "team-sports",
+          "name": "Team Sports"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/diamond-no-ace-act-ii-second-season-part-2/"
+    },
+    {
+      "id": 4439,
+      "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "slug": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/yozakura-san-chi-no-daisakusen-2nd-season-part-2.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/yozakura-san-chi-no-daisakusen-2nd-season-part-2.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/yozakura-san-chi-no-daisakusen-2nd-season-part-2.jpg",
+      "banner": null,
+      "rating": 7.5,
+      "views": 1056,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "Silver Link.",
+      "synopsis": "Part kedua dari Yozakura-san Chi no Daisakusen 2nd Season.",
+      "genres": [
+        {
+          "slug": "action",
+          "name": "Action"
+        },
+        {
+          "slug": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "slug": "shounen",
+          "name": "Shounen"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/yozakura-san-chi-no-daisakusen-2nd-season-part-2/"
+    },
+    {
+      "id": 4427,
+      "title": "Ao Ashi Season 2",
+      "slug": "ao-ashi-season-2",
+      "alt_title": null,
+      "altTitles": null,
+      "poster": "https://v10.animekompi.sbs/api/img/covers/ao-ashi-season-2.jpg",
+      "image": "https://v10.animekompi.sbs/api/img/covers/ao-ashi-season-2.jpg",
+      "cover": "https://v10.animekompi.sbs/api/img/covers/ao-ashi-season-2.jpg",
+      "banner": null,
+      "rating": 8.11,
+      "views": 2885,
+      "type": "TV",
+      "status": "ongoing",
+      "year": 2026,
+      "studio": "TMS Entertainment",
+      "synopsis": "Musim kedua dari Ao Ashi.",
+      "genres": [
+        {
+          "slug": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "slug": "sports",
+          "name": "Sports"
+        },
+        {
+          "slug": "team-sports",
+          "name": "Team Sports"
+        }
+      ],
+      "episode": "",
+      "url": "https://v10.animekompi.sbs/anime/ao-ashi-season-2/"
+    }
+  ],
+  "meta": {
+    "cached": false,
+    "pagination": {
+      "current_page": 2,
+      "max_page": 5,
+      "has_next": true,
+      "has_prev": true,
+      "next_page": 3,
+      "prev_page": 1,
+      "total": 113
+    },
+    "source": "animekompi",
+    "stale": false
+  }
+}

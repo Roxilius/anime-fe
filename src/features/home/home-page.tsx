@@ -2,14 +2,15 @@ import { Suspense } from "react";
 
 import { RankRowView } from "@/shared/ui/cards";
 import { Dateline } from "./components/dateline";
-import { Hero, HeroSkeleton, type HeroData } from "./components/hero";
+import { HeroSkeleton, HeroSlider, type HeroSlide } from "./components/hero";
 import { CardGrid, Container, EmptyState, SectionHeader } from "@/shared/ui/section";
 import { GridSkeleton, HeaderSkeleton } from "@/shared/ui/skeletons";
 import { Ticker } from "./components/ticker";
 import { Reveal } from "@/shared/motion/reveal";
 import { listHref } from "@/shared/lib/routes";
 import { getAdapter } from "@/shared/sources";
-import type { CatalogId, HomeData } from "@/shared/sources/types";
+import { site } from "@/shared/lib/site";
+import type { CatalogId, HomeData, SeriesCard } from "@/shared/sources/types";
 
 /** Home tetap tampil walau satu sumber gagal: seksinya saja yang kosong. */
 async function home(catalog: CatalogId): Promise<HomeData | null> {
@@ -18,35 +19,29 @@ async function home(catalog: CatalogId): Promise<HomeData | null> {
     .catch(() => null);
 }
 
+function toSlide(card: SeriesCard): HeroSlide {
+  return {
+    catalog: card.catalog,
+    slug: card.slug,
+    title: card.title,
+    poster: card.poster,
+    year: card.year,
+    genres: (card.genres ?? []).slice(0, 4).map((g) => g.name),
+    synopsis: card.synopsis,
+    status: card.status,
+    type: card.type,
+    score: card.score,
+  };
+}
+
 async function HomeHero() {
   const anime = await home("anime");
+  let cards: SeriesCard[] = anime?.spotlight.length ? anime.spotlight : (anime?.ranking.slice(0, 6) ?? []);
+  if (!cards.length) cards = (await home("donghua"))?.spotlight ?? [];
+  if (!cards.length) return null;
   const top = anime?.ranking[0];
-  if (!top) {
-    const dh = (await home("donghua"))?.spotlight[0];
-    if (!dh) return null;
-    return (
-      <Hero
-        data={{ catalog: "donghua", slug: dh.slug, title: dh.title, poster: dh.poster, tags: ["Donghua"], synopsis: dh.synopsis, eyebrow: "Sorotan donghua" }}
-      />
-    );
-  }
-  const detail = await getAdapter("anime")
-    .detail(top.slug)
-    .catch(() => null);
-  const data: HeroData = {
-    catalog: "anime",
-    slug: top.slug,
-    title: detail?.title ?? top.title,
-    poster: detail?.poster ?? top.poster,
-    score: detail?.score ?? top.score,
-    tags: [detail?.type, detail?.status, ...(detail?.genres.slice(0, 3).map((g) => g.name) ?? [])].filter(
-      (t): t is string => Boolean(t),
-    ),
-    synopsis: detail?.synopsis[0],
-    latestEpisode: detail?.episodes[0],
-    eyebrow: "No. 1 minggu ini · Anime",
-  };
-  return <Hero data={data} />;
+  const king = top && { catalog: top.catalog, slug: top.slug, title: top.title, poster: top.poster };
+  return <HeroSlider slides={cards.slice(0, 8).map(toSlide)} king={king} />;
 }
 
 async function HomeTicker() {
@@ -141,6 +136,7 @@ function SectionFallback({ landscape }: { landscape?: boolean }) {
 export function HomePage() {
   return (
     <>
+      <h1 className="sr-only">{site.name}: nonton anime dan donghua subtitle Indonesia</h1>
       <Suspense fallback={<div className="h-[2.4rem] border-b border-line" />}>
         <HomeDateline />
       </Suspense>

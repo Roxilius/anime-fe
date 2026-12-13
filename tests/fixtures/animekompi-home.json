@@ -1,0 +1,771 @@
+{
+  "success": true,
+  "data": {
+    "featured": [
+      {
+        "id": 4437,
+        "title": "Magical★Explorer",
+        "slug": "magical%e2%98%85explorer",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+        "banner": null,
+        "rating": 6.9,
+        "views": 7610,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "White Fox",
+        "synopsis": "Setelah bereinkarnasi menjadi karakter dalam gim erotis legendaris “Magical Explorer,” sang tokoh utama segera menyadari bahwa ia bukanlah sang protagonis penakluk wanita, melainkan karakter pendukung yang bernasib sial. Namun, jangan khawatir! Berbekal pengetahuannya yang luas tentang gim tersebut (serta beberapa trik curang), ia akan melakukan segala cara untuk memikat hati para gadis pujaan dalam gim itu dan menjadi siswa paling hebat di Akademi Sihir!",
+        "genres": [
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "comedy",
+            "name": "Comedy"
+          },
+          {
+            "slug": "ecchi",
+            "name": "Ecchi"
+          },
+          {
+            "slug": "harem",
+            "name": "Harem"
+          },
+          {
+            "slug": "isekai",
+            "name": "Isekai"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/magical%e2%98%85explorer/"
+      },
+      {
+        "id": 4428,
+        "title": "Hotel Inhumans 2nd Season",
+        "slug": "hotel-inhumans-2nd-season",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/hotel-inhumans-2nd-season.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/hotel-inhumans-2nd-season.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/hotel-inhumans-2nd-season.jpg",
+        "banner": null,
+        "rating": 6.81,
+        "views": 581,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "Bridge",
+        "synopsis": "Musim kedua dari Hotel Inhumans.",
+        "genres": [
+          {
+            "slug": "drama",
+            "name": "Drama"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "organized-crime",
+            "name": "Organized Crime"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/hotel-inhumans-2nd-season/"
+      },
+      {
+        "id": 4412,
+        "title": "Overgeared",
+        "slug": "overgeared",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/overgeared.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/overgeared.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/overgeared.jpg",
+        "banner": null,
+        "rating": 7.1,
+        "views": 21366,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "J.C.Staff",
+        "synopsis": "Shin Youngwoo (alias Grid)—seorang pria yang kurang beruntung dalam hidup sekaligus pemain level rendah di gim VR populer “Satisfy”—menemukan sebuah item sakti yang memberinya gelar kelas legendaris nan langka: “Penerus Pagma.” Kini, ia menjadi pandai besi ahli yang mampu menempa senjata unik serta mengenakan perlengkapan terkuat dalam gim tersebut. Grid bertekad memanfaatkan kemampuan barunya demi meraih ketenaran dan kekayaan, namun saat keberadaannya mulai memicu kekacauan di Satisfy, ia menyadari bahwa menjalani hidup sebagai sosok legendaris ternyata membawa konsekuensi yang jauh lebih besar dari yang ia bayangkan…",
+        "genres": [
+          {
+            "slug": "game",
+            "name": "Game"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "video-game",
+            "name": "Video Game"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/overgeared/"
+      }
+    ],
+    "latestEpisodes": [
+      {
+        "id": null,
+        "title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 11",
+        "slug": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-episode-11-subtitle-indonesia",
+        "episode": "11",
+        "anime_title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu",
+        "anime_slug": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+        "anime_type": "TV",
+        "anime_status": "ongoing",
+        "uncensored": false,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu.jpg",
+        "released_at": null,
+        "created_at": "2026-12-12 18:45:13.212397",
+        "url": "https://v10.animekompi.sbs/episode/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-episode-11-subtitle-indonesia"
+      },
+      {
+        "id": null,
+        "title": "Magical★Explorer Episode 12",
+        "slug": "magical%e2%98%85explorer-episode-12-subtitle-indonesia",
+        "episode": "12",
+        "anime_title": "Magical★Explorer",
+        "anime_slug": "magical%e2%98%85explorer",
+        "anime_type": "TV",
+        "anime_status": "ongoing",
+        "uncensored": false,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/magical%e2%98%85explorer.jpg",
+        "released_at": null,
+        "created_at": "2026-12-12 18:15:35.880444",
+        "url": "https://v10.animekompi.sbs/episode/magical%e2%98%85explorer-episode-12-subtitle-indonesia"
+      },
+      {
+        "id": null,
+        "title": "Ranma ½ (2024) 3rd Season Episode 11",
+        "slug": "ranma-%c2%bd-2024-3rd-season-episode-11-subtitle-indonesia",
+        "episode": "11",
+        "anime_title": "Ranma ½ (2024) 3rd Season",
+        "anime_slug": "ranma-%c2%bd-2024-3rd-season",
+        "anime_type": "TV",
+        "anime_status": "ongoing",
+        "uncensored": false,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/ranma-%c2%bd-2024-3rd-season.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/ranma-%c2%bd-2024-3rd-season.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/ranma-%c2%bd-2024-3rd-season.jpg",
+        "released_at": null,
+        "created_at": "2026-12-12 17:44:06.828117",
+        "url": "https://v10.animekompi.sbs/episode/ranma-%c2%bd-2024-3rd-season-episode-11-subtitle-indonesia"
+      },
+      {
+        "id": null,
+        "title": "#Zombie Sagashitemasu Episode 10",
+        "slug": "zombie-sagashitemasu-episode-10-subtitle-indonesia",
+        "episode": "10",
+        "anime_title": "#Zombie Sagashitemasu",
+        "anime_slug": "zombie-sagashitemasu",
+        "anime_type": "TV",
+        "anime_status": "ongoing",
+        "uncensored": false,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/zombie-sagashitemasu.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/zombie-sagashitemasu.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/zombie-sagashitemasu.jpg",
+        "released_at": null,
+        "created_at": "2026-12-12 15:50:16.851228",
+        "url": "https://v10.animekompi.sbs/episode/zombie-sagashitemasu-episode-10-subtitle-indonesia"
+      },
+      {
+        "id": null,
+        "title": "Black Clover 2nd Season Episode 11",
+        "slug": "black-clover-2nd-season-episode-11-subtitle-indonesia",
+        "episode": "11",
+        "anime_title": "Black Clover 2nd Season",
+        "anime_slug": "black-clover-2nd-season",
+        "anime_type": "TV",
+        "anime_status": "ongoing",
+        "uncensored": false,
+        "poster": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+        "released_at": null,
+        "created_at": "2026-12-12 15:29:54.949509",
+        "url": "https://v10.animekompi.sbs/episode/black-clover-2nd-season-episode-11-subtitle-indonesia"
+      },
+      {
+        "id": null,
+        "title": "Yasei no Last Boss ga Arawareta! 2nd Season Episode 12 - END",
+        "slug": "yasei-no-last-boss-ga-arawareta-2nd-season-episode-12-subtitle-indonesia",
+        "episode": "12 - END",
+        "anime_title": "Yasei no Last Boss ga Arawareta! 2nd Season",
+        "anime_slug": "yasei-no-last-boss-ga-arawareta-2nd-season",
+        "anime_type": "TV",
+        "anime_status": "ongoing",
+        "uncensored": false,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/yasei-no-last-boss-ga-arawareta-2nd-season.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/yasei-no-last-boss-ga-arawareta-2nd-season.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/yasei-no-last-boss-ga-arawareta-2nd-season.jpg",
+        "released_at": null,
+        "created_at": "2026-12-12 14:04:23.261499",
+        "url": "https://v10.animekompi.sbs/episode/yasei-no-last-boss-ga-arawareta-2nd-season-episode-12-subtitle-indonesia"
+      }
+    ],
+    "popularWeekly": [
+      {
+        "id": 6173,
+        "title": "One Piece",
+        "slug": "op-indonesia",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/op-indonesia.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/op-indonesia.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/op-indonesia.jpg",
+        "banner": null,
+        "rating": 8.48,
+        "views": 0,
+        "type": "TV",
+        "status": "hiatus",
+        "year": 1999,
+        "studio": "Toei Animation",
+        "synopsis": "Di dunia yang dikuasai oleh lautan tak bertepi, terdapat seorang penguasa legendaris bernama Gol D. Roger, yang dikenal sebagai Raja Bajak Laut. Sebelum dieksekusi mati oleh Pemerintah Dunia, Roger melemparkan satu kalimat provokatif yang mengubah arah dunia selamanya:\n\n\"Harta karun milikku? Kalau kalian menginginkannya, cari saja! Aku meninggalkannya di tempat itu!\"\n\nPernyataan ini melahirkan Zaman Keemasan Bajak Laut. Jutaan orang berbondong-bondong mengarungi lautan demi menemukan harta karun misterius terhebat di dunia, \"One Piece\".\n\nDua dekade kemudian, seorang pemuda ceria bertopi jerami bernama Monkey D. Luffy, yang tidak sengaja memakan Buah Iblis Gomu Gomu (sehingga tubuhnya berifat karet), memutuskan untuk berlayar. Bukan demi ketakutan atau kekuasaan, melainkan karena dua alasan mutlak: menjadi Raja Bajak Laut demi meraih kebebasan seutuhnya, dan menepati janji masa kecilnya kepada sosok penyelamatnya, Shanks.\n\nEAST BLUE SAGA\n\nArc Romance Dawn | Episode 1–3 (Canon)\n\nArc Orange Town | Episode 4–8 (Canon)\n\nArc Syrup Village | Episode 9–18 (Canon)\n\nArc Baratie | Episode 19–30 (Canon)\n\nArc Arlong Park | Episode 31–45 (Canon)\n\nArc Buggy Side Story | Episode 46–47 (Cover Story)\n\nArc Loguetown | Episode 48–53 (Canon)\n\nArc Warship Island / Legenda Naga 1000 Tahun | Episode 54–61 (Filler)\n\nALABASTA SAGA\n\nArc Reverse Mountain | Episode 62–63 (Canon)\n\nArc Whiskey Peak | Episode 64–67 (Canon)\n\nArc Coby & Helmeppo | Episode 68–69 (Cover Story)\n\nArc Little Garden | Episode 70–77 (Canon)\n\nArc Drum Island | Episode 78–91 (Canon)\n\nArc Alabasta | Episode 92–130 (Canon)\n\nArc Post-Alabasta | Episode 131–135 (Filler)\n\nSKYPIEA SAGA\n\nArc Goat Island | Episode 136–138 (Filler)\n\nArc Ruluka Island | Episode 139–143 (Filler)\n\nArc Jaya | Episode 144–152 (Canon)\n\nArc Skypiea | Episode 153–195 (Canon)\n\nArc G-8 | Episode 196–206 (Filler)\n\nWATER 7 / ENIES LOBBY SAGA\n\nArc Long Ring Long Land (Davy Back Fight) | Episode 207–219 (Canon)\n\nArc Ocean’s Dream | Episode 220–224 (Filler)\n\nArc Foxy’s Return | Episode 225–228 (Campuran Filler + Canon/Aokiji)\n\nArc Water 7 | Episode 229–263 (Canon)\n\nArc Enies Lobby | Episode 264–312 (Canon)\n\nArc Post-Enies Lobby | Episode 313–325 (Canon)\n\nTHRILLER BARK SAGA\n\nArc Lovely Land | Episode 326–336 (Filler)\n\nArc Thriller Bark | Episode 337–381 (Canon)\n\nArc Spa Island | Episode 382–384 (Filler)\n\nSUMMIT WAR SAGA (PERANG MARINFORD)\n\nArc Sabaody Archipelago | Episode 385–407 (Canon)\n\nArc Amazon Lily | Episode 408–421 (Canon)\n\nArc Impel Down | Episode 422–425, 430–456 (Canon)\n\nArc Little East Blue | Episode 426–429 (Filler Movie - Strong World)\n\nArc Marineford | Episode 457–489 (Canon)\n\nArc Post-War | Episode 490–516 (Canon)\n\nFISH-MAN ISLAND SAGA\n\nArc Return to Sabaody | Episode 517–522 (Canon)\n\nArc Fish-Man Island | Episode 523–574 (Canon)\n\nArc Z’s Ambition | Episode 575–578 (Filler Movie - One Piece Film: Z)\n\nDRESSROSA SAGA\n\nArc Punk Hazard | Episode 579–625 (Canon)\n\nArc Caesar Retrieval | Episode 626–628 (Filler)\n\nArc Dressrosa | Episode 629–746 (Canon)\n\nArc Silver Mine | Episode 747–750 (Filler Movie - One Piece Film: Gold)\n\nFOUR EMPERORS SAGA (YONKO SAGA)\n\nArc Zou | Episode 751–779 (Canon)\n\nArc Marine Rookie | Episode 780–782 (Filler)\n\nArc Whole Cake Island | Episode 783–877 (Canon)\n\nArc Levely (Reverie) | Episode 878–891 (Canon)\n\nArc Wano Country | Episode 892–1085 (Canon)",
+        "genres": [
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "drama",
+            "name": "Drama"
+          },
+          {
+            "slug": "comedy",
+            "name": "Comedy"
+          },
+          {
+            "slug": "super-power",
+            "name": "Super Power"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "shounen",
+            "name": "Shounen"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/op-indonesia/"
+      },
+      {
+        "id": 4412,
+        "title": "Overgeared",
+        "slug": "overgeared",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/overgeared.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/overgeared.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/overgeared.jpg",
+        "banner": null,
+        "rating": 7.1,
+        "views": 21366,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "J.C.Staff",
+        "synopsis": "Shin Youngwoo (alias Grid)—seorang pria yang kurang beruntung dalam hidup sekaligus pemain level rendah di gim VR populer “Satisfy”—menemukan sebuah item sakti yang memberinya gelar kelas legendaris nan langka: “Penerus Pagma.” Kini, ia menjadi pandai besi ahli yang mampu menempa senjata unik serta mengenakan perlengkapan terkuat dalam gim tersebut. Grid bertekad memanfaatkan kemampuan barunya demi meraih ketenaran dan kekayaan, namun saat keberadaannya mulai memicu kekacauan di Satisfy, ia menyadari bahwa menjalani hidup sebagai sosok legendaris ternyata membawa konsekuensi yang jauh lebih besar dari yang ia bayangkan…",
+        "genres": [
+          {
+            "slug": "game",
+            "name": "Game"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "video-game",
+            "name": "Video Game"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/overgeared/"
+      },
+      {
+        "id": 9174,
+        "title": "Black Clover 2nd Season",
+        "slug": "black-clover-2nd-season",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/uploads/oAH4Nr4d0ef6H0C7BlmpX.jpg",
+        "banner": null,
+        "rating": 8.81,
+        "views": 0,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "Studio Pierrot",
+        "synopsis": "Musim kedua dari Black Clover.",
+        "genres": [
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "shounen",
+            "name": "Shounen"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/black-clover-2nd-season/"
+      },
+      {
+        "id": 5991,
+        "title": "Pokemon (2023)",
+        "slug": "pokemon-shinsaku",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/pokemon-shinsaku.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/pokemon-shinsaku.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/pokemon-shinsaku.jpg",
+        "banner": null,
+        "rating": 7.17,
+        "views": 0,
+        "type": "TV",
+        "status": "hiatus",
+        "year": 2023,
+        "studio": "OLM",
+        "synopsis": "Pokémon Horizons: The Series – Di dunia yang dipenuhi makhluk aneh namun agung yang dikenal sebagai Pokémon, petualangan baru dimulai! Berasal dari wilayah Paldea yang masih asli, Liko yang pemalu melakukan perjalanan ke wilayah Kanto untuk menghadiri Akademi Indigo dan menjadi pelatih Pokémon—seseorang yang menjalin hubungan dengan Pokémon dan melatih mereka untuk berpartisipasi dalam pertempuran. Tak lama kemudian, Liko mendapatkan Nyahoja, Pokémon kucing tipe Rumput yang berubah-ubah, sebagai partner pertamanya.\n\nSebelum Liko dipindahkan ke Kanto, neneknya memberinya liontin bermotif unik dan berkilau sebagai jimat pelindung. Namun, sebuah organisasi misterius—The Explorers—tampaknya mengetahui rahasia tentang liontin itu dan hampir berhasil mencurinya dari Liko. Untungnya, dia diselamatkan oleh Rising Volt Tacklers, sekelompok petualang yang dipimpin oleh pelatih penunggang Lizardon bernama Friede.\n\nSetelah serangkaian pertemuan dengan The Explorers, Liko memutuskan untuk bergabung dengan tim Friede, menemani dia dan anggota krunya dalam perjalanan besar melintasi wilayah. Sepanjang jalan, mereka bertujuan untuk mengungkap tidak hanya misteri dunia Pokémon, tetapi juga kekuatan yang ada di dalam liontinnya.",
+        "genres": [
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "comedy",
+            "name": "Comedy"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/pokemon-shinsaku/"
+      },
+      {
+        "id": 9793,
+        "title": "Martial Master",
+        "slug": "martial-master",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/uploads/N-FY0cb9431auBXTihHYL.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/uploads/N-FY0cb9431auBXTihHYL.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/uploads/N-FY0cb9431auBXTihHYL.jpg",
+        "banner": null,
+        "rating": 7.59,
+        "views": 0,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2020,
+        "studio": "Ruo Hong Culture",
+        "synopsis": "Protagonis Qin Chen pada awalnya adalah jenius top di Wushu, tetapi ia berkonspirasi oleh Monster dan jatuh ke lembah kematian Tanah Terlarang di daratan. Qin Chen, yang pasti mati, tiba-tiba memicu kekuatan pedang kuno yang misterius … Tiga ratus tahun kemudian, di bagian terpencil daratan Tianwu, seorang bocah lelaki dengan nama yang sama secara tak sengaja mewarisi kehendak Qin Chen. Sebagai cucu terkasih Raja Dingwu dari Tentara Nasional Daqi, karena kelahiran ayah kandung, ibu dan anak itu diperlakukan dengan dingin di istana Dingwu dan tinggal bersama. Untuk menulis ulang mitos harapan bagi yang kuat, dan untuk melindungi semua yang ia cintai, Qin Chen dengan tegas mengambil tanggung jawab untuk mempertahankan lima kerajaan dunia dan menginjakkan kaki di jalan seni bela diri lagi.",
+        "genres": [
+          {
+            "slug": "donghua",
+            "name": "Donghua"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "drama",
+            "name": "Drama"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "historical",
+            "name": "Historical"
+          },
+          {
+            "slug": "martial-arts",
+            "name": "Martial Arts"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/martial-master/"
+      },
+      {
+        "id": 8353,
+        "title": "Detective Conan",
+        "slug": "detective-conan-indonesia",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/detective-conan-indonesia.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/detective-conan-indonesia.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/detective-conan-indonesia.jpg",
+        "banner": null,
+        "rating": 8.2,
+        "views": 0,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 1996,
+        "studio": "TMS Entertainment",
+        "synopsis": "Shinichi Kudou, seorang siswa sekolah menengah dengan bakat luar biasa dalam pekerjaan detektif, terkenal karena telah menyelesaikan beberapa kasus yang menantang. Suatu hari, ketika Shinichi melihat dua orang yang mencurigakan dan memutuskan untuk mengikuti mereka, dia secara tidak sengaja menjadi saksi dari kegiatan ilegal yang mengganggu. Sayangnya, ia terjebak dalam tindakan itu, sehingga para lelaki itu memberinya obat percobaan yang dirumuskan oleh organisasi kriminal mereka, meninggalkannya hingga mati. Namun, yang mengejutkannya, Shinichi hidup untuk melihat hari lain, tetapi sekarang dalam tubuh seorang anak berusia tujuh tahun. Sempurna menjaga kecerdasan aslinya, ia menyembunyikan identitas aslinya dari semua orang, termasuk teman masa kecilnya Ran Mouri dan dia ayah, detektif swasta Kogorou Mouri. Untuk tujuan ini, ia mengambil alias Conan Edogawa, terinspirasi oleh penulis misteri Arthur Conan Doyle dan Ranpo Edogawa. Detektif Conan mengikuti Shinichi yang, sebagai Conan, mulai diam-diam menyelesaikan kasus Mouri senior dari balik layar dengan sleuthing yang masih luar biasa keterampilan, sementara secara diam-diam menyelidiki organisasi yang bertanggung jawab atas keadaannya saat ini, berharap untuk membalikkan efek obat itu suatu hari nanti. [Ditulis oleh Animasu Menulis Ulang]\n\nNote : Ada Penambahan Episode 1106 sampai Episode 1163 [ Maaf Kalau telat Menambahkan ]",
+        "genres": [
+          {
+            "slug": "shounen",
+            "name": "Shounen"
+          },
+          {
+            "slug": "comedy",
+            "name": "Comedy"
+          },
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "police",
+            "name": "Police"
+          },
+          {
+            "slug": "mystery",
+            "name": "Mystery"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/detective-conan-indonesia/"
+      },
+      {
+        "id": 9177,
+        "title": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+        "slug": "hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa.jpg",
+        "banner": null,
+        "rating": 7.49,
+        "views": 0,
+        "type": "ONA",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "Studio Hokiboshi",
+        "synopsis": "Di dunia tempat berbagai spesies hidup berdampingan, Satoru Takahashi mewarisi kompleks apartemen khusus youkai milik ayahnya setelah sang ayah meninggal dunia. Suatu hari, Takahashi bertemu dan langsung tertarik pada seorang yuki-onna, atau wanita salju, bernama Yukino. Meskipun awalnya mereka akur, sebuah pertengkaran membuat keduanya berpisah.\r\n\r\nSaat sedang memikirkan cara memperbaiki situasi mereka, Takahashi menemukan sebuah cincin aneh di dalam sebuah kotak misterius. Deskripsi yang tertera di dalamnya menyatakan bahwa jika seseorang mengarahkan keinginannya kepada seorang youkai yang berada dalam jangkauan pandang cincin tersebut, maka ia dapat mengendalikan pikiran youkai tersebut. Takahashi tetap skeptis hingga, saat melakukan upaya putus asa lainnya untuk berbicara dengan Yukino, ia memperlihatkan cincin itu kepadanya dan menyaksikan potensi yang dimilikinya. Dengan kekuatan luar biasa di ujung jarinya, Takahashi harus memutuskan apakah akan menggunakan cincin itu untuk memulihkan hubungannya dengan Yukino atau untuk memenuhi hasrat primitifnya.",
+        "genres": [
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "hentong",
+            "name": "Hentong"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa/"
+      },
+      {
+        "id": 9172,
+        "title": "Kanojo no Tomodachi",
+        "slug": "kanojo-no-tomodachi",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/kanojo-no-tomodachi.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/kanojo-no-tomodachi.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/kanojo-no-tomodachi.jpg",
+        "banner": null,
+        "rating": 7.5,
+        "views": 0,
+        "type": "ONA",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "Quad",
+        "synopsis": "“Mau selingkuh denganku?”\r\n\r\nAku akhirnya berhasil mendapatkan pacar pertama yang sangat manis dalam hidupku. Namun, entah mengapa, sahabat dari pacarku itu justru terus-menerus menggodaku dengan bentuk tubuhnya yang jauh lebih ranum dan menggairahkan…\r\n\r\nJika kamu berada di posisiku yang didekati dan digoda secara agresif oleh sahabat pacarmu sendiri seperti ini, apa yang akan kamu lakukan?",
+        "genres": [
+          {
+            "slug": "drama",
+            "name": "Drama"
+          },
+          {
+            "slug": "erotica",
+            "name": "Erotica"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/kanojo-no-tomodachi/"
+      },
+      {
+        "id": 4448,
+        "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru.",
+        "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru.jpg",
+        "banner": null,
+        "rating": 7.49,
+        "views": 6471,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "P.A. Works",
+        "synopsis": "Rain, seorang penyihir penguat yang menggunakan kekuatan sihirnya untuk memperkuat senjata dan pelindung, suatu hari diusir dari guildnya sendiri. Alasannya sangat konyol: guild merasa semua peralatan mereka sudah cukup kuat sehingga keberadaan Rain tidak lagi dibutuhkan.\r\n\r\nMerasa diperlakukan dengan sangat tidak adil, Rain memutuskan untuk mengambil kembali seluruh kekuatan sihir yang telah ia berikan selama ini. Kekuatan sihir yang ia tarik kembali dari berbagai peralatan tersebut ternyata berjumlah sangat besar.\r\n\r\nIseng-iseng, ia mencoba memberikan seluruh sihir tersebut ke sebuah pedang tembaga biasa, dan tiba-tiba saja terciptalah senjata cheat dengan Poin Penguatan +10.000! Kini, sang penyihir dengan pengalaman tempur nol ini memulai hidup barun, bertualang dengan santai, menggunakan sihir yang bisa mengubah benda apa pun menjadi peralatan cheat!",
+        "genres": [
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "comedy",
+            "name": "Comedy"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru/"
+      },
+      {
+        "id": 4362,
+        "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+        "slug": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru.jpg",
+        "banner": null,
+        "rating": 6.85,
+        "views": 103410,
+        "type": "TV",
+        "status": "ongoing",
+        "year": 2026,
+        "studio": "GoHands",
+        "synopsis": "“Kamu anakku yang tidak berguna! Kamu seharusnya menjadi ahli pedang, tapi aku tidak pernah berpikir itu akan menjadi tragis ini!”\n\nPada hari seorang anak berusia lima belas tahun, mereka menjalani Ritual Pemberkatan Ilahi. Sebagai keturunan ahli pedang, Elymas seharusnya menggantikan ayahnya. Namun, dia menarik kelas yang cacat, Ksatria Berat, dan tidak hanya kehilangan statusnya sebagai calon kepala rumah tangga, tapi dia juga diasingkan. Dengan statistik mereka yang tidak seimbang dan keterampilan yang tampaknya tidak berguna, Ksatria Berat disebut-sebut sebagai kelas pengecut dan pemalas. Namun, Elimas mengetahui kebenarannya. Dunia yang dia tinggali sama dengan salah satu game yang biasa dia mainkan… Heavy Knight-lah yang merupakan kelas paling kuat di antara mereka semua. Menggunakan kenangan dari kehidupan masa lalunya, Elymas bertekad untuk menaklukkan seluruh dunia ini secara efektif.",
+        "genres": [
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "isekai",
+            "name": "Isekai"
+          },
+          {
+            "slug": "reincarnation",
+            "name": "Reincarnation"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/"
+      }
+    ],
+    "movies": [
+      {
+        "id": 9809,
+        "title": "Detective Conan Movie 29: Highway no Datenshi",
+        "slug": "meitantei-conan-highway-no-datenshi",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/uploads/SaYypSyQqZOAtJk2z8lse.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/uploads/SaYypSyQqZOAtJk2z8lse.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/uploads/SaYypSyQqZOAtJk2z8lse.jpg",
+        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198369-80jGPuTziEa7.png",
+        "rating": 7.24,
+        "views": 0,
+        "type": "Movie",
+        "status": "completed",
+        "year": 2026,
+        "studio": "TMS Entertainment",
+        "synopsis": "Chihaya Hagiwara, anggota unit lalu lintas bermotor Kepolisian Prefektur Kanagawa yang dijuluki sebagai \"Dewi Angin\" (Goddess of the Wind). Saat Conan Edogawa, Ran Mouri, Kogoro Mouri, dan kelompok Detektif Cilik mengunjungi kawasan Yokohama untuk menghadiri sebuah acara besar, kekacauan tiba-tiba pecah di jalan tol utama. Sebuah kelompok misterius yang mengendarai motor gede berkecepatan tinggi melakukan aksi sabotase dan penculikan yang memicu kecelakaan beruntun di jalan raya.\n\nChihaya Hagiwara langsung turun tangan mengejar para pelaku dengan kemampuan berkendaranya yang luar biasa. Namun, penyelidikan mengungkap bahwa insiden di jalan tol tersebut bukanlah kejahatan lalu lintas biasa, melainkan bagian dari rencana balas dendam terstruktur yang berkaitan dengan masa lalu kelam di kepolisian serta kematian kakaknya, Kenji Hagiwara, dan sahabatnya, Jinpei Matsuda.\n\nDi tengah ancaman ledakan berantai di jalur penghubung utama kota, Conan harus bekerja sama dengan Chihaya, Sango Yokomizo, dan kepolisian setempat untuk memecahkan kode pelaku dan menghentikan \"Malaikat Jatuh\" (Fallen Angel) yang menguasai jalan raya sebelum memakan korban jiwa lebih banyak.",
+        "genres": [
+          {
+            "slug": "mystery",
+            "name": "Mystery"
+          },
+          {
+            "slug": "shounen",
+            "name": "Shounen"
+          },
+          {
+            "slug": "detective",
+            "name": "Detective"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/meitantei-conan-highway-no-datenshi/"
+      },
+      {
+        "id": 9807,
+        "title": "BTTH Movie Battle of Two Emperors",
+        "slug": "btth-movie-battle-of-two-emperors",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/btth-movie-battle-of-two-emperors.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/btth-movie-battle-of-two-emperors.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/btth-movie-battle-of-two-emperors.jpg",
+        "banner": null,
+        "rating": 10,
+        "views": 0,
+        "type": "Movie",
+        "status": "completed",
+        "year": 2026,
+        "studio": "Shanghai Motion Magic",
+        "synopsis": "Bara yang tersisa di Makam Langit belum padam, sementara Gerbang Kaisar Kuno akan segera terbuka. Rencana yang telah disusun selama seribu tahun kini mengarah ke Dataran Tengah. Seberkas Api Surgawi menerangi akhir dari segalanya. Ia menempuh jalan tanpa kembali untuk menjadi Kaisar melalui ritual pengorbanan darah. Sementara itu, ia berjuang demi melindungi dunia tempatnya berpijak. Ribuan Api kembali ke tempatnya, dua Kaisar saling berhadapan! Pertarungan ini akan menentukan siapa pemenangnya, siapa yang hidup dan mati, sekaligus mengubah tatanan Benua Douqi yang telah bertahan selama sepuluh ribu tahun.22 November 2026, mari bertarung bersama hingga mencapai puncak!Sembilan tahun telah kita lalui bersama. Kini, proyek hadiah spesial untuk babak terakhir resmi dimulai!",
+        "genres": [
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "romance",
+            "name": "Romance"
+          },
+          {
+            "slug": "donghua",
+            "name": "Donghua"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/btth-movie-battle-of-two-emperors/"
+      },
+      {
+        "id": 9205,
+        "title": "Chou Kaguya-hime!",
+        "slug": "chou-kaguya-hime",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/chou-kaguya-hime.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/chou-kaguya-hime.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/chou-kaguya-hime.jpg",
+        "banner": null,
+        "rating": null,
+        "views": 0,
+        "type": "Movie",
+        "status": "completed",
+        "year": 2026,
+        "studio": "Studio Chromato, Studio Colorido",
+        "synopsis": "Tsukuyomi adalah dunia virtual tempat harapan dan mimpi bertemu. Iroha Sakayori, siswi SMA berusia 17 tahun di Tokyo, menjalani hidup yang sangat sibuk sambil menyeimbangkan pekerjaan paruh waktu dan sekolah. Ia menemukan ketenangan dengan menonton streamer populer bernama Yachiyo Runami, yang merupakan administrator ruang virtual daring bernama Tsukuyomi.\r\n\r\nIroha sering menghabiskan waktu di Tsukuyomi, tempat orang-orang bisa menjalani kehidupan yang berbeda dan bebas menyalurkan kreativitas mereka. Ia mengisi waktu dengan mendukung Yachiyo dan bermain gim pertempuran untuk mendapatkan sedikit uang tambahan. Suatu hari dalam perjalanan pulang, Iroha menemukan sebuah tiang telepon yang bersinar dengan warna-warna berkilau. Betapa terkejutnya ia ketika seorang bayi lucu muncul dari tiang tersebut. Tak tega meninggalkannya, Iroha membawa bayi itu pulang dan menyaksikan bagaimana ia tumbuh dengan cepat menjadi seorang gadis seusianya.\r\n\r\n“Apakah kamu Putri Kaguya?”\r\n\r\nKaguya yang telah dewasa menunjukkan kepribadian yang manja dan mementingkan diri sendiri. Atas permintaan Kaguya yang penuh semangat, Iroha membantunya memulai karier streaming di Tsukuyomi. Dengan Iroha sebagai produser dan penulis lagu, serta Kaguya sebagai streamer dan penyanyi, keduanya pun semakin dekat. Tanpa mereka sadari, kekuatan gelap telah mengintai, siap membawa Kaguya kembali ke bulan.\r\n\r\nInilah kisah Putri Kaguya seperti yang belum pernah dilihat sebelumnya.",
+        "genres": [
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          },
+          {
+            "slug": "music",
+            "name": "Music"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/chou-kaguya-hime/"
+      },
+      {
+        "id": 9197,
+        "title": "The Legend of Aang: The Last Airbender Movie (2026)",
+        "slug": "the-legend-of-aang-the-last-airbender-movie-2026",
+        "alt_title": null,
+        "altTitles": null,
+        "poster": "https://v10.animekompi.sbs/api/img/covers/the-legend-of-aang-the-last-airbender-movie-2026.jpg",
+        "image": "https://v10.animekompi.sbs/api/img/covers/the-legend-of-aang-the-last-airbender-movie-2026.jpg",
+        "cover": "https://v10.animekompi.sbs/api/img/covers/the-legend-of-aang-the-last-airbender-movie-2026.jpg",
+        "banner": null,
+        "rating": null,
+        "views": 0,
+        "type": "Movie",
+        "status": "completed",
+        "year": 2026,
+        "studio": "Nickelodeon",
+        "synopsis": "Film ini berlatar beberapa tahun setelah akhir serial Avatar: The Last Airbender, saat Aang dan teman-temannya sudah beranjak dewasa.\r\n\r\nCeritanya mengikuti Aang—Avatar terakhir dan pengendali udara terakhir—yang menemukan kekuatan kuno misterius yang berpotensi menyelamatkan budaya Air Nomad dari kepunahan. Namun, kekuatan ini juga bisa menjadi ancaman besar jika jatuh ke tangan yang salah.\r\n\r\nBersama Katara, Sokka, Toph, dan Zuko, Aang melakukan petualangan global untuk menemukan dan mengamankan kekuatan tersebut, sambil menjaga kedamaian dunia yang telah mereka perjuangkan sebelumnya.",
+        "genres": [
+          {
+            "slug": "action",
+            "name": "Action"
+          },
+          {
+            "slug": "adventure",
+            "name": "Adventure"
+          },
+          {
+            "slug": "family",
+            "name": "Family"
+          },
+          {
+            "slug": "fantasy",
+            "name": "Fantasy"
+          }
+        ],
+        "episode": "",
+        "url": "https://v10.animekompi.sbs/anime/the-legend-of-aang-the-last-airbender-movie-2026/"
+      }
+    ]
+  },
+  "meta": {
+    "cached": false,
+    "pagination": {
+      "current_page": 1,
+      "max_page": 26,
+      "has_next": true,
+      "has_prev": false,
+      "next_page": 2,
+      "prev_page": null,
+      "total": null
+    },
+    "source": "animekompi",
+    "stale": false
+  }
+}
