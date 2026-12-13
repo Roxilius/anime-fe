@@ -1,73 +1,108 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
-import type { Genre, Pagination } from "@/shared/sources/types";
+import { pageList } from "@/shared/lib/pages";
 import { cn } from "@/shared/lib/utils";
+import type { Genre, Pagination } from "@/shared/sources/types";
 
+/** Tab bergaris bawah; `aside` tampil di kanan (mis. "Halaman 1 dari 42"). */
 export function TabLinks({
   tabs,
   label,
+  aside,
+  className,
 }: {
   tabs: { href: string; label: string; active: boolean }[];
   label: string;
+  aside?: React.ReactNode;
+  className?: string;
 }) {
   return (
-    <nav aria-label={label} className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 md:mx-0 md:px-0">
-      {tabs.map((t) => (
-        <Link
-          key={t.href}
-          href={t.href}
-          aria-current={t.active ? "page" : undefined}
-          className={cn(
-            "shrink-0 px-4 py-2 text-xs font-semibold tracking-[0.12em] uppercase transition-colors",
-            t.active ? "bg-primary text-primary-foreground" : "bg-secondary text-muted-foreground hover:text-foreground",
-          )}
-        >
-          {t.label}
-        </Link>
-      ))}
-    </nav>
+    <div className={cn("flex items-center justify-between gap-4 border-b border-line", className)}>
+      <nav aria-label={label} className="no-scrollbar relative -mx-4 flex overflow-x-auto px-4 sm:mx-0 sm:px-0">
+        {tabs.map((t) => (
+          <Link
+            key={t.href}
+            href={t.href}
+            aria-current={t.active ? "page" : undefined}
+            className={cn(
+              "-mb-px shrink-0 border-b-2 px-3.5 py-3 text-sm font-extrabold transition-colors sm:px-4",
+              t.active ? "border-primary text-foreground" : "border-transparent text-muted-foreground hover:text-foreground",
+            )}
+          >
+            {t.label}
+          </Link>
+        ))}
+      </nav>
+      {aside && <span className="hidden shrink-0 text-[0.8rem] text-muted-foreground sm:block">{aside}</span>}
+    </div>
   );
 }
+
+export const pageLabel = ({ page, totalPages }: Pagination) => `Halaman ${page}${totalPages ? ` dari ${totalPages}` : ""}`;
+
+const cell = "grid h-10.5 min-w-10.5 place-items-center rounded-xl px-3 text-sm font-extrabold transition-colors";
 
 export function Pager({ pagination, hrefFor }: { pagination: Pagination; hrefFor: (page: number) => string }) {
   const { page, hasNext, totalPages } = pagination;
   if (page <= 1 && !hasNext) return null;
-  const btn =
-    "flex items-center gap-2 border border-line px-4 py-3 text-xs font-semibold tracking-[0.12em] uppercase transition-colors hover:border-foreground sm:px-5";
+  const total = totalPages && totalPages >= page ? totalPages : null;
+  const slots = total ? pageList(page, total) : [page];
+  const compact = total ? pageList(page, total, 0) : [page];
+
+  // Deret ringkas untuk mobile dan deret lengkap untuk layar lebar; kunci diberi awalan agar tidak bentrok.
+  const number = (p: number | "gap", i: number, mobileOnly: boolean) =>
+    p === "gap" ? (
+      <span key={`${mobileOnly ? "m" : "d"}-gap-${i}`} aria-hidden className={cn(cell, "px-1 text-muted-foreground", mobileOnly ? "sm:hidden" : "hidden sm:grid")}>
+        …
+      </span>
+    ) : (
+      <Link
+        key={`${mobileOnly ? "m" : "d"}-${p}`}
+        href={hrefFor(p)}
+        aria-current={p === page ? "page" : undefined}
+        aria-label={`Halaman ${p}`}
+        className={cn(cell, p === page ? "bg-primary text-primary-foreground" : "bg-popover hover:bg-secondary", mobileOnly ? "sm:hidden" : "hidden sm:grid")}
+      >
+        {p}
+      </Link>
+    );
+
   return (
-    <nav aria-label="Halaman" className="mt-12 flex items-center justify-between gap-3">
+    <nav aria-label="Halaman" className="mt-9 flex flex-wrap items-center justify-center gap-1.5">
       {page > 1 ? (
-        <Link href={hrefFor(page - 1)} className={btn} rel="prev">
-          <ArrowLeft aria-hidden className="size-4" /> <span className="sr-only sm:not-sr-only">Sebelumnya</span>
+        <Link href={hrefFor(page - 1)} rel="prev" aria-label="Halaman sebelumnya" className={cn(cell, "bg-popover hover:bg-secondary")}>
+          <ChevronLeft aria-hidden className="size-4" />
         </Link>
       ) : (
-        <span />
+        <span aria-hidden className={cn(cell, "bg-popover opacity-35")}>
+          <ChevronLeft className="size-4" />
+        </span>
       )}
-      <p className="text-center text-sm text-muted-foreground">
-        Halaman <span className="display text-xl text-foreground italic">{page}</span>
-        {totalPages ? ` dari ${totalPages}` : ""}
-      </p>
+      {compact.map((p, i) => number(p, i, true))}
+      {slots.map((p, i) => number(p, i, false))}
       {hasNext ? (
-        <Link href={hrefFor(page + 1)} className={btn} rel="next">
-          <span className="sr-only sm:not-sr-only">Berikutnya</span> <ArrowRight aria-hidden className="size-4" />
+        <Link href={hrefFor(page + 1)} rel="next" aria-label="Halaman berikutnya" className={cn(cell, "bg-popover hover:bg-secondary")}>
+          <ChevronRight aria-hidden className="size-4" />
         </Link>
       ) : (
-        <span />
+        <span aria-hidden className={cn(cell, "bg-popover opacity-35")}>
+          <ChevronRight className="size-4" />
+        </span>
       )}
     </nav>
   );
 }
 
-export function GenreChips({ genres, hrefFor }: { genres: Genre[]; hrefFor: (id: string) => string }) {
+export function GenreChips({ genres, hrefFor, className }: { genres: Genre[]; hrefFor: (id: string) => string; className?: string }) {
   if (!genres.length) return null;
   return (
-    <ul className="flex flex-wrap gap-2">
+    <ul className={cn("flex flex-wrap gap-1.5", className)}>
       {genres.map((g) => (
         <li key={g.id}>
           <Link
             href={hrefFor(g.id)}
-            className="block border border-line px-3 py-1.5 text-xs font-semibold tracking-wider uppercase transition-colors hover:border-primary hover:text-primary"
+            className="block rounded-full bg-white/8 px-3 py-1.5 text-xs font-semibold text-[#c8c3ba] transition-colors hover:bg-primary hover:text-primary-foreground"
           >
             {g.name}
           </Link>

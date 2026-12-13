@@ -11,8 +11,7 @@ export function optText(value: unknown): string | undefined {
 }
 
 /**
- * Judul Donghub kadang berisi dua versi dipisah tab, mis.
- * "Soul Land 2\t\t\t\tSoul Land 2 Episode 183 Subtitle Indonesia". Ambil bagian pertama.
+ * Sebagian judul berisi dua versi dipisah tab. Ambil bagian pertama.
  */
 export function firstTitle(value: unknown): string {
   if (typeof value !== "string") return cleanText(value);

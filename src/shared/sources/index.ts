@@ -2,7 +2,6 @@ import "server-only";
 
 import { animekompi } from "./animekompi";
 import { animeSourceId, type AnimeSourceId } from "./anime-source";
-import { donghub } from "./donghub";
 import { samehadaku } from "./samehadaku";
 import { markHot, type Card, type CatalogId, type Paginated, type SourceAdapter } from "./types";
 
@@ -37,8 +36,10 @@ const ANIME_SOURCES: Record<AnimeSourceId, SourceAdapter> = {
   animekompi: withHot(animekompi),
   samehadaku: withHot(samehadaku),
 };
-const DONGHUA = withHot(donghub);
+const CATALOG_ADAPTERS: Record<CatalogId, () => SourceAdapter> = {
+  anime: () => ANIME_SOURCES[animeSourceId()],
+};
 
 export function getAdapter(catalog: CatalogId): SourceAdapter {
-  return catalog === "anime" ? ANIME_SOURCES[animeSourceId()] : DONGHUA;
+  return CATALOG_ADAPTERS[catalog]();
 }

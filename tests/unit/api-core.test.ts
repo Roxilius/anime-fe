@@ -79,7 +79,7 @@ describe("fetchApi", () => {
 
 describe("seg / withQuery", () => {
   it("meng-escape segmen path", () => {
-    expect(seg`/donghub/search/${"one piece/../x"}`).toBe("/donghub/search/one%20piece%2F..%2Fx");
+    expect(seg`/animekompi/search/${"one piece/../x"}`).toBe("/animekompi/search/one%20piece%2F..%2Fx");
   });
 
   it("menyusun query dan membuang nilai kosong", () => {

@@ -20,7 +20,7 @@ function CardPoster({
   children?: React.ReactNode;
 }) {
   return (
-    <div className="relative overflow-hidden rounded-[0.625rem] bg-card ring-1 ring-line transition-shadow group-hover:ring-primary/60">
+    <div className="relative overflow-hidden rounded-[0.875rem] bg-card ring-1 ring-line transition-shadow group-hover:ring-primary/60">
       <Poster
         src={card.poster}
         title={card.title}
@@ -53,10 +53,10 @@ export function SeriesCardView({ card, priority }: { card: SeriesCard; priority?
         )}
         {card.label && <span className={cn(BADGE, "right-2 bottom-2 bg-primary text-primary-foreground")}>{card.label}</span>}
       </CardPoster>
-      <h3 className="mt-2.5 line-clamp-2 text-sm leading-snug font-semibold transition-colors group-hover:text-primary">
+      <h3 className="mt-2.5 line-clamp-2 text-sm leading-snug font-bold transition-colors group-hover:text-primary">
         {card.title}
       </h3>
-      {card.status && <p className="mt-1 text-xs text-muted-foreground">{card.status}</p>}
+      {card.status &&<p className="mt-1 text-xs text-muted-foreground">{card.status}</p>}
     </Link>
   );
 }
@@ -74,7 +74,7 @@ export function EpisodeCardView({ card, priority }: { card: EpisodeCard; priorit
           <span className={cn(BADGE, "bottom-2 left-2 bg-primary px-2 text-xs text-primary-foreground normal-case")}>Ep {card.episode}</span>
         )}
       </CardPoster>
-      <h3 className="mt-2.5 line-clamp-2 text-sm leading-snug font-semibold transition-colors group-hover:text-primary">
+      <h3 className="mt-2.5 line-clamp-2 text-sm leading-snug font-bold transition-colors group-hover:text-primary">
         {card.title}
       </h3>
       {card.released && <p className="mt-1 text-xs text-muted-foreground">{card.released}</p>}
@@ -87,6 +87,36 @@ export function CardView({ card, priority }: { card: Card; priority?: boolean })
     <SeriesCardView card={card} priority={priority} />
   ) : (
     <EpisodeCardView card={card} priority={priority} />
+  );
+}
+
+/** Kartu peringkat untuk rail Top 10: angka bergaris, poster, judul, dan skor. */
+export function RankCardView({ card }: { card: RankedCard }) {
+  const podium = card.rank <= 3;
+  const meta = [card.type, card.score && `★ ${card.score}`].filter(Boolean).join(" · ");
+  return (
+    <Link
+      href={cardHref(card)}
+      className="group relative flex h-full items-center gap-3 rounded-2xl bg-card p-3 ring-1 ring-transparent transition hover:ring-primary/50"
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "w-11 shrink-0 text-center text-[2.5rem] leading-none font-black text-transparent tabular-nums select-none [-webkit-text-stroke:1.5px_var(--rank-stroke)]",
+          podium ? "[--rank-stroke:var(--primary)]" : "[--rank-stroke:#4a4a52]",
+        )}
+      >
+        {card.rank}
+      </span>
+      <Poster src={card.poster} title={card.title} sizes="56px" className="aspect-56/78 w-14 shrink-0 rounded-[0.55rem]" />
+      <span className="min-w-0">
+        <span className="line-clamp-2 text-sm leading-snug font-extrabold transition-colors group-hover:text-primary">
+          <span className="sr-only">Peringkat {card.rank}: </span>
+          {card.title}
+        </span>
+        {meta && <span className="mt-1 block text-xs text-muted-foreground">{meta}</span>}
+      </span>
+    </Link>
   );
 }
 

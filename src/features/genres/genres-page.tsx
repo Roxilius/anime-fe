@@ -2,46 +2,96 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 
-import { Stagger, StaggerItem } from "@/shared/motion/reveal";
 import { genreHref } from "@/shared/lib/routes";
 import { getAdapter } from "@/shared/sources";
-import { CATALOGS, type CatalogId } from "@/shared/sources/types";
-import { Container, SectionHeader } from "@/shared/ui/section";
+import type { CatalogId, Genre } from "@/shared/sources/types";
+import { Poster } from "@/shared/ui/poster";
 import { Shimmer } from "@/shared/ui/skeletons";
+import { Container } from "@/shared/ui/section";
+import { GenreFilter } from "./components/genre-filter";
+
+const TILE_HUES = [350, 210, 140, 30];
 
 export const genresMetadata: Metadata = {
   title: "Genre",
-  description: "Jelajahi anime dan donghua berdasarkan genre.",
+  description: "Jelajahi anime berdasarkan genre.",
 };
 
-async function GenreList({ catalog }: { catalog: CatalogId }) {
+/** Empat genre terbesar dengan sampul dari halaman pertama genre tersebut. */
+async function TopTiles({ catalog, genres }: { catalog: CatalogId; genres: Genre[] }) {
+  const top = [...genres]
+    .filter((g) => typeof g.count === "number")
+    .sort((a, b) => (b.count ?? 0) - (a.count ?? 0))
+    .slice(0, 4);
+  if (!top.length) return null;
   const adapter = getAdapter(catalog);
-  const genres = await adapter.genres().catch(() => []);
-  if (!genres.length) return <p className="text-sm text-muted-foreground">Daftar genre sedang tidak tersedia.</p>;
+  const covers = await Promise.all(
+    top.map((g) =>
+      adapter
+        .genre(g.id, 1)
+        .then((d) => d.items.filter((c) => c.poster).slice(0, 3))
+        .catch(() => []),
+    ),
+  );
+
   return (
-    <Stagger as="ul" className="grid grid-cols-2 border-t border-l border-line sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-      {genres.map((g) => (
-        <StaggerItem as="li" key={g.id} className="border-r border-b border-line">
+    <ul className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
+      {top.map((g, i) => (
+        <li key={g.id}>
           <Link
             href={genreHref(catalog, g.id)}
-            className="group flex h-full items-end justify-between gap-2 px-3 pt-8 pb-4 transition-colors hover:bg-primary hover:text-primary-foreground sm:px-4"
+            className="group relative isolate flex h-36 flex-col justify-end overflow-hidden rounded-[1.25rem] p-4 sm:h-42.5 sm:p-4.5"
+            style={{ background: `linear-gradient(160deg, hsl(${TILE_HUES[i]} 45% 32%), hsl(${(TILE_HUES[i] + 40) % 360} 35% 11%))` }}
           >
-            <span className="display min-w-0 text-lg leading-tight wrap-anywhere hyphens-auto italic sm:text-xl">{g.name}</span>
-            <span aria-hidden className="text-xs opacity-0 transition-opacity group-hover:opacity-100">
-              →
+            <span aria-hidden className="absolute top-4 right-3.5 -z-10 flex">
+              {covers[i].map((c) => (
+                <Poster
+                  key={c.slug}
+                  src={c.poster}
+                  title={c.title}
+                  sizes="46px"
+                  className="-ml-4.5 aspect-46/66 w-9.5 rounded-lg shadow-[0_6px_16px_rgba(0,0,0,0.4)] transition-transform duration-500 group-hover:-translate-y-1 sm:w-11.5"
+                />
+              ))}
             </span>
+            <span className="text-lg font-black sm:text-[1.4rem]">{g.name}</span>
+            <span className="mt-0.5 text-xs text-foreground/75 sm:text-[0.8rem]">{g.count?.toLocaleString("id-ID")} judul</span>
           </Link>
-        </StaggerItem>
+        </li>
       ))}
-    </Stagger>
+    </ul>
   );
 }
 
-function ListSkeleton() {
+async function GenresContent() {
+  const catalog: CatalogId = "anime";
+  const genres = await getAdapter(catalog)
+    .genres()
+    .catch(() => [] as Genre[]);
+
   return (
-    <div className="grid grid-cols-2 gap-px sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-      {Array.from({ length: 12 }, (_, i) => (
-        <Shimmer key={i} className="h-20" />
+    <>
+      {genres.length ? (
+        <>
+          <div className="mt-6">
+            <Suspense fallback={<TilesSkeleton />}>
+              <TopTiles catalog={catalog} genres={genres} />
+            </Suspense>
+          </div>
+          <GenreFilter genres={genres.map((g) => ({ ...g, href: genreHref(catalog, g.id) }))} />
+        </>
+      ) : (
+        <p className="mt-6 text-sm text-muted-foreground">Daftar genre sedang tidak tersedia.</p>
+      )}
+    </>
+  );
+}
+
+function TilesSkeleton() {
+  return (
+    <div className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
+      {Array.from({ length: 4 }, (_, i) => (
+        <Shimmer key={i} className="h-36 rounded-[1.25rem] sm:h-42.5" />
       ))}
     </div>
   );
@@ -49,25 +99,21 @@ function ListSkeleton() {
 
 export function GenresPage() {
   return (
-    <Container className="space-y-16 pt-12">
-      {CATALOGS.map((catalog, i) => (
-        <section key={catalog}>
-          <SectionHeader
-            as={i === 0 ? "h1" : "h2"}
-            title="Genre"
-            accent={catalog === "anime" ? "anime" : "donghua"}
-            eyebrow={i === 0 ? "Jelajahi" : undefined}
-          />
-          {catalog === "donghua" && (
-            <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
-              Genre donghua lainnya bisa dibuka dari halaman detail tiap judul.
-            </p>
-          )}
-          <Suspense fallback={<ListSkeleton />}>
-            <GenreList catalog={catalog} />
-          </Suspense>
-        </section>
-      ))}
+    <Container className="pt-5 sm:pt-7">
+      <p className="text-[0.7rem] font-extrabold tracking-[0.18em] text-primary uppercase">Jelajahi</p>
+      <h1 className="mt-2 text-[1.9rem] leading-none font-black tracking-[-0.02em] sm:text-[2.6rem]">Genre</h1>
+      <Suspense
+        fallback={
+          <>
+            <Shimmer className="mt-5 h-10 w-44 rounded-xl" />
+            <div className="mt-6">
+              <TilesSkeleton />
+            </div>
+          </>
+        }
+      >
+        <GenresContent />
+      </Suspense>
     </Container>
   );
 }

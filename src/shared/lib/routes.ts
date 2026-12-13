@@ -22,9 +22,8 @@ export function listHref(catalog: CatalogId, tab?: ListTab, page?: number): stri
   return `/${catalog}${qs ? `?${qs}` : ""}`;
 }
 
-export function searchHref(q: string, catalog: CatalogId, page?: number): string {
+export function searchHref(q: string, page?: number): string {
   const params = new URLSearchParams({ q });
-  if (catalog !== "anime") params.set("c", catalog);
   if (page && page > 1) params.set("page", String(page));
   return `/search?${params.toString()}`;
 }

@@ -54,7 +54,7 @@
   --border: #222226;
   --input: #2a2a2f;
   --ring: #ff2e4d;
-  --radius: 0.25rem;
+  --radius: 0.5rem;
 }
 
 @layer base {
@@ -105,25 +105,25 @@
   }
 }
 
-@keyframes marquee {
+/* Bilah progres slide hero; durasinya diatur lewat --slide-ms. */
+@keyframes fill-x {
   from {
-    transform: translateX(0);
+    transform: scaleX(0);
   }
   to {
-    transform: translateX(-50%);
+    transform: scaleX(1);
   }
 }
 
-.marquee {
-  animation: marquee 60s linear infinite;
-}
-.marquee:hover {
-  animation-play-state: paused;
+.progress-fill {
+  transform-origin: left;
+  animation: fill-x var(--slide-ms, 7000ms) linear forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee {
+  .progress-fill {
     animation: none;
+    transform: scaleX(1);
   }
 }
 

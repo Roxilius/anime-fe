@@ -10,15 +10,15 @@ export function GridSkeleton({ count = 12, landscape = false }: { count?: number
       role="status"
       aria-label="Memuat"
       className={cn(
-        "grid gap-4",
-        landscape ? "grid-cols-2 sm:grid-cols-3 lg:grid-cols-6" : "grid-cols-2 gap-y-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6",
+        "grid gap-3 sm:gap-4",
+        landscape ? "grid-cols-2 sm:grid-cols-3 xl:grid-cols-6" : "grid-cols-2 gap-y-6 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6",
       )}
     >
       {Array.from({ length: count }, (_, i) => (
         <div key={i}>
-          <Shimmer className={landscape ? "aspect-16/10" : "aspect-2/3"} />
-          <Shimmer className="mt-3 h-3.5 w-4/5" />
-          <Shimmer className="mt-2 h-3 w-2/5" />
+          <Shimmer className={cn("rounded-[0.875rem]", landscape ? "aspect-16/10" : "aspect-2/3")} />
+          <Shimmer className="mt-3 h-3.5 w-4/5 rounded" />
+          <Shimmer className="mt-2 h-3 w-2/5 rounded" />
         </div>
       ))}
     </div>
@@ -27,9 +27,8 @@ export function GridSkeleton({ count = 12, landscape = false }: { count?: number
 
 export function HeaderSkeleton() {
   return (
-    <div className="mb-6 border-b border-line pb-4">
-      <Shimmer className="h-3 w-24" />
-      <Shimmer className="mt-3 h-11 w-72 max-w-full" />
+    <div className="mb-4">
+      <Shimmer className="h-6 w-56 max-w-full rounded-lg" />
     </div>
   );
 }

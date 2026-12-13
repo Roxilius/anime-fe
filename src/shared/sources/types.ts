@@ -1,8 +1,8 @@
-// Model bersama yang dipakai semua halaman. Setiap sumber (Animekompi, Samehadaku, Donghub,
+// Model bersama yang dipakai semua halaman. Setiap sumber (Animekompi, Samehadaku,
 // dst.) punya adapter yang mengubah data mentahnya ke bentuk ini, sehingga UI
 // tidak pernah bergantung pada bentuk respons upstream tertentu.
 
-export const CATALOGS = ["anime", "donghua"] as const;
+export const CATALOGS = ["anime"] as const;
 export type CatalogId = (typeof CATALOGS)[number];
 
 export function isCatalog(value: string): value is CatalogId {
@@ -12,6 +12,8 @@ export function isCatalog(value: string): value is CatalogId {
 export interface Genre {
   id: string;
   name: string;
+  /** Jumlah judul, bila sumbernya menyediakan. */
+  count?: number;
 }
 
 export interface Pagination {

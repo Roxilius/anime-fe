@@ -2,7 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { LoaderCircle, TriangleAlert } from "lucide-react";
+import { Download, LoaderCircle, TriangleAlert } from "lucide-react";
 
 import { cn } from "@/shared/lib/utils";
 import { isSafeHttpsUrl } from "@/shared/lib/validation";
@@ -25,7 +25,21 @@ function unloadWhenHidden(iframe: HTMLIFrameElement | null) {
  * lewat /api/stream/:id saat dipilih, jadi kuota upstream hanya terpakai bila
  * pengguna benar-benar mengganti server.
  */
-export function Player({ title, defaultUrl, servers }: { title: string; defaultUrl?: string; servers: StreamServer[] }) {
+export function Player({
+  title,
+  defaultUrl,
+  servers,
+  downloadHref,
+  children,
+}: {
+  title: string;
+  defaultUrl?: string;
+  servers: StreamServer[];
+  /** Tautan ke bagian unduhan di halaman, bila ada. */
+  downloadHref?: string;
+  /** Diletakkan di antara video dan bilah server (judul, tombol episode). */
+  children?: React.ReactNode;
+}) {
   const options = useMemo(() => {
     const list = [...servers];
     if (defaultUrl && !list.some((s) => s.url === defaultUrl)) list.unshift({ id: DEFAULT_ID, label: "Default", url: defaultUrl });
@@ -39,13 +53,9 @@ export function Player({ title, defaultUrl, servers }: { title: string; defaultU
   const [error, setError] = useState<string | null>(null);
   const request = useRef(0);
 
-  const groups = useMemo(() => {
-    const map = new Map<string, StreamServer[]>();
-    for (const s of options) {
-      const q = s.quality ?? "Auto";
-      map.set(q, [...(map.get(q) ?? []), s]);
-    }
-    return [...map.entries()].sort((a, b) => QUALITY_ORDER.indexOf(a[0]) - QUALITY_ORDER.indexOf(b[0]));
+  const sorted = useMemo(() => {
+    const rank = (s: StreamServer) => QUALITY_ORDER.indexOf(s.quality ?? "Auto");
+    return [...options].sort((a, b) => rank(a) - rank(b));
   }, [options]);
 
   async function choose(server: StreamServer) {
@@ -72,7 +82,7 @@ export function Player({ title, defaultUrl, servers }: { title: string; defaultU
 
   return (
     <div>
-      <div className="relative aspect-video overflow-hidden bg-black">
+      <div className="relative -mx-4 aspect-video overflow-hidden bg-[radial-gradient(ellipse_at_60%_40%,hsl(350_40%_20%),#050506_70%)] shadow-[0_30px_80px_rgba(255,46,77,0.08)] sm:mx-0 sm:rounded-[1.25rem]">
         {url && !error ? (
           <iframe
             key={url}
@@ -108,27 +118,36 @@ export function Player({ title, defaultUrl, servers }: { title: string; defaultU
         </AnimatePresence>
       </div>
 
-      {options.length > 0 && (
-        <div className="mt-5 space-y-3">
-          {groups.map(([quality, list]) => (
-            <div key={quality} className="flex flex-wrap items-center gap-2">
-              <span className="eyebrow w-14 shrink-0 text-[0.65rem]">{quality}</span>
-              {list.map((s) => (
-                <button
-                  key={s.id}
-                  type="button"
-                  onClick={() => choose(s)}
-                  aria-pressed={s.id === activeId}
-                  className={cn(
-                    "px-3 py-2 text-xs font-semibold tracking-wider uppercase transition-colors",
-                    s.id === activeId ? "bg-primary text-primary-foreground" : "bg-secondary text-muted-foreground hover:text-foreground",
-                  )}
-                >
-                  {s.label}
-                </button>
-              ))}
-            </div>
-          ))}
+      {children}
+
+      {(sorted.length > 0 || downloadHref) && (
+        <div className="mt-4 flex items-center gap-2 rounded-2xl bg-card p-2.5">
+          <span className="hidden px-2 text-xs font-extrabold tracking-[0.12em] text-muted-foreground uppercase sm:block">Server</span>
+          <div role="group" aria-label="Pilih server" className="no-scrollbar relative flex min-w-0 flex-1 gap-2 overflow-x-auto">
+            {sorted.map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => choose(s)}
+                aria-pressed={s.id === activeId}
+                className={cn(
+                  "h-9.5 shrink-0 rounded-[0.625rem] px-3.5 text-[0.8rem] font-bold whitespace-nowrap transition-colors",
+                  s.id === activeId ? "bg-primary text-primary-foreground" : "bg-[#1c1c20] text-[#c8c3ba] hover:text-foreground",
+                )}
+              >
+                {s.label} {s.quality && <span className="opacity-60">{s.quality}</span>}
+              </button>
+            ))}
+          </div>
+          {downloadHref && (
+            <a
+              href={downloadHref}
+              className="flex h-9.5 shrink-0 items-center gap-1.5 rounded-[0.625rem] border border-input px-3.5 text-[0.8rem] font-bold transition-colors hover:border-foreground"
+            >
+              <Download aria-hidden className="size-3.5" /> <span className="hidden sm:inline">Unduh</span>
+              <span className="sr-only sm:hidden">Unduh episode</span>
+            </a>
+          )}
         </div>
       )}
     </div>

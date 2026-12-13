@@ -6,9 +6,10 @@ import { listHref } from "@/shared/lib/routes";
 import { parsePage } from "@/shared/lib/validation";
 import { getAdapter } from "@/shared/sources";
 import { isCatalog, LIST_TAB_LABEL, type ListTab } from "@/shared/sources/types";
-import { Pager, TabLinks } from "@/shared/ui/navigation";
-import { CardGrid, Container, EmptyState, SectionHeader } from "@/shared/ui/section";
-import { GridSkeleton, HeaderSkeleton } from "@/shared/ui/skeletons";
+import { Pager, TabLinks, pageLabel } from "@/shared/ui/navigation";
+import { PageBanner } from "@/shared/ui/page-banner";
+import { CardGrid, Container, EmptyState } from "@/shared/ui/section";
+import { GridSkeleton, Shimmer } from "@/shared/ui/skeletons";
 
 type Props = PageProps<"/[catalog]">;
 
@@ -38,13 +39,13 @@ async function CatalogContent({ params, searchParams }: Props) {
 
   return (
     <>
-      <SectionHeader as="h1" title={adapter.label} accent={LIST_TAB_LABEL[tab].toLowerCase()} eyebrow="Jelajahi" />
-      <div className="mb-10">
-        <TabLinks
-          label={`Kategori ${adapter.label}`}
-          tabs={adapter.tabs.map((t) => ({ href: listHref(catalog, t), label: LIST_TAB_LABEL[t], active: t === tab }))}
-        />
-      </div>
+      <PageBanner eyebrow="Katalog" title={adapter.label} ghost={adapter.label} description="Subtitle Indonesia, diperbarui setiap hari." />
+      <TabLinks
+        className="mt-6 mb-6"
+        label={`Kategori ${adapter.label}`}
+        aside={pageLabel(data.pagination)}
+        tabs={adapter.tabs.map((t) => ({ href: listHref(catalog, t), label: LIST_TAB_LABEL[t], active: t === tab }))}
+      />
       {data.items.length ? (
         <CardGrid items={data.items} priorityCount={6} />
       ) : (
@@ -57,11 +58,12 @@ async function CatalogContent({ params, searchParams }: Props) {
 
 export function CatalogPage(props: Props) {
   return (
-    <Container className="pt-12">
+    <Container className="pt-5">
       <Suspense
         fallback={
           <>
-            <HeaderSkeleton />
+            <Shimmer className="h-36 rounded-[1.375rem]" />
+            <Shimmer className="mt-6 mb-6 h-12 rounded-lg" />
             <GridSkeleton count={18} />
           </>
         }

@@ -1,73 +1,47 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 
+import { toWeek } from "@/shared/lib/schedule";
 import { getAdapter } from "@/shared/sources";
-import { CATALOGS, isCatalog, type CatalogId, type ScheduleDay } from "@/shared/sources/types";
-import { TabLinks } from "@/shared/ui/navigation";
-import { Container, EmptyState, SectionHeader } from "@/shared/ui/section";
+import { Container, EmptyState } from "@/shared/ui/section";
 import { Shimmer } from "@/shared/ui/skeletons";
-import { ScheduleTabs } from "./components/schedule-tabs";
-
-type Props = PageProps<"/schedule">;
-
-const LABEL: Record<CatalogId, string> = { anime: "Anime", donghua: "Donghua" };
-const ORDER = ["sen", "sel", "rab", "kam", "jum", "sab", "min"];
-const DAY_NAME: Record<string, string> = { sen: "Senin", sel: "Selasa", rab: "Rabu", kam: "Kamis", jum: "Jumat", sab: "Sabtu", min: "Minggu" };
+import { ScheduleBoard } from "./components/schedule-board";
 
 export const scheduleMetadata: Metadata = {
   title: "Jadwal rilis",
-  description: "Jadwal rilis mingguan anime dan donghua subtitle Indonesia.",
+  description: "Jadwal rilis mingguan anime subtitle Indonesia.",
 };
 
-/** Urutkan Senin–Minggu dan seragamkan ejaan nama hari (Samehadaku menulis "Jumaat"). */
-function sortDays(days: ScheduleDay[]): ScheduleDay[] {
-  const key = (d: ScheduleDay) => d.day.trim().toLowerCase().slice(0, 3);
-  const rank = (d: ScheduleDay) => {
-    const i = ORDER.indexOf(key(d));
-    return i < 0 ? ORDER.length : i;
-  };
-  return [...days].sort((a, b) => rank(a) - rank(b)).map((d) => ({ ...d, day: DAY_NAME[key(d)] ?? d.day }));
-}
+async function ScheduleContent() {
+  const week = toWeek(await getAdapter("anime").schedule().catch(() => []));
 
-async function ScheduleContent({ searchParams }: Props) {
-  const raw = (await searchParams).c;
-  const value = Array.isArray(raw) ? raw[0] : raw;
-  const catalog: CatalogId = value && isCatalog(value) ? value : "anime";
-  const days = sortDays(await getAdapter(catalog).schedule().catch(() => []));
-
-  return (
-    <>
-      <div className="mb-10">
-        <TabLinks
-          label="Katalog"
-          tabs={CATALOGS.map((c) => ({ href: c === "anime" ? "/schedule" : `/schedule?c=${c}`, label: LABEL[c], active: c === catalog }))}
-        />
-      </div>
-      {days.length ? (
-        <ScheduleTabs key={catalog} days={days} />
-      ) : (
+  if (!week.some((d) => d.items.length)) {
+    return (
+      <>
+        <h1 className="mb-6 text-[1.9rem] leading-none font-black sm:text-[2.6rem]">Jadwal tayang</h1>
         <EmptyState title="Jadwal belum tersedia">Jadwal belum bisa dimuat. Coba lagi nanti.</EmptyState>
-      )}
-    </>
-  );
+      </>
+    );
+  }
+  return <ScheduleBoard week={week} />;
 }
 
-export function SchedulePage(props: Props) {
+export function SchedulePage() {
   return (
-    <Container className="pt-12">
-      <SectionHeader as="h1" title="Jadwal" accent="mingguan" eyebrow="Perkiraan waktu rilis" />
+    <Container className="pt-5 sm:pt-7">
       <Suspense
         fallback={
-          <div className="space-y-3">
-            <Shimmer className="h-9 w-48" />
-            <Shimmer className="h-16 w-full" />
+          <div className="space-y-4">
+            <Shimmer className="h-10 w-48 rounded-xl" />
+            <Shimmer className="h-12 w-3/4 rounded-lg" />
+            <Shimmer className="h-18 w-full rounded-2xl" />
             {Array.from({ length: 6 }, (_, i) => (
-              <Shimmer key={i} className="h-20 w-full" />
+              <Shimmer key={i} className="h-16 w-full rounded-2xl" />
             ))}
           </div>
         }
       >
-        <ScheduleContent {...props} />
+        <ScheduleContent />
       </Suspense>
     </Container>
   );

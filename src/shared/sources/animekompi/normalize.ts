@@ -83,7 +83,7 @@ export function normalizeGenres(raw: unknown): Genre[] {
       const name = cleanText(r.name);
       if (!id || !name || !isValidSlug(id)) return null;
       if (typeof r.count === "number" && r.count <= 0) return null;
-      return { id, name };
+      return typeof r.count === "number" ? { id, name, count: r.count } : { id, name };
     }),
     (g) => g.id,
   );
