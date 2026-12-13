@@ -13,6 +13,7 @@ import { CardGrid, Container, SectionHeader } from "@/shared/ui/section";
 import { DetailSkeleton } from "@/shared/ui/skeletons";
 import { EpisodeGrid } from "./components/episode-grid";
 import { SeriesActions } from "./components/series-actions";
+import { Synopsis } from "./components/synopsis";
 
 type Props = PageProps<"/[catalog]/[slug]">;
 
@@ -123,16 +124,7 @@ async function SeriesContent({ params }: Props) {
 
       <Container className="mt-8 grid gap-8 sm:mt-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="min-w-0 space-y-8">
-          {d.synopsis.length > 0 && (
-            <section>
-              <h2 className="text-xl font-black">Sinopsis</h2>
-              <div className="mt-3 space-y-3 text-[0.94rem] leading-[1.7] text-[#cfcac2]">
-                {d.synopsis.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-              </div>
-            </section>
-          )}
+          {d.synopsis.length > 0 && <Synopsis paragraphs={d.synopsis} />}
           <EpisodeGrid catalog={catalog} seriesSlug={slug} episodes={d.episodes} />
         </div>
 

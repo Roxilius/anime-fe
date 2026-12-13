@@ -43,54 +43,115 @@ export const pageLabel = ({ page, totalPages }: Pagination) => `Halaman ${page}$
 
 const cell = "grid h-10.5 min-w-10.5 place-items-center rounded-xl px-3 text-sm font-extrabold transition-colors";
 
-export function Pager({ pagination, hrefFor }: { pagination: Pagination; hrefFor: (page: number) => string }) {
-  const { page, hasNext, totalPages } = pagination;
-  if (page <= 1 && !hasNext) return null;
-  const total = totalPages && totalPages >= page ? totalPages : null;
+/** Satu tombol pager; dirender sebagai Link (pager URL) atau button (pager lokal). */
+interface PageTarget {
+  page: number;
+  label: string;
+  className: string;
+  current?: boolean;
+  rel?: "prev" | "next";
+  children: React.ReactNode;
+}
+
+function PagerNav({
+  page,
+  total,
+  hasNext,
+  renderTarget,
+  className,
+}: {
+  page: number;
+  total: number | null;
+  hasNext: boolean;
+  renderTarget: (target: PageTarget, key: string) => React.ReactNode;
+  className?: string;
+}) {
   const slots = total ? pageList(page, total) : [page];
   const compact = total ? pageList(page, total, 0) : [page];
 
   // Deret ringkas untuk mobile dan deret lengkap untuk layar lebar; kunci diberi awalan agar tidak bentrok.
-  const number = (p: number | "gap", i: number, mobileOnly: boolean) =>
-    p === "gap" ? (
-      <span key={`${mobileOnly ? "m" : "d"}-gap-${i}`} aria-hidden className={cn(cell, "px-1 text-muted-foreground", mobileOnly ? "sm:hidden" : "hidden sm:grid")}>
-        …
-      </span>
-    ) : (
-      <Link
-        key={`${mobileOnly ? "m" : "d"}-${p}`}
-        href={hrefFor(p)}
-        aria-current={p === page ? "page" : undefined}
-        aria-label={`Halaman ${p}`}
-        className={cn(cell, p === page ? "bg-primary text-primary-foreground" : "bg-popover hover:bg-secondary", mobileOnly ? "sm:hidden" : "hidden sm:grid")}
-      >
-        {p}
-      </Link>
+  const number = (p: number | "gap", i: number, mobileOnly: boolean) => {
+    const prefix = mobileOnly ? "m" : "d";
+    const visibility = mobileOnly ? "sm:hidden" : "hidden sm:grid";
+    if (p === "gap") {
+      return (
+        <span key={`${prefix}-gap-${i}`} aria-hidden className={cn(cell, "px-1 text-muted-foreground", visibility)}>
+          …
+        </span>
+      );
+    }
+    return renderTarget(
+      {
+        page: p,
+        label: `Halaman ${p}`,
+        current: p === page,
+        className: cn(cell, p === page ? "bg-primary text-primary-foreground" : "bg-popover hover:bg-secondary", visibility),
+        children: p,
+      },
+      `${prefix}-${p}`,
     );
+  };
+
+  const disabled = (icon: React.ReactNode) => (
+    <span aria-hidden className={cn(cell, "bg-popover opacity-35")}>
+      {icon}
+    </span>
+  );
 
   return (
-    <nav aria-label="Halaman" className="mt-9 flex flex-wrap items-center justify-center gap-1.5">
-      {page > 1 ? (
-        <Link href={hrefFor(page - 1)} rel="prev" aria-label="Halaman sebelumnya" className={cn(cell, "bg-popover hover:bg-secondary")}>
-          <ChevronLeft aria-hidden className="size-4" />
-        </Link>
-      ) : (
-        <span aria-hidden className={cn(cell, "bg-popover opacity-35")}>
-          <ChevronLeft className="size-4" />
-        </span>
-      )}
+    <nav aria-label="Halaman" className={cn("flex flex-wrap items-center justify-center gap-1.5", className)}>
+      {page > 1
+        ? renderTarget(
+            { page: page - 1, rel: "prev", label: "Halaman sebelumnya", className: cn(cell, "bg-popover hover:bg-secondary"), children: <ChevronLeft aria-hidden className="size-4" /> },
+            "prev",
+          )
+        : disabled(<ChevronLeft className="size-4" />)}
       {compact.map((p, i) => number(p, i, true))}
       {slots.map((p, i) => number(p, i, false))}
-      {hasNext ? (
-        <Link href={hrefFor(page + 1)} rel="next" aria-label="Halaman berikutnya" className={cn(cell, "bg-popover hover:bg-secondary")}>
-          <ChevronRight aria-hidden className="size-4" />
-        </Link>
-      ) : (
-        <span aria-hidden className={cn(cell, "bg-popover opacity-35")}>
-          <ChevronRight className="size-4" />
-        </span>
-      )}
+      {hasNext
+        ? renderTarget(
+            { page: page + 1, rel: "next", label: "Halaman berikutnya", className: cn(cell, "bg-popover hover:bg-secondary"), children: <ChevronRight aria-hidden className="size-4" /> },
+            "next",
+          )
+        : disabled(<ChevronRight className="size-4" />)}
     </nav>
+  );
+}
+
+/** Pager berbasis URL untuk daftar dari server. */
+export function Pager({ pagination, hrefFor }: { pagination: Pagination; hrefFor: (page: number) => string }) {
+  const { page, hasNext, totalPages } = pagination;
+  if (page <= 1 && !hasNext) return null;
+  return (
+    <PagerNav
+      page={page}
+      total={totalPages && totalPages >= page ? totalPages : null}
+      hasNext={hasNext}
+      className="mt-9"
+      renderTarget={(t, key) => (
+        <Link key={key} href={hrefFor(t.page)} rel={t.rel} aria-label={t.label} aria-current={t.current ? "page" : undefined} className={t.className}>
+          {t.children}
+        </Link>
+      )}
+    />
+  );
+}
+
+/** Pager lokal tanpa mengganti URL, untuk daftar yang sudah lengkap di klien. */
+export function PagerButtons({ page, total, onChange, className }: { page: number; total: number; onChange: (page: number) => void; className?: string }) {
+  if (total <= 1) return null;
+  return (
+    <PagerNav
+      page={page}
+      total={total}
+      hasNext={page < total}
+      className={className}
+      renderTarget={(t, key) => (
+        <button key={key} type="button" onClick={() => onChange(t.page)} aria-label={t.label} aria-current={t.current ? "page" : undefined} className={t.className}>
+          {t.children}
+        </button>
+      )}
+    />
   );
 }
 
