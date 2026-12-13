@@ -44,16 +44,3 @@ src/
     ui/ layout/ motion/ lib/
 tests/            unit test + fixture JSON
 ```
-
-## Deploy ke Vercel
-
-1. Push repo ke GitHub, lalu **Import Project** di Vercel (framework terdeteksi otomatis sebagai Next.js).
-2. Tambahkan environment variable `ANIME_API_URL` untuk Production dan Preview.
-3. Deploy.
-
-## Catatan penting
-
-- **Kuota upstream.** Upstream di belakang anime-be membatasi 30 request/menit dan mem-ban permanen setelah 3 peringatan. App ini meredamnya dengan cache Next.js per kelas TTL, tidak ada `generateStaticParams`, dan tidak ada pencarian per ketikan.
-- **Rate limit backend.** Di Vercel, semua request server datang dari IP fungsi Vercel, sehingga batas per IP di anime-be (`RATE_LIMIT_PER_MINUTE`) berlaku untuk semuanya sekaligus. Jika muncul 429, naikkan nilai itu di backend.
-- **Poster donghua** berada di balik verifikasi bot Cloudflare dan sering gagal dimuat. Kartu otomatis beralih ke poster tipografis.
-- **Halaman 404** dikirim dengan status 200 plus `<meta name="robots" content="noindex">`. Ini perilaku streaming Next.js dengan Cache Components.
